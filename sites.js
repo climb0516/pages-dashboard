@@ -33,6 +33,6 @@ window.PAGES_SITES = [
   // 工具
   { repo: 'img2doc', name: '图片转文档', group: '工具', kind: 'tool', desc: '图片转 Word / Markdown', icon: '🖼' },
   { repo: 'poker-score', name: '德扑计分器', group: '工具', kind: 'tool', desc: '牌局记账与结算', icon: '🃏' },
-  { repo: 'qianli-jiangshan', name: '名画合集', group: '工具', kind: 'tool', desc: '传世名画全屏慢慢展开', icon: '🏞' },
+  { repo: 'qianli-jiangshan', name: '名画合集', group: '工具', kind: 'tool', desc: '名画·锦鲤·水墨·航拍，全屏动态壁纸', icon: '🏞' },
   { repo: 'Climb0516.github.io', name: "Climb's Zone", group: '工具', kind: 'tool', desc: '个人主页', icon: '🧗', url: 'https://climb0516.github.io/' },
 ];
