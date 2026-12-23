@@ -58,6 +58,8 @@
     /* 站点健康：胶囊 + 每站一个小点（悬停看站名和问题） */
     .hp { display: flex; align-items: center; gap: 12px; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--hair-2); font-size: 13.5px; color: var(--text-2); }
     .hp b { color: var(--text-1); font-weight: 600; }
+    .svc i { width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); margin-right: -4px; }
+    .svc.ok i { background: var(--ok); } .svc.error i { background: var(--err); } .svc.error { color: var(--err); border-color: var(--err); }
     .dots { display: flex; gap: 4px; }
     .dots a { width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); position: relative; }
     .dots a.ok { background: var(--ok); } .dots a.warn { background: var(--warn); } .dots a.error { background: var(--err); }
@@ -238,6 +240,7 @@
     <div class="brand"><b>Pages</b><span id="date"></span></div>
     <div class="spacer"></div>
     <span class="hp" id="hp"><span id="hpText">检查中…</span><span class="dots" id="dots"></span></span>
+    <a class="hp svc" id="svc" href="https://climb0516.github.io/site-analytics/" target="_blank" rel="noopener"><i></i><span id="svcText">统计接口</span></a>
     <span class="meta" id="metaLine"></span>
     <span class="clock" id="clock">--:--</span>
     <button class="pill" id="fs" title="全屏（F）">全屏</button>
@@ -671,6 +674,10 @@ function renderHealth() {
   $('#dots').innerHTML = items.map(({ s, h }) => `<a class="${h?.level || ''}" href="${esc(h?.repo_url ? h.repo_url + '/actions' : siteUrl(s.repo))}" target="_blank" rel="noopener"
     data-t="${esc(s.name)} · ${h ? (h.level === 'ok' ? '正常' : esc(h.issues?.[0]?.text || h.level)) : '尚未纳入健康检查'}"></a>`).join('');
   $('#hp').title = HEALTH ? `健康检查于 ${ago(HEALTH.updated)}` : '';
+  const sv = HEALTH?.services?.find(x => x.key === 'analytics');        // 站点统计的 Supabase 接口
+  $('#svc').className = `hp svc ${sv?.level || ''}`;
+  $('#svcText').textContent = `统计接口 ${sv ? (sv.level === 'ok' ? '正常' : '异常') : '待检查'}`;
+  $('#svc').title = sv ? `${sv.issues?.[0]?.text || `响应 ${sv.latency_ms} 毫秒`} · 检查于 ${ago(sv.checked_at)}` : '';
 }
 
 let nextAt = Date.now() + REFRESH_MS;

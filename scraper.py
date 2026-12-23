@@ -2,9 +2,10 @@
 """Pages Dashboard 健康检查：自动发现开启了 GitHub Pages 的仓库，检查定时任务、最近运行、60 天停用倒计时、页面可访问性。
 
 在 GitHub Actions 里用 GITHUB_TOKEN 调 API（1000 次/小时）；本地没有 token 时只有 60 次/小时，一次完整检查约 25 次请求。
+另外检查站点统计接口（site-analytics 用的 Supabase）是否可用；`python scraper.py keepalive` 只做这一项，失败时退出码为 1，给每日保活用。
 只用标准库。
 """
-import json, os, re, urllib.error, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -16,6 +17,9 @@ CST = timezone(timedelta(hours=8))
 INACTIVE_DAYS = 60          # 公开仓库 60 天无活动，定时任务会被 GitHub 停用
 UA = "pages-dashboard-health"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+# 站点统计的上报接口，和 site-analytics/track.js 用的是同一个地址和公开 key（本来就写在网页里，不是密钥）
+ANALYTICS_URL = "https://maicvqkbksangtneiinn.supabase.co/rest/v1/rpc/track"
+ANALYTICS_KEY = "sb_publishable_hC7TZyHP5UHoRTv2KPMAPA_Xlp9X4Ra"
 
 
 def api(path):
@@ -42,6 +46,38 @@ def page_status(url):
         return e.code
     except Exception:
         return 0
+
+
+def check_analytics(tries=3, wait=5):
+    """统计接口可用性：调一次 track()。site 为空的事件会被函数过滤掉，所以只查库、不写入，正常返回 0。
+
+    请求会真实查询 events 表，同时起到保活作用（Supabase 免费项目 7 天没有数据库活动会被暂停，暂停后域名解析不到）。
+    """
+    body = json.dumps({"batch": [{"vid": "health-check", "site": "", "type": "pv"}]}).encode()
+    status, ms, err = 0, None, ""
+    for i in range(tries):
+        if i:
+            time.sleep(wait)
+        t0 = time.monotonic()
+        try:
+            req = urllib.request.Request(ANALYTICS_URL, data=body, method="POST", headers={
+                "User-Agent": UA, "Content-Type": "application/json", "apikey": ANALYTICS_KEY})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                status, text = r.status, r.read().decode("utf-8", "ignore").strip()
+            ms = round((time.monotonic() - t0) * 1000)
+            err = "" if status == 200 and text == "0" else f"返回内容不对（{status}：{text[:60]}）"
+        except urllib.error.HTTPError as e:
+            status, err = e.code, f"接口返回 {e.code}"
+        except Exception as e:
+            status, err = 0, f"无法访问，Supabase 项目可能被暂停（{str(getattr(e, 'reason', e))[:80]}）"
+        if not err:
+            break
+    return {
+        "key": "analytics", "name": "统计接口", "url": f"https://{OWNER.lower()}.github.io/site-analytics/",
+        "level": "error" if err else "ok", "status": status, "latency_ms": None if err else ms,
+        "checked_at": datetime.now(CST).isoformat(timespec="seconds"),
+        "issues": [{"level": "error", "text": f"统计接口：{err}"}] if err else [],
+    }
 
 
 def parse_time(s):
@@ -138,13 +174,16 @@ def main():
     with ThreadPoolExecutor(max_workers=6) as ex:
         results = list(ex.map(lambda r: _safe(check_repo, r), pages))
     results.sort(key=lambda x: ({"error": 0, "warn": 1, "ok": 2}.get(x["level"], 3), x["pushed_at"] and -parse_time(x["pushed_at"]).timestamp()))
+    analytics = check_analytics()
     data = {
         "updated": datetime.now(CST).isoformat(timespec="seconds"),   # 每次都变 = 心跳
         "owner": OWNER,
         "authenticated": bool(TOKEN),
+        "services": [analytics],
         "repos": results,
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    print(f"{analytics['level']:5} {analytics['name']} status={analytics['status']} {analytics['latency_ms']}ms", [i["text"] for i in analytics["issues"]])
     for x in results:
         print(f"{x['level']:5} {x['name']:20} wf={len(x['workflows'])} page={x['page_status']} left={x['days_left']}d", [i["text"] for i in x["issues"]])
 
@@ -160,4 +199,8 @@ def _safe(fn, r):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["keepalive"]:
+        res = check_analytics(tries=5, wait=20)
+        print(json.dumps(res, ensure_ascii=False))
+        sys.exit(0 if res["level"] == "ok" else 1)
     main()

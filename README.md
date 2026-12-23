@@ -32,6 +32,7 @@
 ```
 
 - 每格整张可点击进站；标题前的黄 / 红点表示该站健康检查有问题
+- 顶栏「统计接口」胶囊：站点统计用的 Supabase 是否可用（读 health.json 的 `services`），异常时整个变红，点击进统计后台
 - 顶栏健康胶囊：正常 / 注意 / 异常 / 待检查数量；小圆点悬停显示站名和问题，点击跳到该仓库 Actions
 - 行情为什么动卡片（2×2，排在第一屏大卡片之后）：有待处理事项时顶部显示「⚠ N 项待处理」（有网站问题标红，只有行情异常标橙，读 `data.json` 的 `alerts`）；上方是 A 股看盘指标（市场热度、涨停 / 跌停 / 炸板、两市成交额及较上日），中间是今日最显著的 4 段异动和每段排第一的可能原因，下方是影响市场的大事前 2；点异动行直达该段异动归因，点大事直达站内新闻详情，其余位置进 MarketWhy 首页。读 `market-why/data.json` 和 `analysis.json`（后者取不到时只是不显示看盘指标）
 - 攻略地图卡片（2×2，固定在第一屏右上角）：背景是点亮的中国地图，实时读 `travel-guide-map/guides.json` 和 `china-lite.json`，做完新城市推送上线后自动点亮
@@ -75,6 +76,7 @@ GitHub Actions：health.yml（北京时间每小时第 41 分钟 / 手动 / 改�
   ↓ GitHub API：列出 climb0516 所有 has_pages 仓库 → 各仓库 workflows、最近 15 次运行
   ↓ raw.githubusercontent.com 读 workflow 文件解析 cron（不占 API 额度）
   ↓ HEAD 各站页面检查返回码
+  ↓ 调一次站点统计接口（Supabase 的 track()，只查不写）→ services
   ↓ 判定 ok / warn / error → 写入 health.json 并 commit（updated 每次都变 = 心跳，自身不会因不活跃被停用）
        ↓
 GitHub Pages（index.html 大屏 / detail.html 详情）
@@ -182,6 +184,7 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | 最近一次运行失败 | `last_run.conclusion` | 已完成且不是 `success` / `skipped` | error |
 | 太久没运行 | `cron_interval_hours()` + `last_scheduled_at` / 最近任意一次运行 | 距今超过 `间隔 × 2 + 1` 小时 | warn |
 | 停用倒计时 | `days_left = INACTIVE_DAYS − idle_days`，`INACTIVE_DAYS = 60` | 有 cron 且剩余 < 14 天：> 0 天 warn，≤ 0 天 error | warn / error |
+| 统计接口不可用 | `check_analytics()` → `services[]` | 重试 3 次仍不是 200 / 返回值不是 0 | error |
 | 检查本身出错 | `_safe()` | 任何异常 | warn（「健康检查失败」） |
 
 - `cron_interval_hours()` 粗估间隔：小时位是 `*` → 1 小时；`*/n` → n 小时；逗号列表 → 24 ÷ 个数；日或星期有限定 → 168 小时（一周）；其余 → 24 小时
@@ -201,6 +204,9 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
   "updated": "2026-11-03T18:00:12+08:00",   北京时间，每次运行都变（心跳）
   "owner": "climb0516",
   "authenticated": true,                     是否带 token 运行
+  "services": [                              站点以外的公共服务，目前只有统计接口
+    {"key": "analytics", "name": "统计接口", "url", "level": "ok", "status": 200, "latency_ms": 350, "checked_at", "issues": []}
+  ],
   "repos": [
     {
       "name": "market-board",
@@ -305,6 +311,7 @@ python3 -m http.server 8797
 | 触发方式 | 时机 |
 |---------|------|
 | GitHub Actions 定时任务（`health.yml`） | cron `41 * * * *`（UTC）= 北京时间每小时第 41 分钟，错开各站抓取高峰；GitHub 定时任务常有延迟 |
+| 统计接口保活（`keepalive.yml`） | cron `13 2 * * *`（UTC）= 每天北京时间 10:13，也可手动运行；`python scraper.py keepalive` 对统计用的 Supabase 做一次真实查询（不写数据），避免免费项目 7 天没活动被自动暂停；失败时任务变红 |
 | push 到 main | 只有改了 `scraper.py` 或 `.github/workflows/health.yml` 才触发 |
 | 手动 dispatch | Actions 页面「Run workflow」 |
 | 页面自动刷新 | 大屏、详情模式每 10 分钟重新读 health.json 和各站数据 |

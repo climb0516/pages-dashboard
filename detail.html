@@ -783,7 +783,7 @@ function updatedOf(data) {
 // ── 今日要点 ──
 function renderStrip() {
   const h = HEALTH?.repos || [];
-  const bad = h.filter(r => r.level === 'error').length, warn = h.filter(r => r.level === 'warn').length;
+  const bad = [...h, ...(HEALTH?.services || [])].filter(r => r.level === 'error').length, warn = h.filter(r => r.level === 'warn').length;
   const items = [
     KPI.macro || { k: '下一个高影响事件', v: '—', s: '' },
     KPI.fx || { k: 'USD/CNY', v: '—', s: '' },
@@ -800,7 +800,7 @@ function renderStrip() {
 function renderHealth() {
   if (!HEALTH) { $('#aside').innerHTML = '<div class="panel health"><h3>🩺 站点健康</h3><div class="skeleton"></div></div>'; return; }
   const rs = HEALTH.repos;
-  const n = l => rs.filter(r => r.level === l).length;
+  const n = l => [...rs, ...(HEALTH.services || [])].filter(r => r.level === l).length;
   const LV = { ok: 'var(--ok)', warn: 'var(--warn)', error: 'var(--err)' };
   const sites = rs.map(r => {
     const wf = r.workflows || [];
@@ -820,11 +820,17 @@ function renderHealth() {
       ${r.issues.map(i => `<div class="issue" style="color:${i.level === 'error' ? 'var(--err)' : 'var(--warn)'}">${esc(i.text)}</div>`).join('')}
     </div>`;
   }).join('');
+  const services = (HEALTH.services || []).map(x => `<div class="site">
+      <div class="site-top"><span class="dot" style="background:${LV[x.level] || 'var(--text-3)'}"></span>
+        <a class="name" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a></div>
+      <div class="info"><span>${x.level === 'ok' ? `正常 · 响应 ${x.latency_ms} 毫秒` : '异常'}</span><span>检查于 ${ago(x.checked_at)}</span></div>
+      ${(x.issues || []).map(i => `<div class="issue" style="color:var(--err)">${esc(i.text)}</div>`).join('')}
+    </div>`).join('');
   $('#aside').innerHTML = `<div class="panel health">
     <h3>🩺 站点健康</h3>
     <div class="sum"><span style="color:var(--ok)">● 正常 ${n('ok')}</span><span style="color:var(--warn)">● 注意 ${n('warn')}</span><span style="color:var(--err)">● 异常 ${n('error')}</span><span>检查于 ${ago(HEALTH.updated)}</span></div>
-    ${sites}
-    <div class="foot" style="margin-top:10px">每小时由 GitHub Actions 自动检查：页面能否访问、定时任务是否被停用、最近一次运行是否失败、是否太久没运行。自动发现所有开启了 Pages 的仓库。</div>
+    ${services}${sites}
+    <div class="foot" style="margin-top:10px">每小时由 GitHub Actions 自动检查：页面能否访问、定时任务是否被停用、最近一次运行是否失败、是否太久没运行，以及站点统计接口是否可用。自动发现所有开启了 Pages 的仓库。</div>
   </div>`;
 }
 
