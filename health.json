@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:49:23+08:00",
+ "updated": "2026-12-23T20:50:36+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -7,16 +7,11 @@
    "key": "analytics",
    "name": "统计接口",
    "url": "https://climb0516.github.io/site-analytics/",
-   "level": "error",
-   "status": 0,
-   "latency_ms": null,
-   "checked_at": "2026-12-23T20:49:23+08:00",
-   "issues": [
-    {
-     "level": "error",
-     "text": "统计接口：无法访问，Supabase 项目可能被暂停（[Errno -2] Name or service not known）"
-    }
-   ]
+   "level": "ok",
+   "status": 200,
+   "latency_ms": 820,
+   "checked_at": "2026-12-23T20:50:36+08:00",
+   "issues": []
   }
  ],
  "repos": [
@@ -97,7 +92,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-23T12:48:51Z",
+   "pushed_at": "2026-12-23T12:49:24Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -112,11 +107,11 @@
      "last_run": {
       "status": "in_progress",
       "conclusion": null,
-      "event": "push",
-      "created_at": "2026-12-23T12:48:53Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51336182263"
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-23T12:50:19Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51336455372"
      },
-     "last_success_at": "2026-12-23T06:29:32Z",
+     "last_success_at": "2026-12-23T12:48:53Z",
      "last_scheduled_at": "2026-12-23T06:29:32Z"
     },
     {
@@ -126,7 +121,13 @@
      "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
      "cron": "13 2 * * *",
      "interval_h": 24,
-     "last_run": null,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-23T12:50:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51336444930"
+     },
      "last_success_at": null,
      "last_scheduled_at": null
     }
