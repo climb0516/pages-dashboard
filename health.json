@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:28:30+08:00",
+ "updated": "2026-12-25T09:44:39+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,51 +9,20 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1413,
-   "checked_at": "2026-12-25T05:28:30+08:00",
+   "latency_ms": 1578,
+   "checked_at": "2026-12-25T09:44:39+08:00",
    "issues": []
   }
  ],
  "repos": [
-  {
-   "name": "market-why",
-   "page": "https://climb0516.github.io/market-why/",
-   "repo_url": "https://github.com/climb0516/market-why",
-   "description": "",
-   "pushed_at": "2026-12-24T21:15:24Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "MarketWhy Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
-     "cron": "7,22,37,52 * * * 1-5",
-     "interval_h": 1,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T21:14:21Z",
-      "url": "https://github.com/climb0516/market-why/actions/runs/51668143982"
-     },
-     "last_success_at": "2026-12-24T21:14:21Z",
-     "last_scheduled_at": "2026-12-24T21:14:21Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
   {
    "name": "hot-news",
    "page": "https://climb0516.github.io/hot-news/",
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-24T21:13:44Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -74,35 +43,102 @@
      "last_scheduled_at": "2026-12-24T21:13:27Z"
     }
    ],
-   "issues": [],
-   "level": "ok"
+   "issues": [
+    {
+     "level": "warn",
+     "text": "Hot List Scraper：超过 3 小时没有运行"
+    }
+   ],
+   "level": "warn"
   },
   {
-   "name": "game-deals",
-   "page": "https://climb0516.github.io/game-deals/",
-   "repo_url": "https://github.com/climb0516/game-deals",
+   "name": "market-why",
+   "page": "https://climb0516.github.io/market-why/",
+   "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
-   "pushed_at": "2026-12-24T20:44:27Z",
+   "pushed_at": "2026-12-25T01:28:17Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
    "workflows": [
     {
-     "name": "Deals Scraper",
+     "name": "MarketWhy Scraper",
      "path": ".github/workflows/scrape.yml",
      "state": "active",
-     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
-     "cron": "13 */6 * * *",
-     "interval_h": 6,
+     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
+     "cron": "7,22,37,52 * * * 1-5",
+     "interval_h": 1,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-24T20:39:44Z",
-      "url": "https://github.com/climb0516/game-deals/actions/runs/51663257073"
+      "created_at": "2026-12-25T01:26:00Z",
+      "url": "https://github.com/climb0516/market-why/actions/runs/51701580953"
      },
-     "last_success_at": "2026-12-24T20:39:44Z",
-     "last_scheduled_at": "2026-12-24T20:39:44Z"
+     "last_success_at": "2026-12-25T01:26:00Z",
+     "last_scheduled_at": "2026-12-25T01:26:00Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "hz-weekend",
+   "page": "https://climb0516.github.io/hz-weekend/",
+   "repo_url": "https://github.com/climb0516/hz-weekend",
+   "description": "",
+   "pushed_at": "2026-12-25T01:23:41Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "HZ Weekend Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-25T01:19:57Z",
+      "url": "https://github.com/climb0516/hz-weekend/actions/runs/51700785286"
+     },
+     "last_success_at": "2026-12-25T01:19:57Z",
+     "last_scheduled_at": "2026-12-25T01:19:57Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "short-drama",
+   "page": "https://climb0516.github.io/short-drama/",
+   "repo_url": "https://github.com/climb0516/short-drama",
+   "description": "",
+   "pushed_at": "2026-12-25T01:18:01Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Drama News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-25T01:16:57Z",
+      "url": "https://github.com/climb0516/short-drama/actions/runs/51700399446"
+     },
+     "last_success_at": "2026-12-25T01:16:57Z",
+     "last_scheduled_at": "2026-12-25T01:16:57Z"
     }
    ],
    "issues": [],
@@ -113,7 +149,7 @@
    "page": "https://climb0516.github.io/match-day/",
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
-   "pushed_at": "2026-12-24T19:56:15Z",
+   "pushed_at": "2026-12-25T00:04:24Z",
    "idle_days": 0.1,
    "days_left": 59.9,
    "page_status": 200,
@@ -129,11 +165,11 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-24T19:53:36Z",
-      "url": "https://github.com/climb0516/match-day/actions/runs/51656603252"
+      "created_at": "2026-12-25T00:01:45Z",
+      "url": "https://github.com/climb0516/match-day/actions/runs/51690627018"
      },
-     "last_success_at": "2026-12-24T19:53:36Z",
-     "last_scheduled_at": "2026-12-24T19:53:36Z"
+     "last_success_at": "2026-12-25T00:01:45Z",
+     "last_scheduled_at": "2026-12-25T00:01:45Z"
     }
    ],
    "issues": [],
@@ -144,7 +180,7 @@
    "page": "https://climb0516.github.io/market-board/",
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
-   "pushed_at": "2026-12-24T18:56:22Z",
+   "pushed_at": "2026-12-24T23:36:02Z",
    "idle_days": 0.1,
    "days_left": 59.9,
    "page_status": 200,
@@ -160,11 +196,152 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-24T18:55:52Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/51648080796"
+      "created_at": "2026-12-24T23:35:22Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/51687302784"
      },
-     "last_success_at": "2026-12-24T18:55:52Z",
-     "last_scheduled_at": "2026-12-24T18:55:52Z"
+     "last_success_at": "2026-12-24T23:35:22Z",
+     "last_scheduled_at": "2026-12-24T23:35:22Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "recall-watch",
+   "page": "https://climb0516.github.io/recall-watch/",
+   "repo_url": "https://github.com/climb0516/recall-watch",
+   "description": "",
+   "pushed_at": "2026-12-24T23:18:03Z",
+   "idle_days": 0.1,
+   "days_left": 59.9,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Recall Watch Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/recall-watch/blob/main/.github/workflows/scrape.yml",
+     "cron": "41 */6 * * *",
+     "interval_h": 6,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T23:13:26Z",
+      "url": "https://github.com/climb0516/recall-watch/actions/runs/51684415412"
+     },
+     "last_success_at": "2026-12-24T23:13:26Z",
+     "last_scheduled_at": "2026-12-24T23:13:26Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "ios-dev-news",
+   "page": "https://climb0516.github.io/ios-dev-news/",
+   "repo_url": "https://github.com/climb0516/ios-dev-news",
+   "description": "",
+   "pushed_at": "2026-12-24T23:04:07Z",
+   "idle_days": 0.1,
+   "days_left": 59.9,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "iOS Dev News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 */6 * * *",
+     "interval_h": 6,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T23:03:57Z",
+      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/51683124809"
+     },
+     "last_success_at": "2026-12-24T23:03:57Z",
+     "last_scheduled_at": "2026-12-24T23:03:57Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "game-deals",
+   "page": "https://climb0516.github.io/game-deals/",
+   "repo_url": "https://github.com/climb0516/game-deals",
+   "description": "",
+   "pushed_at": "2026-12-24T22:49:41Z",
+   "idle_days": 0.1,
+   "days_left": 59.9,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Deals Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
+     "cron": "13 */6 * * *",
+     "interval_h": 6,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T22:48:54Z",
+      "url": "https://github.com/climb0516/game-deals/actions/runs/51681141046"
+     },
+     "last_success_at": "2026-12-24T22:48:54Z",
+     "last_scheduled_at": "2026-12-24T22:48:54Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2026-12-24T21:28:32Z",
+   "idle_days": 0.2,
+   "days_left": 59.8,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "created_at": "2026-12-25T01:44:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51703903359"
+     },
+     "last_success_at": "2026-12-24T21:28:14Z",
+     "last_scheduled_at": "2026-12-25T01:44:16Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T08:52:58Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51549715992"
+     },
+     "last_success_at": "2026-12-24T08:52:58Z",
+     "last_scheduled_at": "2026-12-24T08:52:58Z"
     }
    ],
    "issues": [],
@@ -176,8 +353,8 @@
    "repo_url": "https://github.com/climb0516/holiday-planner",
    "description": "",
    "pushed_at": "2026-12-24T18:55:21Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -202,75 +379,13 @@
    "level": "ok"
   },
   {
-   "name": "hz-weekend",
-   "page": "https://climb0516.github.io/hz-weekend/",
-   "repo_url": "https://github.com/climb0516/hz-weekend",
-   "description": "",
-   "pushed_at": "2026-12-24T18:47:25Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "HZ Weekend Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T18:44:22Z",
-      "url": "https://github.com/climb0516/hz-weekend/actions/runs/51646357008"
-     },
-     "last_success_at": "2026-12-24T18:44:22Z",
-     "last_scheduled_at": "2026-12-24T18:44:22Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "short-drama",
-   "page": "https://climb0516.github.io/short-drama/",
-   "repo_url": "https://github.com/climb0516/short-drama",
-   "description": "",
-   "pushed_at": "2026-12-24T18:43:01Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Drama News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T18:41:31Z",
-      "url": "https://github.com/climb0516/short-drama/actions/runs/51645929048"
-     },
-     "last_success_at": "2026-12-24T18:41:31Z",
-     "last_scheduled_at": "2026-12-24T18:41:31Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
    "name": "savings-rates",
    "page": "https://climb0516.github.io/savings-rates/",
    "repo_url": "https://github.com/climb0516/savings-rates",
    "description": "",
    "pushed_at": "2026-12-24T16:13:47Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -295,123 +410,13 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-24T15:54:01Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "schedule",
-      "created_at": "2026-12-24T21:28:14Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51670100123"
-     },
-     "last_success_at": "2026-12-24T15:53:41Z",
-     "last_scheduled_at": "2026-12-24T21:28:14Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T08:52:58Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51549715992"
-     },
-     "last_success_at": "2026-12-24T08:52:58Z",
-     "last_scheduled_at": "2026-12-24T08:52:58Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "recall-watch",
-   "page": "https://climb0516.github.io/recall-watch/",
-   "repo_url": "https://github.com/climb0516/recall-watch",
-   "description": "",
-   "pushed_at": "2026-12-24T14:27:37Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Recall Watch Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/recall-watch/blob/main/.github/workflows/scrape.yml",
-     "cron": "41 */6 * * *",
-     "interval_h": 6,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T14:22:10Z",
-      "url": "https://github.com/climb0516/recall-watch/actions/runs/51603718640"
-     },
-     "last_success_at": "2026-12-24T14:22:10Z",
-     "last_scheduled_at": "2026-12-24T14:22:10Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "ios-dev-news",
-   "page": "https://climb0516.github.io/ios-dev-news/",
-   "repo_url": "https://github.com/climb0516/ios-dev-news",
-   "description": "",
-   "pushed_at": "2026-12-24T14:08:22Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "iOS Dev News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 */6 * * *",
-     "interval_h": 6,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T14:08:09Z",
-      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/51601326375"
-     },
-     "last_success_at": "2026-12-24T14:08:09Z",
-     "last_scheduled_at": "2026-12-24T14:08:09Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
    "name": "home-prices",
    "page": "https://climb0516.github.io/home-prices/",
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-24T08:54:32Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -441,8 +446,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2026-12-24T08:22:45Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -472,8 +477,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-24T07:49:35Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -503,8 +508,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-24T07:18:00Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -534,8 +539,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-24T07:07:39Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -565,8 +570,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-24T06:53:33Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -596,8 +601,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-24T06:53:12Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -627,8 +632,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-24T06:35:32Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -658,8 +663,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2026-12-24T06:09:53Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -689,8 +694,8 @@
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
    "description": "北宋王希孟《千里江山图》真迹扫描长卷，铺满窗口自动展卷（公有领域图像）",
    "pushed_at": "2026-12-24T05:06:15Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -702,8 +707,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2026-12-24T03:50:23Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -733,8 +738,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-24T03:32:37Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -764,8 +769,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-24T03:02:31Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -795,8 +800,8 @@
    "repo_url": "https://github.com/climb0516/poker-score",
    "description": "",
    "pushed_at": "2026-11-30T10:56:30Z",
-   "idle_days": 24.4,
-   "days_left": 35.6,
+   "idle_days": 24.6,
+   "days_left": 35.4,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -808,8 +813,8 @@
    "repo_url": "https://github.com/climb0516/travel-guide-map",
    "description": "",
    "pushed_at": "2026-11-26T07:07:47Z",
-   "idle_days": 28.6,
-   "days_left": 31.4,
+   "idle_days": 28.8,
+   "days_left": 31.2,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -821,8 +826,8 @@
    "repo_url": "https://github.com/climb0516/site-analytics",
    "description": "",
    "pushed_at": "2026-11-21T14:24:52Z",
-   "idle_days": 33.3,
-   "days_left": 26.7,
+   "idle_days": 33.5,
+   "days_left": 26.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -834,8 +839,8 @@
    "repo_url": "https://github.com/climb0516/Climb0516.github.io",
    "description": "基于Hexo创建的个人blog网站",
    "pushed_at": "2026-11-21T14:15:09Z",
-   "idle_days": 33.3,
-   "days_left": 26.7,
+   "idle_days": 33.5,
+   "days_left": 26.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -847,8 +852,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 33.3,
-   "days_left": 26.7,
+   "idle_days": 33.5,
+   "days_left": 26.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
