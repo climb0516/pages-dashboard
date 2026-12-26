@@ -229,7 +229,7 @@ def rule_exam(d, now, get):
 
 def rule_home(d, now, get):
     return (too_old(d["summary"]["month"], 60, "70 城房价", now)
-            + too_old(top(get("hz_market.json")["months"]), 55, "杭州二手房成交", now))
+            + too_old(top(get("hz_market.json")["months"]), 75, "杭州二手房成交", now))   # 从当月 1 号算起，月报次月初才发，正常最多 66 天左右
 
 
 CONTENT_RULES = {
@@ -240,7 +240,7 @@ CONTENT_RULES = {
     "food-prices": lambda d, now, get: too_old(top(x.get("date") for x in d["xinfadi"].values()), 7, "新发地菜价", now),
     "market-why": lambda d, now, get: too_old(get("analysis.json")["date"], 12, "A 股看盘", now),
     "nasdaq-dca": lambda d, now, get: (too_old(top(x.get("nav_date") for x in d["funds"]), 12, "基金净值", now)
-                                       + too_old(d.get("direct_updated_at"), 60, "直销限额（人工维护）", now)),
+                                       + too_old(d.get("direct_updated_at"), 14, "直销限额", now)),
     "savings-rates": lambda d, now, get: too_old(top(x.get("date") for x in d["lpr"]), 45, "LPR", now)
                                          + too_old(get("others.json").get("updated"), 90, "中小银行利率（人工维护）", now),
     # 今日看点由页面从红果榜单现算；旧的人工推荐 picks.json 页面已不读取，不检查
