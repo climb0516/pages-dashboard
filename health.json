@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:47:42+08:00",
+ "updated": "2026-12-26T23:52:28+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,12 +9,84 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1206,
-   "checked_at": "2026-12-26T23:47:42+08:00",
+   "latency_ms": 1218,
+   "checked_at": "2026-12-26T23:52:28+08:00",
    "issues": []
   }
  ],
  "repos": [
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2026-12-26T15:47:43Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.2,
+     "limit_h": 24,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "created_at": "2026-12-26T15:52:04Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51971010904"
+     },
+     "last_success_at": "2026-12-26T15:47:19Z",
+     "last_scheduled_at": "2026-12-26T15:52:04Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 23.9,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-26T08:40:08Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51923086055"
+     },
+     "last_success_at": "2026-12-26T08:40:08Z",
+     "last_scheduled_at": "2026-12-26T08:40:08Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "waiting",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-26T15:47:45Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51970503292"
+     },
+     "last_success_at": "2026-12-26T15:16:57Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
   {
    "name": "savings-rates",
    "page": "https://climb0516.github.io/savings-rates/",
@@ -61,78 +133,6 @@
      "data.json:Google News": "2026-12-26T23:35:19+08:00"
     }
    },
-   "level": "ok"
-  },
-  {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-26T15:16:53Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.0,
-     "limit_h": 24,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-26T15:47:19Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51970453757"
-     },
-     "last_success_at": "2026-12-26T15:16:29Z",
-     "last_scheduled_at": "2026-12-26T09:00:53Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T08:40:08Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51923086055"
-     },
-     "last_success_at": "2026-12-26T08:40:08Z",
-     "last_scheduled_at": "2026-12-26T08:40:08Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-26T15:16:57Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51966875419"
-     },
-     "last_success_at": "2026-12-26T15:16:57Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
    "level": "ok"
   },
   {
