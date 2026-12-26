@@ -373,16 +373,18 @@ const CARDS = [
       <div class="rows">${ev.slice(1).map((e, i) => `<div class="row" ${e.id ? `data-go="#/item/event/${e.id}"` : ''}><span class="rk ${i < 2 ? 'top' : ''}">${i + 2}</span>${e.image ? `<i class="th" style="background-image:${bgUrl(e.image)}"></i>` : ''}<span class="ell">${esc(e.title)}</span><span class="r">${e.platforms.length} 个平台</span></div>`).join('')}</div>`;
   } },
 
-  // 短剧：封面铺满，每 8 秒换一部
-  { key: 'drama', repo: 'short-drama', cover: true, load: () => Promise.all([getJSON(ORIGIN + 'short-drama/picks.json'), getJSON(ORIGIN + 'short-drama/data.json')]), render([p]) {
-    const items = p.items.filter(i => i.cover).slice(0, 6);
+  // 短剧：红果热播榜前 6，封面铺满，每 8 秒换一部
+  { key: 'drama', repo: 'short-drama', cover: true, load: () => getJSON(ORIGIN + 'short-drama/data.json'), render(d) {
+    const src = i => new URL(i.cover, ORIGIN + 'short-drama/').href;
+    const h = d.hongguo, items = h.boards.all.slice(0, 6).map((id, n) => ({ ...h.items[id], rank: n + 1 })).filter(i => i.name && i.cover);
+    if (DRAMA[0]?.id !== items[0]?.id) items.forEach(i => { new Image().src = src(i); });   // 先把封面下载好，轮播切换时不闪空白
     DRAMA = items;
     const i = items[dramaIdx % (items.length || 1)];
-    if (!i) return label('本周热门短剧', 'short-drama') + '<div class="loading">暂无</div>';
-    GO.drama = '#/item/pick/' + encodeURIComponent(i.title);
-    return `<div class="bg" style="background-image:${bgUrl(ORIGIN + 'short-drama/' + i.cover)}"></div>` + label('本周热门短剧', 'short-drama') +
-      `<div class="body"><span class="chip">${esc(i.form)}</span><span class="sub">${esc((i.rank_note || '').split('；')[0])}</span>
-        <div class="tt">${esc(i.title)}</div><div class="sub ell">本周热播 ${p.items.length} 部 · ${dramaIdx % items.length + 1}/${items.length}</div></div>`;
+    if (!i) return label('短剧热播榜', 'short-drama') + '<div class="loading">暂无</div>';
+    GO.drama = '#/item/hg/' + encodeURIComponent(i.id);
+    return `<div class="bg" style="background-image:${bgUrl(src(i))}"></div>` + label('短剧热播榜', 'short-drama') +
+      `<div class="body"><span class="chip">${esc(i.form)}</span><span class="sub">第 ${i.rank} 名${i.score ? ` · ${i.score} 分` : ''}</span>
+        <div class="tt">${esc(i.name)}</div><div class="sub ell">红果 ${md(h.date)} · 热度 ${Math.round(i.heat / 1e4)} 万</div></div>`;
   } },
 
   // 行情为什么动：A股看盘指标（analysis.json）+ 今日最显著的 4 段异动及可能原因 + 影响市场的大事前 2（data.json）

@@ -57,7 +57,7 @@
 | ⚡ 科技动态 | tech-news | 最新 6 条（直连 Supabase） |
 | 🍎 iOS 开发动态 | ios-dev-news | 最新 Xcode / iOS 正式版与进行中的 Beta / RC，7 天动态数，30 天内发版的库 |
 | 📱 AppWatch 竞品 | appstore-tracker | 长桥、富途财经榜排名与评分，吐槽最多的主题，7 天内发版的竞品 |
-| 🎬 短剧 | short-drama | 本周推荐前 3（带封面），AI 影响舆论温度条 |
+| 🎬 短剧 | short-drama | 红果热播榜前 3（带封面、数据日期），AI 影响舆论温度条 |
 
 - **站点健康**（右栏）：自动发现所有开启了 Pages 的仓库，逐个显示
   - 页面能否访问
@@ -85,7 +85,7 @@ GitHub Actions：health.yml（上次检查后约 30 分钟 / 每小时第 41 分
 GitHub Pages（index.html 大屏 / detail.html 详情）
   ├─ sites.js → 站点清单（分组、名称、类型），健康点和「工具 / 新站点」格
   ├─ 读同目录 health.json → 站点健康
-  ├─ 直接读各站线上 data.json / picks.json / exams.json / guides.json 等（同域名 climb0516.github.io，无跨域问题）
+  ├─ 直接读各站线上 data.json / exams.json / guides.json 等（同域名 climb0516.github.io，无跨域问题）
   └─ tech-news 的 Supabase（页面公开的 anon 只读 key）→ 科技动态卡片
        ↓
 卡片链接带 #/item/<类型>/<id> → 打开目标站对应条目的详情抽屉
@@ -109,7 +109,7 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | tech-news | Supabase `news_items`：`title,source,date,url` |
 | ios-dev-news | `items[].{kind,platform,stage,version,date}`、`libs[].{name,version,date,url}` |
 | appstore-tracker | `apps[].{key,name,rank,rating,version,version_date,region,url,review_stats.topics}`、`topics` |
-| short-drama | `picks.json` 的 `items[].{title,form,rank_note,cover}`、`data.json` 的 `ai[].{time,sentiment}` |
+| short-drama | `hongguo.{date,boards.all[],items[id].{id,name,form,heat,score,cover}}`、`ai[].{time,sentiment}` |
 | market-board（oilgold.json） | `oil.{next_window,estimate,national}`、`gold.quotes.au9999` |
 | savings-rates | `deposit.rates`、`bonds[].{start,end,kind,items[].{term,rate}}` |
 | health-weekly | `weeks[0].{week,outpatient,level}` |
@@ -170,7 +170,7 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | exam | exam-calendar | `exams.json` | 有 |
 | match | match-day | `data.json` | 有 |
 | weekly | weekly-new | `data.json` | 有 |
-| drama | short-drama | `picks.json`、`data.json` | 有 |
+| drama | short-drama | `data.json` | 有 |
 | game | game-deals | `data.json` | 有 |
 | car | car-deals | `data.json` | 有 |
 | guide | travel-guide-map | `guides.json`、`china-lite.json` | 有（详情模式只读 `guides.json`） |
@@ -293,7 +293,7 @@ localStorage
 | 卡片 | 目标站 | 路由 |
 |------|-------|------|
 | hot | hot-news | `#/item/event/<id>` |
-| drama | short-drama | `#/item/pick/<标题>` |
+| drama | short-drama | `#/item/hg/<id>` |
 | save | savings-rates | `#/item/rate/0` |
 | dca | nasdaq-dca | `#/list/funds` |
 | weekly | weekly-new | `#/item/movie/<id>` |

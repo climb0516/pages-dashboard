@@ -415,15 +415,17 @@ const SITES = [
   },
   {
     repo: 'short-drama', title: '🎬 短剧', color: '#ff4d8d',
-    load: () => Promise.all([getJSON(ORIGIN + 'short-drama/picks.json'), getJSON(ORIGIN + 'short-drama/data.json')]),
-    render([p, d]) {
+    load: () => getJSON(ORIGIN + 'short-drama/data.json'),
+    render(d) {
+      const h = d.hongguo, top = h.boards.all.map(id => h.items[id]).filter(Boolean).slice(0, 3);
       const week = d.ai.filter(n => within(n.time, 7));
       const c = { positive: 0, neutral: 0, negative: 0 };
       week.forEach(n => c[n.sentiment]++);
       const t = week.length || 1;
-      return `<div class="covers">${p.items.slice(0, 3).map(i => `<a class="cover" href="${ORIGIN}short-drama/" target="_blank" rel="noopener">
-          <div class="img">${i.cover ? `<img src="${ORIGIN}short-drama/${esc(i.cover)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>
-          <b>${esc(i.title)}</b><span>${esc(i.form)} · ${esc(i.rank_note.split('；')[0])}</span></a>`).join('')}</div>
+      return `<div class="mv-h" style="margin-top:0"><span>红果热播榜前三</span><span>数据日期 ${+h.date.slice(5, 7)}/${+h.date.slice(8, 10)}</span></div>
+        <div class="covers">${top.map((i, n) => `<a class="cover" href="${ORIGIN}short-drama/#/item/hg/${encodeURIComponent(i.id)}" target="_blank" rel="noopener">
+          <div class="img">${i.cover ? `<img src="${esc(new URL(i.cover, ORIGIN + 'short-drama/').href)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>
+          <b>${esc(i.name)}</b><span>第 ${n + 1} 名 · ${esc(i.form)} · 热度 ${Math.round(i.heat / 1e4)} 万</span></a>`).join('')}</div>
         <div><div class="row" style="border:0;padding:0 0 6px"><span class="l">AI 影响舆论 · 近 7 天 ${week.length} 篇</span>
           <span class="r"><span style="color:var(--ok)">正 ${c.positive}</span> · 中 ${c.neutral} · <span style="color:var(--err)">负 ${c.negative}</span></span></div>
           <div class="bar"><i style="width:${c.positive / t * 100}%;background:var(--ok)"></i><i style="width:${c.neutral / t * 100}%;background:var(--text-3)"></i><i style="width:${c.negative / t * 100}%;background:var(--err)"></i></div></div>`;
