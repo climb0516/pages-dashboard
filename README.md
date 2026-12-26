@@ -23,6 +23,7 @@
 
 ```
 ┌ ● Pages  10月21日 星期三 ……… 健康胶囊 + 每站一个状态点 · 刷新倒计时 · 时钟 · 全屏 · 详情 ┐
+│ 精选横幅：名画合集（《千里江山图》缓缓展开，右侧 5 件作品直达）                          │
 │ 汇率（2×2，90 日走势）│ 全网热榜（2×2，头图 + 前 5）│ 短剧封面（1×2）│ 高影响事件 │ 3 年定期 │
 │                      │                           │               │ 油价金价   │ 纳指定投 │
 │ 本周上新（海报 ×3）   │ 杭州本周末（展览海报 + 天气）│ 喜加一封面     │ 车市（车图）│ 竞品图标 │
@@ -33,7 +34,8 @@
 
 - 每格整张可点击进站；标题前的黄 / 红点表示该站健康检查有问题
 - 顶栏「统计接口」胶囊：站点统计用的 Supabase 是否可用（读 health.json 的 `services`），异常时整个变红，点击进统计后台
-- 顶栏健康胶囊：正常 / 注意 / 异常 / 待检查数量；小圆点悬停显示站名和问题，点击跳到该仓库 Actions
+- 精选横幅：最上面整行，来自 `sites.js` 里带 `featured` 的站（现在是名画合集）；背景长图 `img/qianli-strip.jpg` 由 qianli-jiangshan 的 `tiles/qianli/h800` 拼接缩小而成，150 秒从卷首展开到卷尾再返回；整条点击进站，缩略图直达对应作品；系统开了「减弱动态效果」时不动。详情模式顶部也有一条简版
+- 顶栏健康胶囊：正常 / 注意 / 异常 / 待检查数量；点文字展开明细，列出有问题的站和原因（手机上也能点）；小圆点悬停显示站名和问题，点击跳到该仓库 Actions
 - 行情为什么动卡片（2×2，排在第一屏大卡片之后）：有待处理事项时顶部显示「⚠ N 项待处理」（有网站问题标红，只有行情异常标橙，读 `data.json` 的 `alerts`）；上方是 A 股看盘指标（市场热度、涨停 / 跌停 / 炸板、两市成交额及较上日），中间是今日最显著的 4 段异动和每段排第一的可能原因，下方是影响市场的大事前 2；点异动行直达该段异动归因，点大事直达站内新闻详情，其余位置进 MarketWhy 首页。读 `market-why/data.json` 和 `analysis.json`（后者取不到时只是不显示看盘指标）
 - 攻略地图卡片（2×2，固定在第一屏右上角）：背景是点亮的中国地图，实时读 `travel-guide-map/guides.json` 和 `china-lite.json`，做完新城市推送上线后自动点亮
 - 站点清单在 `sites.js`（分组、名称、类型），健康点和「工具 / 新站点」小格都从这里读
@@ -61,6 +63,7 @@
   - 页面能否访问
   - 定时任务是否被停用（含「60 天无活动被 GitHub 停用」）
   - 最近一次运行时间、是否失败、是否太久没运行（按该任务最近 14 天的实际间隔放宽，不只看 cron）
+  - **数据有没有悄悄失效**：来源长期失败、返回 0 条、关键字段大面积为空、数据日期过旧（规则见「数据处理规则」）
   - **停用倒计时**：公开仓库 60 天无提交，定时任务会被停用，进度条显示还剩几天
 - 深色 / 浅色主题，手机适配，每 10 分钟自动刷新，倒计时每分钟更新
 
@@ -128,7 +131,7 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 
 ## 数据来源
 
-**汇总的站点**：`sites.js` 里 26 个（财经 4、资讯 4、生活 6、出行娱乐 9、工具 3）；健康检查另外按 GitHub API 自动发现，当前 `health.json` 里 26 个仓库。
+**汇总的站点**：`sites.js` 里 28 个（精选 1、财经 5、资讯 4、生活 6、出行娱乐 9、工具 3）；健康检查另外按 GitHub API 自动发现，当前 `health.json` 里 30 个仓库。
 
 | 来源 | 方式 | 条数/范围 | 备注 |
 |------|------|-----------|------|
@@ -136,6 +139,8 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | GitHub REST API | `/repos/climb0516/<repo>/actions/workflows` + 每个 workflow `runs?per_page=15` | 每个仓库全部 workflow（排除 `dynamic/` 开头的 pages-build-deployment），每个取最近 15 次运行；有 cron 的再取近 14 天的定时运行（最多 100 条） | 一次完整检查约 80 次请求 |
 | raw.githubusercontent.com | 读 workflow 文件，正则取 `cron: '...'` | 每个 workflow 的全部 cron | 不占 API 额度 |
 | 各站页面 | `HEAD https://climb0516.github.io/<repo>/`（用户主页仓库用根地址） | 每站 1 次 | 超时 15 秒 |
+| 各站线上数据文件（健康检查用） | `check_data()`：默认 `data.json`，例外见 `DATA_FILES` | 每站 1–3 个 | 没有 `data.json` 的站跳过；科技动态查 Supabase 最新一条的日期 |
+| 各站数据文件的历史版本 | GitHub API 列提交 + raw 读文件，最多回看 14 天 | 只在某来源刚出问题、又没写最后成功时间时查一次 | 结果记在 `health.json` 的 `data.last_good` |
 | `health.json` | 两个页面读同目录文件 | 1 个 | 由 workflow 约每 30 分钟生成 |
 | 各站线上数据文件 | 浏览器直接 `fetch`（同域名，`cache: 'no-cache'`） | 大屏 24 张卡片 / 详情 21 张卡片，见下表 | 读取失败只影响对应卡片 |
 | tech-news 的 Supabase | REST `news_items`：大屏取 60 条（`id,title,source,date,image_url`）、详情取 6 条（`title,source,date,url`），按 `date.desc,created_at.desc` | — | 页面里是 tech-news 公开的 anon 只读 key（README 不抄写） |
@@ -185,11 +190,18 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | 太久没运行 | `Schedule` + `overdue_limit()` | 距今超过 `limit_h` 小时（算法见下） | warn |
 | 停用倒计时 | `days_left = INACTIVE_DAYS − idle_days`，`INACTIVE_DAYS = 60` | 有 cron 且剩余 < 14 天：> 0 天 warn，≤ 0 天 error | warn / error |
 | 统计接口不可用 | `check_analytics()` → `services[]` | 重试 3 次仍不是 200 / 返回值不是 0 | error |
+| 来源长期失败 | `check_data()`：来源 `ok` 为 false 或 `stale` 为 true | 距最后正常超过 `FAIL_HOURS` = 72 小时 | warn |
+| 来源返回 0 条 | 来源显示成功但 `count` 为 0 | 持续超过 `ZERO_HOURS` = 24 小时；`ZERO_OK` 里的来源除外 | warn |
+| 关键字段大面积为空 | `check_fields()` | 最近几期空值占比 ≥ `EMPTY_RATIO` = 50% | warn |
+| 数据日期过旧 | 文件的 `updated`；内容日期见 `CONTENT_RULES` | 文件 3 天；内容按各自发布周期，见下 | warn |
 | 检查本身出错 | `_safe()` | 任何异常 | warn（「健康检查失败」） |
 
 - **超时阈值 `limit_h`** = max(计划间隔 × 2 + 1, 近 14 天实际间隔的 90 分位 × 2)；一天跑多次的任务最多 24 小时。GitHub 免费定时任务经常延迟或丢弃，写每小时一次的实际一天只跑几次，所以不能只看 cron。实际间隔不足 5 个时，用计划值且不低于 24 小时
 - **非运行日不计时**：`Schedule` 解析全部 cron 的小时、日、月、星期（UTC），完全没有安排的日子（如 `1-5` 的周末）不计入已过时长和实际间隔
 - 「太久没运行」以最近一次定时运行和最近一次任意运行（手动 / push）中较晚的为准，刚上线或刚修好的站不误报；从没跑过的从 workflow 创建时间算
+- **最后正常的时间**取值顺序：来源自己写的 `updated`（market-why 用 `alerts[].since`）→ 上次检查记在 `data.last_good` 的 → 逐个回看仓库历史版本。只看得到「至少这么久」时显示「N 天以上」；修好后下一次检查自动恢复正常
+- **各站内容规则 `CONTENT_RULES`**：财报宏观（未来 14 天没有财报）、呼吸道周报（流感分型空值、周报停更 21 天）、考试日历（≥ 3 项考试没有后续日程）、房价（70 城 60 天、杭州二手房 55 天）、菜价 7 天、A 股看盘 12 天、基金净值 12 天、直销限额 60 天、LPR 45 天、中小银行利率 90 天、短剧推荐 21 天、科技动态 3 天
+- **不误报**：没有这些字段的站不参与判断；站点改了结构或网络读不到时只写日志、不标黄。来源显示正常但内容本身不对（如车市「最新上市」列的是老车）查不出来
 - `idle_days` 按仓库 `pushed_at` 算；`level` 有 error 就是 error，有问题就是 warn，否则 ok
 - 排序：error → warn → ok，同级按最近推送时间倒序
 - 前端：大屏顶栏按 `sites.js` 统计「正常 / 注意 / 异常 / 待检查」，`sites.js` 里有但 health.json 里没有的算「待检查」
@@ -233,6 +245,11 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
           "last_scheduled_at": "..."
         }
       ],
+      "data": {                               数据检查摘要；没有数据文件的站是 null
+        "files": ["fx.json", "market.json", "oilgold.json"],
+        "sources": 19, "bad": 2,              来源总数、有问题的来源数
+        "last_good": {"market.json:行情快照": "2026-12-26T15:24:26+08:00"}   各来源最后正常的时间，结尾带 + 表示「至少这么久」
+      },
       "issues": [{"level": "warn", "text": "Market Board Scraper：超过 24 小时没有运行（平时约 6.1 小时一次）"}],
       "level": "warn"                         ok | warn | error
     }
@@ -248,6 +265,7 @@ window.PAGES_SITES = [
   { repo: 'img2doc', name: '图片转文档', group: '工具', kind: 'tool', desc: '图片转 Word / Markdown', icon: '🖼' },
   { repo: 'Climb0516.github.io', name: "Climb's Zone", group: '工具', kind: 'tool', desc: '个人主页', icon: '🧗', url: 'https://climb0516.github.io/' },
 ]
+featured：放到最上面的精选横幅，{ strip 背景长图, caption 说明, picks: [{ id, title, img }] 直达作品 }
 kind：'data' 有数据文件的站 / 'tool' 静态工具页；url 可选，覆盖默认地址
 ```
 

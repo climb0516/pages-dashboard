@@ -96,6 +96,15 @@
     .hero h1 em { font-style: normal; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .hero p { color: var(--text-2); margin-top: 4px; }
 
+    /* 精选横幅（内容来自 sites.js 的 featured） */
+    .feat { position: relative; display: block; height: 116px; margin-top: 18px; border-radius: 14px; overflow: hidden; isolation: isolate; background: #4a4127; color: #fff; box-shadow: var(--shadow); }
+    .feat i { position: absolute; inset: 0; z-index: -1; background: right center / auto 100% no-repeat; animation: unroll 150s ease-in-out infinite alternate; }
+    @keyframes unroll { from { background-position: 100% 50%; } to { background-position: 0% 50%; } }
+    .feat::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(14,13,9,.82), rgba(14,13,9,.4) 45%, transparent 75%); }
+    .feat div { height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; }
+    .feat b { font-size: 24px; letter-spacing: .02em; line-height: 1.3; } .feat span { font-size: 13px; color: rgba(255,255,255,.85); margin-top: 2px; }
+    @media (prefers-reduced-motion: reduce) { .feat i { animation: none; } }
+
     /* 今日要点 */
     .strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 18px 0 22px; }
     .kpi { padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
@@ -182,7 +191,8 @@
       .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
-      .topbar-inner { padding: 10px 16px; }
+      .topbar-inner { padding: 10px 16px; gap: 8px; } .logo { font-size: 15px; gap: 8px; min-width: 0; } .spacer { min-width: 0; }
+      .feat::before { background: rgba(14,13,9,.55); }
       .logo small, .updated { display: none; }
       .layout { padding: 16px 16px 50px; }
       .hero h1 { font-size: 20px; }
@@ -214,6 +224,7 @@
         <h1 id="greet">你好</h1>
         <p id="today"></p>
       </section>
+      <div id="feat"></div>
       <div class="strip" id="strip"></div>
       <div class="grid" id="grid"></div>
       <div class="restore" id="restore"></div>
@@ -221,6 +232,7 @@
     <aside class="aside" id="aside"></aside>
   </div>
 
+<script src="sites.js"></script>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -830,7 +842,7 @@ function renderHealth() {
     <h3>🩺 站点健康</h3>
     <div class="sum"><span style="color:var(--ok)">● 正常 ${n('ok')}</span><span style="color:var(--warn)">● 注意 ${n('warn')}</span><span style="color:var(--err)">● 异常 ${n('error')}</span><span>检查于 ${ago(HEALTH.updated)}</span></div>
     ${services}${sites}
-    <div class="foot" style="margin-top:10px">每小时由 GitHub Actions 自动检查：页面能否访问、定时任务是否被停用、最近一次运行是否失败、是否太久没运行，以及站点统计接口是否可用。自动发现所有开启了 Pages 的仓库。</div>
+    <div class="foot" style="margin-top:10px">每小时由 GitHub Actions 自动检查：页面能否访问、定时任务是否被停用、最近一次运行是否失败、是否太久没运行，站点统计接口是否可用，以及各数据站的数据有没有悄悄失效（来源长期失败、返回 0 条、关键字段空、日期过旧）。自动发现所有开启了 Pages 的仓库。</div>
   </div>`;
 }
 
@@ -869,6 +881,10 @@ $('#theme').addEventListener('click', () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   applyTheme(t); store.set('theme', t);
 });
+
+const FEAT = (window.PAGES_SITES || []).find(s => s.featured);
+if (FEAT) $('#feat').innerHTML = `<a class="feat" href="${ORIGIN}${FEAT.repo}/" target="_blank" rel="noopener"><i style="background-image:url('${esc(FEAT.featured.strip)}')"></i>
+  <div><b>${esc(FEAT.name)}</b><span>${esc(FEAT.desc)}</span></div></a>`;
 
 greet();
 renderGrid();

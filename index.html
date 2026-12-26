@@ -41,7 +41,7 @@
 
     /* 1920 宽的画布，按窗口宽度等比缩放（zoom）；高度不锁死，卡片多了往下加行、页面上下滚动 */
     #stage { position: relative; width: 1920px; min-height: 1080px;
-      padding: 0 40px 32px; display: grid; grid-template-rows: auto auto; gap: 18px; align-content: start;
+      padding: 0 40px 32px; display: grid; grid-template-rows: auto auto auto; gap: 18px; align-content: start;
       background: radial-gradient(1100px 380px at 50% -120px, rgba(139,156,255,0.10), transparent 70%); }
 
     header { display: flex; align-items: center; gap: 20px; height: 78px; padding-top: 26px; position: sticky; top: 0; z-index: 10;
@@ -66,6 +66,35 @@
     .dots a:hover::after { content: attr(data-t); position: absolute; top: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; background: #000;
       border: 1px solid var(--hair-2); color: var(--text-1); font-size: 12px; padding: 4px 8px; border-radius: 6px; z-index: 5; }
 
+    /* 精选横幅：《千里江山图》从卷首（右端）慢慢展开，整条点击进站，右侧几件作品直达 */
+    .feat { position: relative; height: 190px; border-radius: 18px; overflow: hidden; border: 1px solid var(--hair-2); background: #4a4127; isolation: isolate; }
+    .feat .scroll { position: absolute; top: 0; right: 0; height: 100%; width: auto; max-width: none; z-index: -1; animation: unroll 150s ease-in-out infinite alternate; }
+    @keyframes unroll { from { transform: translateX(0); } to { transform: translateX(calc(100% - var(--fw, 1840px))); } }
+    .feat::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background: linear-gradient(90deg, rgba(14,13,9,.86) 0%, rgba(14,13,9,.55) 26%, rgba(14,13,9,0) 48%); }
+    .feat .all { position: absolute; inset: 0; }                       /* 整条可点 */
+    .feat .txt { position: absolute; left: 28px; top: 0; bottom: 0; width: 520px; display: flex; flex-direction: column; justify-content: center; pointer-events: none; color: #fff; }
+    .feat .txt b { font-size: 40px; font-weight: 700; letter-spacing: .02em; line-height: 1.15; display: flex; align-items: center; gap: 12px; }
+    .feat .txt b .hd { width: 8px; height: 8px; border-radius: 50%; }
+    .feat .txt p { font-size: 15px; color: rgba(255,255,255,.84); margin-top: 8px; }
+    .feat .txt small { font-size: 12.5px; color: rgba(255,255,255,.62); margin-top: 6px; }
+    .feat .picks { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); display: flex; gap: 12px; }
+    .feat .picks a { position: relative; width: 156px; height: 118px; border-radius: 12px; overflow: hidden; background: center / cover no-repeat #2a2618; color: #fff;
+      box-shadow: 0 0 0 1px rgba(255,255,255,.28), 0 8px 22px rgba(0,0,0,.35); transition: transform .2s; }
+    .feat .picks a:hover { transform: translateY(-3px); }
+    .feat .picks span { position: absolute; inset: auto 0 0; padding: 18px 10px 7px; font-size: 13px; font-weight: 600; background: linear-gradient(transparent, rgba(0,0,0,.78)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    @media (prefers-reduced-motion: reduce) { .feat .scroll { animation: none; } }
+
+    /* 健康明细：点顶栏健康胶囊展开，列出有问题的站和原因 */
+    .hp { position: relative; } #hpText { cursor: pointer; }
+    .hp-list { position: absolute; top: 42px; right: 0; width: 620px; max-height: 640px; overflow-y: auto; z-index: 20; background: #101012; border: 1px solid var(--hair-2); border-radius: 14px;
+      padding: 6px 16px; box-shadow: 0 18px 50px rgba(0,0,0,.6); }
+    .hp-list[hidden] { display: none; }
+    .hp-list a { display: block; padding: 10px 0; border-bottom: 1px solid var(--hair); }
+    .hp-list a:last-child { border-bottom: 0; }
+    .hp-list b { display: flex; align-items: center; gap: 8px; font-size: 14px; } .hp-list b i { width: 7px; height: 7px; border-radius: 50%; }
+    .hp-list p { font-size: 13px; line-height: 1.55; color: var(--text-2); padding-left: 15px; margin-top: 2px; white-space: normal; }
+
     /* 便当格：7 列，每行固定高（和原来一屏 5 行时一样），卡片多了自动往下加行 */
     .bento { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-auto-rows: 179px; grid-auto-flow: row dense; gap: 14px; min-height: 0; }
     .card { position: relative; background: var(--card); border: 1px solid var(--hair); border-radius: 18px; padding: 16px 18px;
@@ -76,6 +105,7 @@
     .label .go { margin-left: auto; color: var(--text-3); font-size: 12px; font-weight: 400; flex-shrink: 0; }
     a.card:hover .label .go { color: var(--text-1); }
     .label .hd { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+    .feat[hidden] { display: none; }
     .hd.warn { background: var(--warn); } .hd.error { background: var(--err); }
     .big { font-weight: 600; letter-spacing: -0.035em; line-height: 1; white-space: nowrap; }
     .big small { font-size: .42em; font-weight: 500; color: var(--text-2); letter-spacing: 0; margin-left: 3px; }
@@ -230,6 +260,13 @@
       .k-weekly, .k-weekend, .k-guide { grid-column: 1 / 3 !important; }
       .k-guide { grid-row: span 2 !important; }
       .mv-logo { width: 38px; height: 38px; } .mini .big { font-size: 30px; }
+      .feat { height: 204px; margin-bottom: 10px; }
+      .feat::before { background: linear-gradient(180deg, rgba(14,13,9,.84) 0%, rgba(14,13,9,.55) 42%, rgba(14,13,9,.2) 62%, rgba(14,13,9,.5) 100%); }
+      .feat .txt { left: 16px; right: 16px; width: auto; top: 14px; bottom: auto; } .feat .txt b { font-size: 25px; } .feat .txt p { font-size: 13px; margin-top: 4px; } .feat .txt small { display: none; }
+      .feat .picks { left: 0; right: 0; top: auto; bottom: 0; transform: none; gap: 8px; padding: 4px 16px 14px; overflow-x: auto; scrollbar-width: none; }
+      .feat .picks::-webkit-scrollbar { display: none; }
+      .feat .picks a { width: 104px; height: 76px; flex: none; border-radius: 10px; } .feat .picks span { font-size: 12px; padding: 14px 8px 5px; }
+      .hp-list { left: 0; right: 0; width: auto; top: calc(100% + 6px); max-height: 60vh; }
       header { position: static; height: auto; padding-top: 0; background: none; }
     }
   </style>
@@ -239,13 +276,14 @@
   <header>
     <div class="brand"><b>Pages</b><span id="date"></span></div>
     <div class="spacer"></div>
-    <span class="hp" id="hp"><span id="hpText">检查中…</span><span class="dots" id="dots"></span></span>
+    <span class="hp" id="hp"><span id="hpText">检查中…</span><span class="dots" id="dots"></span><div class="hp-list" id="hpList" hidden></div></span>
     <a class="hp svc" id="svc" href="https://climb0516.github.io/site-analytics/" target="_blank" rel="noopener"><i></i><span id="svcText">统计接口</span></a>
     <span class="meta" id="metaLine"></span>
     <span class="clock" id="clock">--:--</span>
     <button class="pill" id="fs" title="全屏（F）">全屏</button>
     <a class="pill" href="detail.html">详情</a>
   </header>
+  <div class="feat" id="feat" hidden></div>
   <div class="bento" id="bento"></div>
 </div>
 
@@ -286,10 +324,11 @@ const bgUrl = u => `url('${String(u).replace(/'/g, '%27')}')`;
 
 // 卡片外壳：整张卡片是进站链接；标题前的小圆点来自健康检查
 let HEALTH = null;
+const whyOf = h => (h?.issues || []).map(i => i.text).join('；');
 const lvOf = repo => HEALTH?.repos?.find(r => r.name === repo)?.level;
 function label(title, repo) {
   const lv = lvOf(repo);
-  return `<div class="label">${lv === 'warn' || lv === 'error' ? `<i class="hd ${lv}"></i>` : ''}<span class="t">${title}</span><span class="go">${repo} ↗</span></div>`;
+  return `<div class="label">${lv === 'warn' || lv === 'error' ? `<i class="hd ${lv}" title="${esc(whyOf(HEALTH.repos.find(r => r.name === repo)))}"></i>` : ''}<span class="t">${title}</span><span class="go">${repo} ↗</span></div>`;
 }
 const mini = (title, repo, big, l1, l2) => label(title, repo) + `<div class="big">${big}</div><div class="sub l1 ell">${l1}</div><div class="sub l2 ell">${l2}</div>`;
 
@@ -658,11 +697,24 @@ document.addEventListener('click', e => {
 // 工具格：清单里的工具页 + 还没有专属卡片的新站点（自动出现，不用改布局）
 function renderTools() {
   const known = new Set(CARDS.map(c => c.repo));
-  const list = SITES.filter(s => !known.has(s.repo) && (s.kind === 'tool' || s.kind === 'data'));
+  const list = SITES.filter(s => !known.has(s.repo) && !s.featured && (s.kind === 'tool' || s.kind === 'data'));
   const ph = $('#k-tools'); if (!ph) return;
   ph.outerHTML = list.map(s => `<a class="card k-tool" href="${siteUrl(s.repo)}" target="_blank" rel="noopener">
     <div class="label"><span class="t">${s.kind === 'data' ? '新站点' : '工具'}</span><span class="go">↗</span></div>
     <i class="ti">${s.icon || '🧰'}</i><b>${esc(s.name)}</b><span class="d">${esc(s.desc || (s.kind === 'data' ? '还没有专属卡片' : s.repo))}</span></a>`).join('');
+}
+// 精选横幅：sites.js 里带 featured 的站
+function renderFeat() {
+  const s = SITES.find(x => x.featured), el = $('#feat');
+  if (!s) return;
+  const f = s.featured, url = siteUrl(s.repo);
+  el.hidden = false;
+  el.innerHTML = `<img class="scroll" src="${esc(f.strip)}" alt="">
+    <a class="all" href="${url}" target="_blank" rel="noopener" aria-label="进入${esc(s.name)}"></a>
+    <div class="txt"><b>${esc(s.name)}<i class="hd" id="featDot"></i></b><p>${esc(s.desc)}</p><small>${esc(f.caption)}</small></div>
+    <div class="picks">${f.picks.map(p => `<a href="${url}#${esc(p.id)}" target="_blank" rel="noopener" style="background-image:${bgUrl(url + p.img)}"><span>${esc(p.title)}</span></a>`).join('')}</div>`;
+  const w = () => el.style.setProperty('--fw', el.clientWidth + 'px');   // 画卷走到头时正好停在左端
+  w(); addEventListener('resize', w);
 }
 function renderHealth() {
   const rs = HEALTH?.repos || [];
@@ -672,8 +724,11 @@ function renderHealth() {
     (warn.length ? ` · <span style="color:var(--warn)">${warn.length} 注意</span>` : '') + (bad.length ? ` · <span style="color:var(--err)">${bad.length} 异常</span>` : '') +
     (checked.length < SITES.length ? ` · <span class="dim">${SITES.length - checked.length} 待检查</span>` : '') : '健康检查读取失败';
   $('#dots').innerHTML = items.map(({ s, h }) => `<a class="${h?.level || ''}" href="${esc(h?.repo_url ? h.repo_url + '/actions' : siteUrl(s.repo))}" target="_blank" rel="noopener"
-    data-t="${esc(s.name)} · ${h ? (h.level === 'ok' ? '正常' : esc(h.issues?.[0]?.text || h.level)) : '尚未纳入健康检查'}"></a>`).join('');
-  $('#hp').title = HEALTH ? `健康检查于 ${ago(HEALTH.updated)}` : '';
+    data-t="${esc(s.name)} · ${h ? (h.level === 'ok' ? '正常' : esc(whyOf(h) || h.level)) : '尚未纳入健康检查'}"></a>`).join('');
+  $('#hpList').innerHTML = [...bad, ...warn].map(({ s, h }) => `<a href="${siteUrl(s.repo)}" target="_blank" rel="noopener"><b><i class="hd ${h.level}"></i>${esc(s.name)}</b>${h.issues.map(i => `<p>${esc(i.text)}</p>`).join('')}</a>`).join('') || '<a>所有站点都正常</a>';
+  const fl = lvOf(SITES.find(s => s.featured)?.repo), fd = $('#featDot');
+  if (fd) fd.className = `hd ${fl === 'ok' ? '' : fl || ''}`;
+  $('#hpText').title = HEALTH ? `健康检查于 ${ago(HEALTH.updated)}，点击看有问题的站和原因` : '';
   const sv = HEALTH?.services?.find(x => x.key === 'analytics');        // 站点统计的 Supabase 接口
   $('#svc').className = `hp svc ${sv?.level || ''}`;
   $('#svcText').textContent = `统计接口 ${sv ? (sv.level === 'ok' ? '正常' : '异常') : '待检查'}`;
@@ -710,9 +765,15 @@ function toggleFs() {
 $('#fs').addEventListener('click', toggleFs);
 document.addEventListener('keydown', e => { if ((e.key === 'f' || e.key === 'F') && !e.metaKey && !e.ctrlKey) toggleFs(); });
 addEventListener('resize', fit);
+document.addEventListener('click', e => {                       // 健康明细：点胶囊文字开关，点别处收起
+  const list = $('#hpList');
+  if (e.target.closest('#hpText')) list.hidden = !list.hidden;
+  else if (!e.target.closest('#hpList')) list.hidden = true;
+});
 
 shell();
 renderTools();
+renderFeat();
 fit();
 tick();
 setInterval(tick, 1000);

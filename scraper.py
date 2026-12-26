@@ -1,5 +1,6 @@
 # Created by 青云 on 2026/10/20.
-"""Pages Dashboard 健康检查：自动发现开启了 GitHub Pages 的仓库，检查定时任务、最近运行、60 天停用倒计时、页面可访问性。
+"""Pages Dashboard 健康检查：自动发现开启了 GitHub Pages 的仓库，检查定时任务、最近运行、60 天停用倒计时、页面可访问性，
+再读各数据站线上的数据文件，找出「任务成功但数据悄悄坏了」的情况（来源长期失败、返回 0 条、关键字段大面积为空、数据日期过旧）。
 
 在 GitHub Actions 里用 GITHUB_TOKEN 调 API（1000 次/小时）；本地没有 token 时只有 60 次/小时，一次完整检查约 80 次请求，超额会失败。
 另外检查站点统计接口（site-analytics 用的 Supabase）是否可用；`python scraper.py keepalive` 只做这一项，失败时退出码为 1，给每日保活用。
@@ -22,6 +23,27 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 # 站点统计的上报接口，和 site-analytics/track.js 用的是同一个地址和公开 key（本来就写在网页里，不是密钥）
 ANALYTICS_URL = "https://maicvqkbksangtneiinn.supabase.co/rest/v1/rpc/track"
 ANALYTICS_KEY = "sb_publishable_hC7TZyHP5UHoRTv2KPMAPA_Xlp9X4Ra"
+
+# ── 数据检查（check_data）的设置 ──
+FAIL_HOURS = 72             # 来源连续失败 / 沿用旧数据超过这么久才提示，偶尔抓不到不提示
+ZERO_HOURS = 24             # 来源显示成功但一直是 0 条，超过这么久才提示
+STALE_DAYS = 3              # 数据文件的更新时间超过这么多天没变
+EMPTY_RATIO = 0.5           # 关键字段空值占比达到多少算「大面积为空」
+LOOKBACK_DAYS = 14          # 数据里没写最后成功时间时，回看多少天的仓库提交历史
+# 每站要读的数据文件；没列出的站读 data.json，没有这个文件就跳过
+DATA_FILES = {
+    "market-board": ["market.json", "fx.json", "oilgold.json"],
+    "hz-weekend": ["data.json", "places.json"],
+    "tech-news": [],        # 页面直接读 Supabase，仓库里的 data.json 早就不用了；日期见 check_tech_news()
+}
+STATUS_NAME = {"places.json": "地点推荐（高德）"}      # 整个文件只有一个来源状态时，用这个名字
+# 0 条也正常的来源：增量抓取，或本来就可能暂时没有展览 / 活动 / 公告
+ZERO_OK = {
+    "market-board": {"股票 logo"},
+    "hz-weekend": {"zjmuseum", "zjam", "caam", "zmnh", "showstart", "zjlib", "hzlib"},
+    "exam-calendar": {"guokao", "cpa", "fakao", "kuaiji", "zhiye", "ruankao"},
+    "game-deals": {"Epic 限免", "Steam 大促日历"},
+}
 
 
 def api(path):
@@ -84,6 +106,219 @@ def check_analytics(tries=3, wait=5):
 
 def parse_time(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+
+
+# ── 数据检查：任务成功不等于数据没坏 ──
+def fetch_json(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Cache-Control": "no-cache", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read())
+
+
+def loose_time(v):
+    """各站的时间写法不一（ISO、「2026-12-26 15:04」、只有日期、只有月份）；没写时区按北京时间，只有月份算到月底，认不出返回 None。"""
+    v = str(v or "").strip()
+    try:
+        if re.fullmatch(r"\d{4}-\d{2}", v):
+            y, m = int(v[:4]), int(v[5:])
+            return datetime(y + m // 12, m % 12 + 1, 1, tzinfo=CST) - timedelta(days=1)
+        t = datetime.fromisoformat(v.replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=CST)
+    except ValueError:
+        return None
+
+
+def read_sources(doc, file):
+    """把各站的来源状态统一成 {key: {name, ok, count, at}}；认不出的结构返回空，不参与判断。at 是来源自己写的更新时间。"""
+    raw_src = next((doc[k] for k in ("sources", "status") if isinstance(doc.get(k), (list, dict))), None)
+    if isinstance(raw_src, dict):
+        rows = [("", raw_src)] if "ok" in raw_src else list(raw_src.items())
+    else:
+        rows = [("", x) for x in raw_src or []]
+    # market-why 不在来源里写时间，但待处理事项里有「从什么时候开始连续失败」
+    since = {a.get("id"): a.get("since") for a in doc.get("alerts") or [] if isinstance(a, dict)}
+    out = {}
+    for key, x in rows:
+        if not isinstance(x, dict) or not isinstance(x.get("ok"), bool):
+            continue
+        name = x.get("name") or STATUS_NAME.get(file) or key or x.get("id") or "来源"
+        count = x.get("count", len(x["items"]) if isinstance(x.get("items"), list) else None)
+        single = raw_src is x                                # 整个文件一个状态：文件的更新时间就是它的更新时间
+        at = loose_time(doc.get("updated") if single else x.get("updated"))
+        if not at and isinstance(since.get(f"src:{x.get('id')}"), (int, float)):
+            at = datetime.fromtimestamp(since[f"src:{x['id']}"], CST)
+        out[f"{file}:{x.get('id') or key or name}"] = {
+            "name": name, "ok": x["ok"] and not x.get("stale"), "at": at,
+            "count": count if isinstance(count, int) and not isinstance(count, bool) else None}
+    return out
+
+
+def source_state(repo, key, x):
+    """ok 正常 / zero 显示成功但 0 条 / fail 失败或沿用旧数据。"""
+    if not x["ok"]:
+        return "fail"
+    return "zero" if x["count"] == 0 and key.split(":", 1)[1] not in ZERO_OK.get(repo, ()) else "ok"
+
+
+def last_good_from_git(repo, branch, file, keys, now):
+    """数据里没写最后成功时间时，回看数据文件的历史版本。返回 {key: (最后正常的时间, 是否只知道「至少这么久」)}。
+
+    每站只在来源刚出问题时查一次，结果记在 health.json 里，之后不再查。
+    """
+    since = (now - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    commits = api(f"/repos/{OWNER}/{repo}/commits?path={file}&sha={branch}&since={since}&per_page=100")
+    good, oldest, left = {}, {k: now for k in keys}, set(keys)
+    # 从新到旧逐个版本看，不跳着抽查：有的来源时好时坏，跳过中间成功的那次会误报
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for i in range(0, len(commits), 8):
+            if not left:
+                break
+            part = commits[i:i + 8]
+            for c, text in zip(part, ex.map(lambda c: raw(repo, c["sha"], file), part)):
+                t, old = parse_time(c["commit"]["committer"]["date"]), read_sources(json.loads(text), file)
+                for k in list(left):
+                    if k not in old or source_state(repo, k, old[k]) == "ok":
+                        good[k] = (t, False)                 # 那时正常，或还没有这个来源
+                        left.discard(k)
+                    else:
+                        oldest[k] = t
+    return {**good, **{k: (oldest[k], True) for k in left}}
+
+
+def blank(v):
+    return v is None or v == "" or v == [] or v == {} or v in ("-", "—")
+
+
+def check_fields(rows, fields, what):
+    """最近几条里关键字段空值占比过高 → 提示文字。"""
+    cells = [blank(r.get(f)) for r in rows for f in fields]
+    ratio = sum(cells) / len(cells) if cells else 0
+    if ratio < EMPTY_RATIO:
+        return []
+    return [f"{what}最近 {len(rows)} 期{'全是空的' if ratio == 1 else f'有 {ratio:.0%} 是空的'}"]
+
+
+def too_old(value, days, what, now):
+    """内容日期（不是抓取时间）超过预期周期 → 提示文字；没有日期不提示。"""
+    t = loose_time(value)
+    return [f"{what}停在 {str(value)[:10]}，超过 {days} 天"] if t and (now - t).total_seconds() / 86400 > days else []
+
+
+def top(values):
+    return max((str(v) for v in values if v), default=None)
+
+
+# 各站内容规则：抓取时间是新的、来源也显示成功，但内容本身空了或旧了。天数按各自发布周期放宽，长假也不会误报
+def rule_earnings(d, now, get):
+    today = now.astimezone(CST).strftime("%Y-%m-%d")
+    end = (now.astimezone(CST) + timedelta(days=14)).strftime("%Y-%m-%d")
+    return [] if any(today <= x["date"] <= end for x in d["earnings"]) else ["未来 14 天一家财报都没有"]
+
+
+def rule_health(d, now, get):
+    return (check_fields(d["flus"][:3], ("a_pct", "b_pct", "h1n1_pct", "h3n2_pct"), "流感分型占比（甲型 / 乙型 / H1N1 / H3N2）")
+            + too_old(d["weeks"][0]["period"][1], 21, "呼吸道周报", now) + too_old(d["flus"][0]["until"], 21, "流感周报", now))
+
+
+def rule_exam(d, now, get):
+    today = now.astimezone(CST).strftime("%Y-%m-%d")
+    done = [x["short"] for x in get("exams.json")["exams"]
+            if not any((e.get("end") or e["start"]) >= today for s in x["sessions"] for e in s["events"])]
+    return [f"{len(done)} 项考试没有后续日程（{'、'.join(done[:3])}{'等' if len(done) > 3 else ''}），需要人工更新"] if len(done) >= 3 else []
+
+
+def rule_home(d, now, get):
+    return (too_old(d["summary"]["month"], 60, "70 城房价", now)
+            + too_old(top(get("hz_market.json")["months"]), 55, "杭州二手房成交", now))
+
+
+CONTENT_RULES = {
+    "earnings-calendar": rule_earnings,
+    "health-weekly": rule_health,
+    "exam-calendar": rule_exam,
+    "home-prices": rule_home,
+    "food-prices": lambda d, now, get: too_old(top(x.get("date") for x in d["xinfadi"].values()), 7, "新发地菜价", now),
+    "market-why": lambda d, now, get: too_old(get("analysis.json")["date"], 12, "A 股看盘", now),
+    "nasdaq-dca": lambda d, now, get: (too_old(top(x.get("nav_date") for x in d["funds"]), 12, "基金净值", now)
+                                       + too_old(d.get("direct_updated_at"), 60, "直销限额（人工维护）", now)),
+    "savings-rates": lambda d, now, get: too_old(top(x.get("date") for x in d["lpr"]), 45, "LPR", now)
+                                         + too_old(get("others.json").get("updated"), 90, "中小银行利率（人工维护）", now),
+    "short-drama": lambda d, now, get: too_old(get("picks.json").get("updated_at"), 21, "热门推荐（每周人工更新）", now),
+}
+
+
+def check_tech_news(now):
+    """科技动态的数据在 Supabase：地址和公开只读 key 直接从大屏页面里取，不重复写一份。"""
+    page = (ROOT / "index.html").read_text("utf-8")
+    url, key = (re.search(rf"const {n} = '([^']+)'", page).group(1) for n in ("SUPABASE_URL", "SUPABASE_KEY"))
+    rows = fetch_json(f"{url}/rest/v1/news_items?select=date&order=date.desc&limit=1", {"apikey": key, "Authorization": f"Bearer {key}"})
+    return too_old(rows[0]["date"], STALE_DAYS, "最新一条新闻", now) if rows else ["新闻库里 0 条"]
+
+
+def group_sources(rows, verb):
+    """同类问题合并成一句：「5 个来源失败，最久 37 天没更新（Liquipedia 英雄联盟、Liquipedia 王者荣耀 等）」。"""
+    if not rows:
+        return []
+    rows.sort(key=lambda r: -r[1])
+    name, days, floor = rows[0]
+    span = f"{days:.0f} 天{'以上' if floor else ''}"
+    if len(rows) == 1:
+        return [f"「{name}」{verb}已 {span}"]
+    return [f"{len(rows)} 个来源{verb}，最久 {span}（{'、'.join(r[0] for r in rows[:3])}{' 等' if len(rows) > 3 else ''}）"]
+
+
+def check_data(repo, branch, page, prev, now):
+    """读线上数据文件，返回 (写进 health.json 的摘要, 提示文字列表)。没有数据文件、没有这类字段的站返回 (None, [])。"""
+    docs, texts, good, fail, zero, total = {}, [], {}, [], [], 0
+
+    def get(file):
+        if file not in docs:
+            docs[file] = fetch_json(page + file)
+        return docs[file]
+
+    if repo == "tech-news":
+        texts += check_tech_news(now)
+    for file in DATA_FILES.get(repo, ["data.json"]):
+        try:
+            doc = get(file)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and repo not in DATA_FILES:     # 没有 data.json：静态站
+                continue
+            raise
+        if not isinstance(doc, dict):
+            continue
+        updated = loose_time(doc.get("updated") or doc.get("updated_at"))
+        srcs = read_sources(doc, file)
+        total += len(srcs)
+        bad = {k: source_state(repo, k, x) for k, x in srcs.items()}
+        bad = {k: v for k, v in bad.items() if v != "ok"}
+        # 最后正常的时间：来源自己写的 > 上次检查记下的 > 仓库历史
+        last = {k: (srcs[k]["at"], False) for k, v in bad.items() if v == "fail" and srcs[k]["at"]}
+        for k in bad:
+            if k not in last and k in prev:
+                last[k] = (parse_time(prev[k].rstrip("+")), prev[k].endswith("+"))
+        ask = [k for k in bad if k not in last]
+        if ask:
+            last.update(last_good_from_git(repo, branch, file, ask, now))
+        for k, x in srcs.items():
+            t, floor = last.get(k) or (updated or now, False)
+            good[k] = t.astimezone(CST).isoformat(timespec="seconds") + ("+" if floor else "")
+            age = (now - t).total_seconds() / 3600
+            if bad.get(k) == "fail" and age > FAIL_HOURS:
+                fail.append((x["name"], age / 24, floor))
+            elif bad.get(k) == "zero" and age > ZERO_HOURS:
+                zero.append((x["name"], age / 24, floor))
+        if not any(k in bad for k in srcs if len(srcs) == 1):   # 只有一个来源且已失败时，不再重复提示日期旧
+            texts += too_old(updated.isoformat() if updated else None, STALE_DAYS, f"{file} 的数据", now)
+    texts = group_sources(fail, "抓取失败、沿用旧数据") + group_sources(zero, "返回 0 条") + texts
+    if repo in CONTENT_RULES:
+        try:
+            texts += CONTENT_RULES[repo](get("data.json"), now, get)
+        except (KeyError, IndexError, TypeError, AttributeError) as e:   # 站点改了结构：只记日志，不误报
+            print(f"{repo}：内容规则读不懂现在的数据结构，已跳过（{type(e).__name__}: {e}）")
+    if not docs and repo != "tech-news":
+        return None, []
+    return {"files": sorted(docs), "sources": total, "bad": len(fail) + len(zero), "last_good": good}, texts
 
 
 DOW = {n: i for i, n in enumerate(("sun", "mon", "tue", "wed", "thu", "fri", "sat"))}
@@ -173,7 +408,7 @@ def overdue_limit(planned, gaps):
     return round(min(limit, 24) if base <= 24 else limit)
 
 
-def check_repo(r):
+def check_repo(r, prev=None):
     name, branch = r["name"], r["default_branch"]
     page = (f"https://{OWNER.lower()}.github.io/" if name.lower() == f"{OWNER.lower()}.github.io"
             else f"https://{OWNER.lower()}.github.io/{name}/")
@@ -240,6 +475,12 @@ def check_repo(r):
         if item["days_left"] < 14:
             issues.append(("warn" if item["days_left"] > 0 else "error",
                            f"仓库 {idle_days:.0f} 天无提交，定时任务 {max(0, item['days_left']):.0f} 天后会被停用"))
+    try:
+        item["data"], texts = check_data(name, branch, page, ((prev or {}).get("data") or {}).get("last_good", {}), now)
+        issues += [("warn", "数据：" + t) for t in texts]
+    except Exception as e:                    # 网络抖动等读不到时不当成数据坏了，保留上次记下的状态
+        print(f"{name}：数据检查没做成 {type(e).__name__}: {e}")
+        item["data"] = (prev or {}).get("data")
     item["level"] = "error" if any(l == "error" for l, _ in issues) else "warn" if issues else "ok"
     item["issues"] = [{"level": l, "text": t} for l, t in issues]
     return item
@@ -251,8 +492,12 @@ def main():
     # 自己（pages-dashboard）还没开启 Pages 时也要检查
     if not any(r["name"] == "pages-dashboard" for r in pages):
         pages += [r for r in repos if r["name"] == "pages-dashboard"]
+    try:
+        prev = {x["name"]: x for x in json.loads(OUT.read_text("utf-8"))["repos"]}   # 上次结果，里面记着各来源最后正常的时间
+    except (OSError, ValueError, KeyError):
+        prev = {}
     with ThreadPoolExecutor(max_workers=6) as ex:
-        results = list(ex.map(lambda r: _safe(check_repo, r), pages))
+        results = list(ex.map(lambda r: _safe(check_repo, r, prev.get(r["name"])), pages))
     results.sort(key=lambda x: ({"error": 0, "warn": 1, "ok": 2}.get(x["level"], 3), x["pushed_at"] and -parse_time(x["pushed_at"]).timestamp()))
     analytics = check_analytics()
     data = {
@@ -268,13 +513,13 @@ def main():
         print(f"{x['level']:5} {x['name']:20} wf={len(x['workflows'])} page={x['page_status']} left={x['days_left']}d", [i["text"] for i in x["issues"]])
 
 
-def _safe(fn, r):
+def _safe(fn, r, prev):
     try:
-        return fn(r)
+        return fn(r, prev)
     except Exception as e:
         return {"name": r["name"], "page": f"https://{OWNER.lower()}.github.io/{r['name']}/", "repo_url": r["html_url"],
                 "description": r.get("description") or "", "pushed_at": r["pushed_at"], "idle_days": None, "days_left": None,
-                "page_status": None, "workflows": [], "level": "warn",
+                "page_status": None, "workflows": [], "data": (prev or {}).get("data"), "level": "warn",
                 "issues": [{"level": "warn", "text": f"健康检查失败：{str(e)[:100]}"}]}
 
 
