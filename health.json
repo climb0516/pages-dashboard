@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:30:29+08:00",
+ "updated": "2026-12-26T21:01:22+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,117 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 998,
-   "checked_at": "2026-12-26T20:30:29+08:00",
+   "latency_ms": 1186,
+   "checked_at": "2026-12-26T21:01:22+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "game-deals",
+   "page": "https://climb0516.github.io/game-deals/",
+   "repo_url": "https://github.com/climb0516/game-deals",
+   "description": "",
+   "pushed_at": "2026-12-26T12:57:32Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Deals Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
+     "cron": "13 */6 * * *; 20 15 * * 4",
+     "interval_h": 6.0,
+     "actual_h": 7.5,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-26T12:56:18Z",
+      "url": "https://github.com/climb0516/game-deals/actions/runs/51950814174"
+     },
+     "last_success_at": "2026-12-26T12:56:18Z",
+     "last_scheduled_at": "2026-12-26T12:56:18Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "match-day",
+   "page": "https://climb0516.github.io/match-day/",
+   "repo_url": "https://github.com/climb0516/match-day",
+   "description": "",
+   "pushed_at": "2026-12-26T12:51:49Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Match Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 */2 * * *",
+     "interval_h": 2.0,
+     "actual_h": 6.5,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-26T12:49:09Z",
+      "url": "https://github.com/climb0516/match-day/actions/runs/51950037948"
+     },
+     "last_success_at": "2026-12-26T12:49:09Z",
+     "last_scheduled_at": "2026-12-26T12:49:09Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
+   "name": "market-why",
+   "page": "https://climb0516.github.io/market-why/",
+   "repo_url": "https://github.com/climb0516/market-why",
+   "description": "",
+   "pushed_at": "2026-12-26T12:48:38Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "MarketWhy Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
+     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
+     "interval_h": 1.0,
+     "actual_h": 5.8,
+     "limit_h": 22,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-26T12:47:37Z",
+      "url": "https://github.com/climb0516/market-why/actions/runs/51949871692"
+     },
+     "last_success_at": "2026-12-26T12:47:37Z",
+     "last_scheduled_at": "2026-12-26T12:47:37Z"
+    }
+   ],
+   "issues": [],
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-26T12:19:37Z",
+   "pushed_at": "2026-12-26T12:30:30Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -38,10 +137,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-26T12:30:09Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51947932977"
+      "created_at": "2026-12-26T13:01:00Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51951329098"
      },
-     "last_success_at": "2026-12-26T12:19:15Z",
+     "last_success_at": "2026-12-26T12:30:09Z",
      "last_scheduled_at": "2026-12-26T09:00:53Z"
     },
     {
@@ -76,10 +175,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-26T12:19:58Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51946790951"
+      "created_at": "2026-12-26T12:30:31Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51947983324"
      },
-     "last_success_at": "2026-12-26T12:19:58Z",
+     "last_success_at": "2026-12-26T12:30:31Z",
      "last_scheduled_at": null
     }
    ],
@@ -114,39 +213,6 @@
      },
      "last_success_at": "2026-12-26T12:06:34Z",
      "last_scheduled_at": "2026-12-26T09:50:04Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "game-deals",
-   "page": "https://climb0516.github.io/game-deals/",
-   "repo_url": "https://github.com/climb0516/game-deals",
-   "description": "",
-   "pushed_at": "2026-12-26T12:07:15Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Deals Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
-     "cron": "13 */6 * * *; 20 15 * * 4",
-     "interval_h": 6.0,
-     "actual_h": 7.7,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-26T11:42:13Z",
-      "url": "https://github.com/climb0516/game-deals/actions/runs/51942684153"
-     },
-     "last_success_at": "2026-12-26T11:42:13Z",
-     "last_scheduled_at": "2026-12-26T05:47:16Z"
     }
    ],
    "issues": [],
@@ -455,8 +521,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-26T06:51:38Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -488,8 +554,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-26T06:51:16Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -521,8 +587,8 @@
    "repo_url": "https://github.com/climb0516/recall-watch",
    "description": "",
    "pushed_at": "2026-12-26T06:40:57Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -554,8 +620,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-26T06:32:08Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -675,72 +741,6 @@
      },
      "last_success_at": "2026-12-26T05:56:43Z",
      "last_scheduled_at": "2026-12-26T05:56:43Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "match-day",
-   "page": "https://climb0516.github.io/match-day/",
-   "repo_url": "https://github.com/climb0516/match-day",
-   "description": "",
-   "pushed_at": "2026-12-26T05:40:42Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Match Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 */2 * * *",
-     "interval_h": 2.0,
-     "actual_h": 6.4,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T05:38:00Z",
-      "url": "https://github.com/climb0516/match-day/actions/runs/51904019718"
-     },
-     "last_success_at": "2026-12-26T05:38:00Z",
-     "last_scheduled_at": "2026-12-26T05:38:00Z"
-    }
-   ],
-   "issues": [],
-   "level": "ok"
-  },
-  {
-   "name": "market-why",
-   "page": "https://climb0516.github.io/market-why/",
-   "repo_url": "https://github.com/climb0516/market-why",
-   "description": "",
-   "pushed_at": "2026-12-26T05:33:25Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "MarketWhy Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
-     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
-     "interval_h": 1.0,
-     "actual_h": 5.7,
-     "limit_h": 22,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T05:32:21Z",
-      "url": "https://github.com/climb0516/market-why/actions/runs/51903441075"
-     },
-     "last_success_at": "2026-12-26T05:32:21Z",
-     "last_scheduled_at": "2026-12-26T05:32:21Z"
     }
    ],
    "issues": [],
