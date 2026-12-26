@@ -98,7 +98,7 @@
 
     /* 精选横幅（内容来自 sites.js 的 featured） */
     .feat { position: relative; display: block; height: 116px; margin-top: 18px; border-radius: 14px; overflow: hidden; isolation: isolate; background: #4a4127; color: #fff; box-shadow: var(--shadow); }
-    .feat i { position: absolute; inset: 0; z-index: -1; background: right center / auto 100% no-repeat; animation: unroll 150s ease-in-out infinite alternate; }
+    .feat i { position: absolute; inset: 0; z-index: -2; background: right center / auto 100% no-repeat; animation: unroll 150s ease-in-out infinite alternate; }
     @keyframes unroll { from { background-position: 100% 50%; } to { background-position: 0% 50%; } }
     .feat::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(14,13,9,.82), rgba(14,13,9,.4) 45%, transparent 75%); }
     .feat div { height: 100%; padding: 0 20px; display: flex; flex-direction: column; justify-content: center; }
@@ -191,7 +191,7 @@
       .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
-      .topbar-inner { padding: 10px 16px; gap: 8px; } .logo { font-size: 15px; gap: 8px; min-width: 0; } .spacer { min-width: 0; }
+      .topbar-inner { padding: 10px 14px; gap: 6px; } .logo { font-size: 14px; gap: 7px; } .logo-mark { width: 26px; height: 26px; flex-shrink: 0; } .spacer { min-width: 0; }
       .feat::before { background: rgba(14,13,9,.55); }
       .logo small, .updated { display: none; }
       .layout { padding: 16px 16px 50px; }
