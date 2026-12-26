@@ -191,7 +191,7 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | 停用倒计时 | `days_left = INACTIVE_DAYS − idle_days`，`INACTIVE_DAYS = 60` | 有 cron 且剩余 < 14 天：> 0 天 warn，≤ 0 天 error | warn / error |
 | 统计接口不可用 | `check_analytics()` → `services[]` | 重试 3 次仍不是 200 / 返回值不是 0 | error |
 | 来源长期失败 | `check_data()`：来源 `ok` 为 false 或 `stale` 为 true | 距最后正常超过 `FAIL_HOURS` = 72 小时 | warn |
-| 来源返回 0 条 | 来源显示成功但 `count` 为 0 | 持续超过 `ZERO_HOURS` = 24 小时；`ZERO_OK` 里的来源除外 | warn |
+| 来源返回 0 条 | 来源显示成功但 `count` 为 0 | 持续超过 `ZERO_HOURS` = 24 小时；`ZERO_OK` 里的来源除外；来源标明 `offseason: true` 且 `next.t`（下一场时间）还没到的也除外 | warn |
 | 关键字段大面积为空 | `check_fields()` | 最近几期空值占比 ≥ `EMPTY_RATIO` = 50% | warn |
 | 数据日期过旧 | 文件的 `updated`；内容日期见 `CONTENT_RULES` | 文件 3 天；内容按各自发布周期，见下 | warn |
 | 检查本身出错 | `_safe()` | 任何异常 | warn（「健康检查失败」） |

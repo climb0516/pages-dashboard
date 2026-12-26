@@ -149,7 +149,8 @@ def read_sources(doc, file):
             at = datetime.fromtimestamp(since[f"src:{x['id']}"], CST)
         out[f"{file}:{x.get('id') or key or name}"] = {
             "name": name, "ok": x["ok"] and not x.get("stale"), "at": at,
-            "count": count if isinstance(count, int) and not isinstance(count, bool) else None}
+            "count": count if isinstance(count, int) and not isinstance(count, bool) else None,
+            "next": loose_time((x.get("next") or {}).get("t")) if x.get("offseason") is True else None}   # 休赛期的下一场时间
     return out
 
 
@@ -157,6 +158,8 @@ def source_state(repo, key, x):
     """ok 正常 / zero 显示成功但 0 条 / fail 失败或沿用旧数据。"""
     if not x["ok"]:
         return "fail"
+    if x["next"] and x["next"] > datetime.now(CST):          # 来源标明休赛期、下一场还没到：0 条是正常的；日期过了还是 0 条照样提示
+        return "ok"
     return "zero" if x["count"] == 0 and key.split(":", 1)[1] not in ZERO_OK.get(repo, ()) else "ok"
 
 
