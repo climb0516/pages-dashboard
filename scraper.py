@@ -243,7 +243,9 @@ CONTENT_RULES = {
                                        + too_old(d.get("direct_updated_at"), 60, "直销限额（人工维护）", now)),
     "savings-rates": lambda d, now, get: too_old(top(x.get("date") for x in d["lpr"]), 45, "LPR", now)
                                          + too_old(get("others.json").get("updated"), 90, "中小银行利率（人工维护）", now),
-    "short-drama": lambda d, now, get: too_old(get("picks.json").get("updated_at"), 21, "热门推荐（每周人工更新）", now),
+    # 今日看点由页面从红果榜单现算；旧的人工推荐 picks.json 页面已不读取，不检查
+    "short-drama": lambda d, now, get: (too_old(d["hongguo"]["date"], 3, "红果榜单（今日看点）", now)
+                                        + too_old(d["douyin"]["date"], 3, "抖音日榜", now)),
 }
 
 
