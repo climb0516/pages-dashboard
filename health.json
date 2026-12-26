@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:19:36+08:00",
+ "updated": "2026-12-26T20:30:29+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 865,
-   "checked_at": "2026-12-26T20:19:36+08:00",
+   "latency_ms": 998,
+   "checked_at": "2026-12-26T20:30:29+08:00",
    "issues": []
   }
  ],
@@ -20,7 +20,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-26T12:19:13Z",
+   "pushed_at": "2026-12-26T12:19:37Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -37,11 +37,11 @@
      "last_run": {
       "status": "in_progress",
       "conclusion": null,
-      "event": "push",
-      "created_at": "2026-12-26T12:19:15Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51946715498"
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-26T12:30:09Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51947932977"
      },
-     "last_success_at": "2026-12-26T09:00:53Z",
+     "last_success_at": "2026-12-26T12:19:15Z",
      "last_scheduled_at": "2026-12-26T09:00:53Z"
     },
     {
@@ -72,8 +72,14 @@
      "interval_h": null,
      "actual_h": null,
      "limit_h": null,
-     "last_run": null,
-     "last_success_at": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-26T12:19:58Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51946790951"
+     },
+     "last_success_at": "2026-12-26T12:19:58Z",
      "last_scheduled_at": null
     }
    ],
