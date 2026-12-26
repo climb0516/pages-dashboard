@@ -60,7 +60,7 @@
 - **站点健康**（右栏）：自动发现所有开启了 Pages 的仓库，逐个显示
   - 页面能否访问
   - 定时任务是否被停用（含「60 天无活动被 GitHub 停用」）
-  - 最近一次运行时间、是否失败、是否太久没运行（超过 2 倍执行间隔 + 1 小时）
+  - 最近一次运行时间、是否失败、是否太久没运行（按该任务最近 14 天的实际间隔放宽，不只看 cron）
   - **停用倒计时**：公开仓库 60 天无提交，定时任务会被停用，进度条显示还剩几天
 - 深色 / 浅色主题，手机适配，每 10 分钟自动刷新，倒计时每分钟更新
 
@@ -71,9 +71,9 @@
 ## 技术架构
 
 ```
-GitHub Actions：health.yml（北京时间每小时第 41 分钟 / 手动 / 改了 scraper.py 或 health.yml 后 push）
+GitHub Actions：health.yml（上次检查后约 30 分钟 / 每小时第 41 分钟兜底 / 手动 / 改了 scraper.py 或 health.yml 后 push）
   ↓ python scraper.py（只用标准库，GITHUB_TOKEN 认证 1000 次/小时，6 线程并发）
-  ↓ GitHub API：列出 climb0516 所有 has_pages 仓库 → 各仓库 workflows、最近 15 次运行
+  ↓ GitHub API：列出 climb0516 所有 has_pages 仓库 → 各仓库 workflows、最近 15 次运行、近 14 天定时运行
   ↓ raw.githubusercontent.com 读 workflow 文件解析 cron（不占 API 额度）
   ↓ HEAD 各站页面检查返回码
   ↓ 调一次站点统计接口（Supabase 的 track()，只查不写）→ services
@@ -133,10 +133,10 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | 来源 | 方式 | 条数/范围 | 备注 |
 |------|------|-----------|------|
 | GitHub REST API | `scraper.py`：`/users/climb0516/repos?per_page=100&type=owner` → 过滤 `has_pages` 且未归档 | 所有开了 Pages 的仓库（含自己） | Actions 里用 `GITHUB_TOKEN`（1000 次/小时），本地无 token 60 次/小时 |
-| GitHub REST API | `/repos/climb0516/<repo>/actions/workflows` + 每个 workflow `runs?per_page=15` | 每个仓库全部 workflow（排除 `dynamic/` 开头的 pages-build-deployment），每个取最近 15 次运行 | 一次完整检查约 25 次请求 |
-| raw.githubusercontent.com | 读 workflow 文件，正则取 `cron: '...'` | 每个 workflow 第一条 cron | 不占 API 额度 |
+| GitHub REST API | `/repos/climb0516/<repo>/actions/workflows` + 每个 workflow `runs?per_page=15` | 每个仓库全部 workflow（排除 `dynamic/` 开头的 pages-build-deployment），每个取最近 15 次运行；有 cron 的再取近 14 天的定时运行（最多 100 条） | 一次完整检查约 80 次请求 |
+| raw.githubusercontent.com | 读 workflow 文件，正则取 `cron: '...'` | 每个 workflow 的全部 cron | 不占 API 额度 |
 | 各站页面 | `HEAD https://climb0516.github.io/<repo>/`（用户主页仓库用根地址） | 每站 1 次 | 超时 15 秒 |
-| `health.json` | 两个页面读同目录文件 | 1 个 | 由 workflow 每小时生成 |
+| `health.json` | 两个页面读同目录文件 | 1 个 | 由 workflow 约每 30 分钟生成 |
 | 各站线上数据文件 | 浏览器直接 `fetch`（同域名，`cache: 'no-cache'`） | 大屏 24 张卡片 / 详情 21 张卡片，见下表 | 读取失败只影响对应卡片 |
 | tech-news 的 Supabase | REST `news_items`：大屏取 60 条（`id,title,source,date,image_url`）、详情取 6 条（`title,source,date,url`），按 `date.desc,created_at.desc` | — | 页面里是 tech-news 公开的 anon 只读 key（README 不抄写） |
 
@@ -182,13 +182,14 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
 | 页面不可访问 | `page_status()` | 返回码不是 200（异常记 0 = 无法访问） | error |
 | 定时任务被停用 | workflow `state` | 不是 `active`；`disabled_inactivity` 显示「60 天无活动被 GitHub 停用」 | error |
 | 最近一次运行失败 | `last_run.conclusion` | 已完成且不是 `success` / `skipped` | error |
-| 太久没运行 | `cron_interval_hours()` + `last_scheduled_at` / 最近任意一次运行 | 距今超过 `间隔 × 2 + 1` 小时 | warn |
+| 太久没运行 | `Schedule` + `overdue_limit()` | 距今超过 `limit_h` 小时（算法见下） | warn |
 | 停用倒计时 | `days_left = INACTIVE_DAYS − idle_days`，`INACTIVE_DAYS = 60` | 有 cron 且剩余 < 14 天：> 0 天 warn，≤ 0 天 error | warn / error |
 | 统计接口不可用 | `check_analytics()` → `services[]` | 重试 3 次仍不是 200 / 返回值不是 0 | error |
 | 检查本身出错 | `_safe()` | 任何异常 | warn（「健康检查失败」） |
 
-- `cron_interval_hours()` 粗估间隔：小时位是 `*` → 1 小时；`*/n` → n 小时；逗号列表 → 24 ÷ 个数；日或星期有限定 → 168 小时（一周）；其余 → 24 小时
-- 「太久没运行」以最近一次定时运行和最近一次任意运行（手动 / push）中较晚的为准，刚上线或刚修好的站不误报
+- **超时阈值 `limit_h`** = max(计划间隔 × 2 + 1, 近 14 天实际间隔的 90 分位 × 2)；一天跑多次的任务最多 24 小时。GitHub 免费定时任务经常延迟或丢弃，写每小时一次的实际一天只跑几次，所以不能只看 cron。实际间隔不足 5 个时，用计划值且不低于 24 小时
+- **非运行日不计时**：`Schedule` 解析全部 cron 的小时、日、月、星期（UTC），完全没有安排的日子（如 `1-5` 的周末）不计入已过时长和实际间隔
+- 「太久没运行」以最近一次定时运行和最近一次任意运行（手动 / push）中较晚的为准，刚上线或刚修好的站不误报；从没跑过的从 workflow 创建时间算
 - `idle_days` 按仓库 `pushed_at` 算；`level` 有 error 就是 error，有问题就是 warn，否则 ok
 - 排序：error → warn → ok，同级按最近推送时间倒序
 - 前端：大屏顶栏按 `sites.js` 统计「正常 / 注意 / 异常 / 待检查」，`sites.js` 里有但 health.json 里没有的算「待检查」
@@ -224,13 +225,15 @@ GitHub Pages（index.html 大屏 / detail.html 详情）
           "state": "active",
           "url": "https://github.com/.../scrape.yml",
           "cron": "23 * * * *",
-          "interval_h": 1,
+          "interval_h": 1,                    最密的一条 cron 几小时一次；多条 cron 时 cron 用「; 」连接
+          "actual_h": 6.1,                    近 14 天实际间隔的中位数
+          "limit_h": 24,                      超过多少小时没跑算异常
           "last_run": {"status", "conclusion", "event", "created_at", "url"},
           "last_success_at": "...",
           "last_scheduled_at": "..."
         }
       ],
-      "issues": [{"level": "warn", "text": "Market Board Scraper：超过 3 小时没有运行"}],
+      "issues": [{"level": "warn", "text": "Market Board Scraper：超过 24 小时没有运行（平时约 6.1 小时一次）"}],
       "level": "warn"                         ok | warn | error
     }
   ]
@@ -302,7 +305,7 @@ python3 -m http.server 8797
 # 大屏 http://localhost:8797 · 详情 http://localhost:8797/detail.html
 ```
 
-本地运行 `scraper.py` 时没有 token，只有 60 次/小时额度，一次完整检查约 25 次，别频繁跑；可以 `GITHUB_TOKEN=xxx python3 scraper.py`。
+本地运行 `scraper.py` 时没有 token，只有 60 次/小时额度，一次完整检查约 80 次，不够用，要带 token：`GITHUB_TOKEN=$(gh auth token) python3 scraper.py`。
 
 ---
 
@@ -310,12 +313,15 @@ python3 -m http.server 8797
 
 | 触发方式 | 时机 |
 |---------|------|
-| GitHub Actions 定时任务（`health.yml`） | cron `41 * * * *`（UTC）= 北京时间每小时第 41 分钟，错开各站抓取高峰；GitHub 定时任务常有延迟 |
+| 接力触发（`refresh.yml`） | `health.yml` 每次跑完触发它，等 30 分钟后再触发 `health.yml`，如此循环 |
+| GitHub Actions 定时任务（`health.yml`） | cron `41 * * * *`（UTC）= 北京时间每小时第 41 分钟，错开各站抓取高峰；实际一天只跑几次，只用来启动接力、断了时接上 |
 | 统计接口保活（`keepalive.yml`） | cron `13 2 * * *`（UTC）= 每天北京时间 10:13，也可手动运行；`python scraper.py keepalive` 对统计用的 Supabase 做一次真实查询（不写数据），避免免费项目 7 天没活动被自动暂停；失败时任务变红 |
 | push 到 main | 只有改了 `scraper.py` 或 `.github/workflows/health.yml` 才触发 |
 | 手动 dispatch | Actions 页面「Run workflow」 |
 | 页面自动刷新 | 大屏、详情模式每 10 分钟重新读 health.json 和各站数据 |
 
+- **接力刷新**：等待靠 environment `health-refresh` 的 wait timer（Settings → Environments，30 分钟），等待时不占机器，只用自带的 `GITHUB_TOKEN`，各站点仓库不用改。想调快慢就改这个时间；想停掉就在 Actions 里停用 `Schedule Next Check`
+- **防抖**：`refresh.yml` 用 `concurrency` 保证只有一个在排队（新的取消旧的），并且 10 分钟内刚检查过就不再触发
 - **心跳文件**：`health.json` 的 `updated` 每次运行都变，所以每次都会提交（提交信息 `data: health <北京时间>`），仓库始终有新提交
 - **60 天停用**：公开仓库 60 天无提交，GitHub 会自动停用定时任务（需要到 Actions 页面重新启用）。本仓库靠上面的心跳提交保持活跃；对其他站点，健康检查会在剩余不到 14 天时提示、停用后标红
-- workflow 用 `concurrency: health`（不取消进行中的运行），提交前 `git pull --rebase` 避免冲突；Python 3.12，`permissions: contents: write, actions: read`
+- workflow 用 `concurrency: health`（不取消进行中的运行），提交前 `git pull --rebase` 避免冲突；Python 3.12，`permissions: contents: write, actions: write`

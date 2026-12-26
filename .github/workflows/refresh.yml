@@ -1,0 +1,31 @@
+name: Schedule Next Check
+
+# 等 30 分钟后触发一次 health.yml。等待靠 environment「health-refresh」的 wait timer（仓库 Settings → Environments），
+# 等待期间不占用机器。health.yml 每次跑完都会重新触发本任务，旧的等待被取消，所以同时只有一个在排队。
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: health-refresh
+  cancel-in-progress: true
+
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: health-refresh
+    steps:
+      - name: Trigger health check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # 防抖：10 分钟内刚检查过就停下（例如 wait timer 被误删时，避免两个任务互相不停触发）
+          last=$(gh api "repos/$GH_REPO/actions/workflows/health.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
+          age=$(( $(date +%s) - $(date -d "$last" +%s) ))
+          echo "上次检查在 $age 秒前"
+          if [ "$age" -lt 600 ]; then echo "::warning::10 分钟内刚检查过，不再触发"; exit 0; fi
+          gh workflow run health.yml --ref main

@@ -3,14 +3,14 @@ name: Pages Health Check
 on:
   schedule:
     - cron: '41 * * * *'   # 每小时第 41 分钟（错开各站抓取高峰）
-  workflow_dispatch:        # 支持手动触发
+  workflow_dispatch:        # 手动触发；refresh.yml 每隔 30 分钟也从这里触发
   push:
     branches: [main]
     paths: ['scraper.py', '.github/workflows/health.yml']
 
 permissions:
   contents: write
-  actions: read             # 读取各仓库的 workflow 运行记录
+  actions: write            # 读运行记录 + 触发 refresh.yml
 
 concurrency:
   group: health
@@ -40,3 +40,10 @@ jobs:
           git diff --cached --quiet || git commit -m "data: health $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
           git pull --rebase
           git push
+      # GitHub 的定时任务一天只跑几次，所以每次检查完都约好 30 分钟后的下一次；链条断了由上面的 cron 接上
+      - name: Schedule next check
+        if: always()
+        continue-on-error: true   # refresh.yml 被手动停用时，不影响本次检查的结果
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run refresh.yml --repo "$GITHUB_REPOSITORY" --ref main
