@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:30:18+08:00",
+ "updated": "2026-12-27T09:00:55+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,73 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1212,
-   "checked_at": "2026-12-27T08:30:18+08:00",
+   "latency_ms": 1190,
+   "checked_at": "2026-12-27T09:00:55+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "hot-news",
+   "page": "https://climb0516.github.io/hot-news/",
+   "repo_url": "https://github.com/climb0516/hot-news",
+   "description": "",
+   "pushed_at": "2026-12-27T00:31:45Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Hot List Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.8,
+     "limit_h": 20,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T00:31:29Z",
+      "url": "https://github.com/climb0516/hot-news/actions/runs/52031898864"
+     },
+     "last_success_at": "2026-12-27T00:31:29Z",
+     "last_scheduled_at": "2026-12-27T00:31:29Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:weibo": "2026-12-27T08:31:44+08:00",
+     "data.json:douyin": "2026-12-27T08:31:44+08:00",
+     "data.json:toutiao": "2026-12-27T08:31:44+08:00",
+     "data.json:baidu": "2026-12-27T08:31:44+08:00",
+     "data.json:zhihu": "2026-12-27T08:31:44+08:00",
+     "data.json:bilibili": "2026-12-27T08:31:44+08:00",
+     "data.json:thepaper": "2026-12-27T08:31:44+08:00",
+     "data.json:cctv": "2026-12-27T08:31:44+08:00",
+     "data.json:bbc": "2026-12-27T08:31:44+08:00",
+     "data.json:nyt": "2026-12-27T08:31:44+08:00",
+     "data.json:guardian": "2026-12-27T08:31:44+08:00",
+     "data.json:aljazeera": "2026-12-27T08:31:44+08:00",
+     "data.json:gnews": "2026-12-27T08:31:44+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-26T23:59:12Z",
+   "pushed_at": "2026-12-27T00:30:19Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -38,10 +93,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-27T00:29:55Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52031709928"
+      "created_at": "2026-12-27T01:00:31Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52035087420"
      },
-     "last_success_at": "2026-12-26T23:58:46Z",
+     "last_success_at": "2026-12-27T00:29:55Z",
      "last_scheduled_at": "2026-12-26T23:59:07Z"
     },
     {
@@ -76,10 +131,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-26T23:59:41Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52028397588"
+      "created_at": "2026-12-27T00:30:21Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52031763872"
      },
-     "last_success_at": "2026-12-26T23:59:41Z",
+     "last_success_at": "2026-12-27T00:30:21Z",
      "last_scheduled_at": null
     }
    ],
@@ -93,8 +148,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-26T23:46:15Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -175,8 +230,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-26T23:32:28Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -603,61 +658,6 @@
    "level": "ok"
   },
   {
-   "name": "hot-news",
-   "page": "https://climb0516.github.io/hot-news/",
-   "repo_url": "https://github.com/climb0516/hot-news",
-   "description": "",
-   "pushed_at": "2026-12-26T20:44:46Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Hot List Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 20,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T20:44:32Z",
-      "url": "https://github.com/climb0516/hot-news/actions/runs/52006126098"
-     },
-     "last_success_at": "2026-12-26T20:44:32Z",
-     "last_scheduled_at": "2026-12-26T20:44:32Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:weibo": "2026-12-27T04:44:45+08:00",
-     "data.json:douyin": "2026-12-27T04:44:45+08:00",
-     "data.json:toutiao": "2026-12-27T04:44:45+08:00",
-     "data.json:baidu": "2026-12-27T04:44:45+08:00",
-     "data.json:zhihu": "2026-12-27T04:44:45+08:00",
-     "data.json:bilibili": "2026-12-27T04:44:45+08:00",
-     "data.json:thepaper": "2026-12-27T04:44:45+08:00",
-     "data.json:cctv": "2026-12-27T04:44:45+08:00",
-     "data.json:bbc": "2026-12-27T04:44:45+08:00",
-     "data.json:nyt": "2026-12-27T04:44:45+08:00",
-     "data.json:guardian": "2026-12-27T04:44:45+08:00",
-     "data.json:aljazeera": "2026-12-27T04:44:45+08:00",
-     "data.json:gnews": "2026-12-27T04:44:45+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "savings-rates",
    "page": "https://climb0516.github.io/savings-rates/",
    "repo_url": "https://github.com/climb0516/savings-rates",
@@ -711,8 +711,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-26T14:12:31Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -755,8 +755,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-26T14:07:22Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -801,8 +801,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-26T14:01:12Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -859,8 +859,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-26T13:51:34Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -1046,8 +1046,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-26T06:51:38Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -1085,8 +1085,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-26T06:51:16Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
