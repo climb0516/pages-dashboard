@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:13:56+08:00",
+ "updated": "2026-12-28T07:44:39+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,131 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 895,
-   "checked_at": "2026-12-28T07:13:56+08:00",
+   "latency_ms": 1277,
+   "checked_at": "2026-12-28T07:44:39+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "match-day",
+   "page": "https://climb0516.github.io/match-day/",
+   "repo_url": "https://github.com/climb0516/match-day",
+   "description": "",
+   "pushed_at": "2026-12-27T23:40:57Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Match Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 */2 * * *",
+     "interval_h": 2.0,
+     "actual_h": 6.2,
+     "limit_h": 21,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T23:40:20Z",
+      "url": "https://github.com/climb0516/match-day/actions/runs/52189517770"
+     },
+     "last_success_at": "2026-12-27T23:40:20Z",
+     "last_scheduled_at": "2026-12-27T23:40:20Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 16,
+    "bad": 0,
+    "last_good": {
+     "data.json:直播吧 中超": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 英超": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 西甲": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 意甲": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 德甲": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 法甲": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 欧冠": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 亚洲杯": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 NBA": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 CBA": "2026-12-28T07:40:28+08:00",
+     "data.json:直播吧 首页": "2026-12-28T07:40:28+08:00",
+     "data.json:电竞 英雄联盟": "2026-12-28T07:40:28+08:00",
+     "data.json:电竞 王者荣耀": "2026-12-28T07:40:28+08:00",
+     "data.json:电竞 无畏契约": "2026-12-28T07:40:28+08:00",
+     "data.json:电竞 CS2": "2026-12-28T07:40:28+08:00",
+     "data.json:电竞 DOTA2": "2026-12-28T07:40:28+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "hot-news",
+   "page": "https://climb0516.github.io/hot-news/",
+   "repo_url": "https://github.com/climb0516/hot-news",
+   "description": "",
+   "pushed_at": "2026-12-27T23:39:47Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Hot List Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.8,
+     "limit_h": 19,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T23:39:33Z",
+      "url": "https://github.com/climb0516/hot-news/actions/runs/52189427738"
+     },
+     "last_success_at": "2026-12-27T23:39:33Z",
+     "last_scheduled_at": "2026-12-27T23:39:33Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:weibo": "2026-12-28T07:39:46+08:00",
+     "data.json:douyin": "2026-12-28T07:39:46+08:00",
+     "data.json:toutiao": "2026-12-28T07:39:46+08:00",
+     "data.json:baidu": "2026-12-28T07:39:46+08:00",
+     "data.json:zhihu": "2026-12-28T07:39:46+08:00",
+     "data.json:bilibili": "2026-12-28T07:39:46+08:00",
+     "data.json:thepaper": "2026-12-28T07:39:46+08:00",
+     "data.json:cctv": "2026-12-28T07:39:46+08:00",
+     "data.json:bbc": "2026-12-28T07:39:46+08:00",
+     "data.json:nyt": "2026-12-28T07:39:46+08:00",
+     "data.json:guardian": "2026-12-28T07:39:46+08:00",
+     "data.json:aljazeera": "2026-12-28T07:39:46+08:00",
+     "data.json:gnews": "2026-12-28T07:39:46+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-27T23:12:39Z",
+   "pushed_at": "2026-12-27T23:13:58Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -37,11 +150,11 @@
      "last_run": {
       "status": "in_progress",
       "conclusion": null,
-      "event": "schedule",
-      "created_at": "2026-12-27T23:13:38Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52186501100"
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-27T23:44:11Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52189947606"
      },
-     "last_success_at": "2026-12-27T23:11:58Z",
+     "last_success_at": "2026-12-27T23:13:38Z",
      "last_scheduled_at": "2026-12-27T23:13:38Z"
     },
     {
@@ -73,13 +186,13 @@
      "actual_h": null,
      "limit_h": null,
      "last_run": {
-      "status": "waiting",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-27T23:12:41Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52186390515"
+      "created_at": "2026-12-27T23:13:59Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52186540749"
      },
-     "last_success_at": "2026-12-27T22:41:49Z",
+     "last_success_at": "2026-12-27T23:13:59Z",
      "last_scheduled_at": null
     }
    ],
@@ -223,8 +336,8 @@
    "repo_url": "https://github.com/climb0516/ios-dev-news",
    "description": "",
    "pushed_at": "2026-12-27T22:27:30Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -270,8 +383,8 @@
    "repo_url": "https://github.com/climb0516/holiday-planner",
    "description": "",
    "pushed_at": "2026-12-27T22:27:02Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -316,8 +429,8 @@
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
    "pushed_at": "2026-12-27T22:15:46Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -431,8 +544,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-27T19:50:37Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -487,8 +600,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-27T19:42:50Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -540,119 +653,6 @@
      "data.json:ReelShort": "2026-12-28T03:42:48+08:00",
      "data.json:短剧工程 抖音短剧榜": "2026-12-28T03:42:48+08:00",
      "data.json:红果短剧官网 热播榜": "2026-12-28T03:42:48+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "hot-news",
-   "page": "https://climb0516.github.io/hot-news/",
-   "repo_url": "https://github.com/climb0516/hot-news",
-   "description": "",
-   "pushed_at": "2026-12-27T19:34:46Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Hot List Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 19,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T19:34:20Z",
-      "url": "https://github.com/climb0516/hot-news/actions/runs/52160509861"
-     },
-     "last_success_at": "2026-12-27T19:34:20Z",
-     "last_scheduled_at": "2026-12-27T19:34:20Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:weibo": "2026-12-28T03:34:44+08:00",
-     "data.json:douyin": "2026-12-28T03:34:44+08:00",
-     "data.json:toutiao": "2026-12-28T03:34:44+08:00",
-     "data.json:baidu": "2026-12-28T03:34:44+08:00",
-     "data.json:zhihu": "2026-12-28T03:34:44+08:00",
-     "data.json:bilibili": "2026-12-28T03:34:44+08:00",
-     "data.json:thepaper": "2026-12-28T03:34:44+08:00",
-     "data.json:cctv": "2026-12-28T03:34:44+08:00",
-     "data.json:bbc": "2026-12-28T03:34:44+08:00",
-     "data.json:nyt": "2026-12-28T03:34:44+08:00",
-     "data.json:guardian": "2026-12-28T03:34:44+08:00",
-     "data.json:aljazeera": "2026-12-28T03:34:44+08:00",
-     "data.json:gnews": "2026-12-28T03:34:44+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "match-day",
-   "page": "https://climb0516.github.io/match-day/",
-   "repo_url": "https://github.com/climb0516/match-day",
-   "description": "",
-   "pushed_at": "2026-12-27T18:48:13Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Match Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 */2 * * *",
-     "interval_h": 2.0,
-     "actual_h": 6.3,
-     "limit_h": 21,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T18:47:33Z",
-      "url": "https://github.com/climb0516/match-day/actions/runs/52154820137"
-     },
-     "last_success_at": "2026-12-27T18:47:33Z",
-     "last_scheduled_at": "2026-12-27T18:47:33Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 16,
-    "bad": 0,
-    "last_good": {
-     "data.json:直播吧 中超": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 英超": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 西甲": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 意甲": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 德甲": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 法甲": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 欧冠": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 亚洲杯": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 NBA": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 CBA": "2026-12-28T02:47:43+08:00",
-     "data.json:直播吧 首页": "2026-12-28T02:47:43+08:00",
-     "data.json:电竞 英雄联盟": "2026-12-28T02:47:43+08:00",
-     "data.json:电竞 王者荣耀": "2026-12-28T02:47:43+08:00",
-     "data.json:电竞 无畏契约": "2026-12-28T02:47:43+08:00",
-     "data.json:电竞 CS2": "2026-12-28T02:47:43+08:00",
-     "data.json:电竞 DOTA2": "2026-12-28T02:47:43+08:00"
     }
    },
    "level": "ok"
@@ -802,8 +802,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-27T07:44:00Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -1130,8 +1130,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2026-12-27T02:59:26Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
