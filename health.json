@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:06:13+08:00",
+ "updated": "2026-12-27T13:36:46+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,76 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1314,
-   "checked_at": "2026-12-27T13:06:13+08:00",
+   "latency_ms": 1265,
+   "checked_at": "2026-12-27T13:36:46+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "match-day",
+   "page": "https://climb0516.github.io/match-day/",
+   "repo_url": "https://github.com/climb0516/match-day",
+   "description": "",
+   "pushed_at": "2026-12-27T05:28:56Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Match Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 */2 * * *",
+     "interval_h": 2.0,
+     "actual_h": 6.3,
+     "limit_h": 23,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:28:19Z",
+      "url": "https://github.com/climb0516/match-day/actions/runs/52062855588"
+     },
+     "last_success_at": "2026-12-27T05:28:19Z",
+     "last_scheduled_at": "2026-12-27T05:28:19Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 16,
+    "bad": 0,
+    "last_good": {
+     "data.json:直播吧 中超": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 英超": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 西甲": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 意甲": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 德甲": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 法甲": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 欧冠": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 亚洲杯": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 NBA": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 CBA": "2026-12-27T13:28:27+08:00",
+     "data.json:直播吧 首页": "2026-12-27T13:28:27+08:00",
+     "data.json:电竞 英雄联盟": "2026-12-27T13:28:27+08:00",
+     "data.json:电竞 王者荣耀": "2026-12-27T13:28:27+08:00",
+     "data.json:电竞 无畏契约": "2026-12-27T13:28:27+08:00",
+     "data.json:电竞 CS2": "2026-12-27T13:28:27+08:00",
+     "data.json:电竞 DOTA2": "2026-12-27T13:28:27+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-27T04:35:38Z",
+   "pushed_at": "2026-12-27T05:06:15Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -38,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-27T05:05:49Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52060554602"
+      "created_at": "2026-12-27T05:36:27Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52063686623"
      },
-     "last_success_at": "2026-12-27T04:35:17Z",
+     "last_success_at": "2026-12-27T05:05:49Z",
      "last_scheduled_at": "2026-12-26T23:59:07Z"
     },
     {
@@ -76,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-27T04:35:39Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52057575470"
+      "created_at": "2026-12-27T05:06:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52060600304"
      },
-     "last_success_at": "2026-12-27T04:35:39Z",
+     "last_success_at": "2026-12-27T05:06:16Z",
      "last_scheduled_at": null
     }
    ],
@@ -421,64 +479,6 @@
      "oilgold.json:品牌金价涨跌（金价网）": "2026-12-26T21:49:17+08:00",
      "oilgold.json:黄金9999 日线": "2026-12-26T21:49:17+08:00",
      "oilgold.json:伦敦金日线": "2026-12-26T21:49:17+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "match-day",
-   "page": "https://climb0516.github.io/match-day/",
-   "repo_url": "https://github.com/climb0516/match-day",
-   "description": "",
-   "pushed_at": "2026-12-26T23:32:28Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Match Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 */2 * * *",
-     "interval_h": 2.0,
-     "actual_h": 6.3,
-     "limit_h": 23,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T23:31:42Z",
-      "url": "https://github.com/climb0516/match-day/actions/runs/52025338637"
-     },
-     "last_success_at": "2026-12-26T23:31:42Z",
-     "last_scheduled_at": "2026-12-26T23:31:42Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 16,
-    "bad": 0,
-    "last_good": {
-     "data.json:直播吧 中超": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 英超": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 西甲": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 意甲": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 德甲": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 法甲": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 欧冠": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 亚洲杯": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 NBA": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 CBA": "2026-12-27T07:31:59+08:00",
-     "data.json:直播吧 首页": "2026-12-27T07:31:59+08:00",
-     "data.json:电竞 英雄联盟": "2026-12-27T07:31:59+08:00",
-     "data.json:电竞 王者荣耀": "2026-12-27T07:31:59+08:00",
-     "data.json:电竞 无畏契约": "2026-12-27T07:31:59+08:00",
-     "data.json:电竞 CS2": "2026-12-27T07:31:59+08:00",
-     "data.json:电竞 DOTA2": "2026-12-27T07:31:59+08:00"
     }
    },
    "level": "ok"
@@ -998,8 +998,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-26T13:51:34Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
