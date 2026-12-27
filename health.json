@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:36:46+08:00",
+ "updated": "2026-12-27T14:07:25+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,12 +9,476 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1265,
-   "checked_at": "2026-12-27T13:36:46+08:00",
+   "latency_ms": 1064,
+   "checked_at": "2026-12-27T14:07:25+08:00",
    "issues": []
   }
  ],
  "repos": [
+  {
+   "name": "market-board",
+   "page": "https://climb0516.github.io/market-board/",
+   "repo_url": "https://github.com/climb0516/market-board",
+   "description": "",
+   "pushed_at": "2026-12-27T05:59:58Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "probe",
+     "path": ".github/workflows/probe.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-26T13:37:26Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
+     },
+     "last_success_at": "2026-12-26T13:37:26Z",
+     "last_scheduled_at": null
+    },
+    {
+     "name": "Market Board Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.1,
+     "limit_h": 21,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:59:08Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/52065907635"
+     },
+     "last_success_at": "2026-12-27T05:59:08Z",
+     "last_scheduled_at": "2026-12-27T05:59:08Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "fx.json",
+     "market.json",
+     "oilgold.json"
+    ],
+    "sources": 19,
+    "bad": 0,
+    "last_good": {
+     "market.json:行情快照": "2026-12-27T13:59:16+08:00",
+     "market.json:A 股行业板块": "2026-12-27T13:59:16+08:00",
+     "market.json:A 股概念板块": "2026-12-27T13:59:16+08:00",
+     "market.json:股票 logo": "2026-12-27T13:59:16+08:00",
+     "fx.json:Frankfurter 走势": "2026-12-27T13:59:49+08:00",
+     "fx.json:外汇交易中心 中间价": "2026-12-27T13:59:49+08:00",
+     "fx.json:中国银行": "2026-12-27T13:59:49+08:00",
+     "fx.json:招商银行": "2026-12-27T13:59:49+08:00",
+     "fx.json:中银香港": "2026-12-27T13:59:49+08:00",
+     "fx.json:open.er-api 兜底": "2026-12-27T13:59:49+08:00",
+     "oilgold.json:行情（原油 / 金价 / 汇率）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:调价记录（东方财富）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:各省油价（东方财富）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:98# 油价（汽油价格网）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:布伦特日线": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:品牌金价涨跌（金价网）": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:黄金9999 日线": "2026-12-26T21:49:17+08:00",
+     "oilgold.json:伦敦金日线": "2026-12-26T21:49:17+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "ios-dev-news",
+   "page": "https://climb0516.github.io/ios-dev-news/",
+   "repo_url": "https://github.com/climb0516/ios-dev-news",
+   "description": "",
+   "pushed_at": "2026-12-27T05:59:06Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "iOS Dev News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 */6 * * *",
+     "interval_h": 6.0,
+     "actual_h": 8.8,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:58:55Z",
+      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/52065887380"
+     },
+     "last_success_at": "2026-12-27T05:58:55Z",
+     "last_scheduled_at": "2026-12-27T05:58:55Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 5,
+    "bad": 0,
+    "last_good": {
+     "data.json:apple-releases": "2026-12-27T13:59:04+08:00",
+     "data.json:apple-news": "2026-12-27T13:59:04+08:00",
+     "data.json:swift-blog": "2026-12-27T13:59:04+08:00",
+     "data.json:libs": "2026-12-27T13:59:04+08:00",
+     "data.json:swift-evolution": "2026-12-27T13:59:04+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "holiday-planner",
+   "page": "https://climb0516.github.io/holiday-planner/",
+   "repo_url": "https://github.com/climb0516/holiday-planner",
+   "description": "",
+   "pushed_at": "2026-12-27T05:58:34Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Holiday Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/holiday-planner/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */6 * * *",
+     "interval_h": 6.0,
+     "actual_h": 9.0,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:58:22Z",
+      "url": "https://github.com/climb0516/holiday-planner/actions/runs/52065836668"
+     },
+     "last_success_at": "2026-12-27T05:58:22Z",
+     "last_scheduled_at": "2026-12-27T05:58:22Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 4,
+    "bad": 0,
+    "last_good": {
+     "data.json:holiday-cn 2025": "2026-12-27T13:58:32+08:00",
+     "data.json:holiday-cn 2026": "2026-12-27T13:58:32+08:00",
+     "data.json:holiday-cn 2027": "2026-12-27T13:58:32+08:00",
+     "data.json:香港 1823 公众假期": "2026-12-27T13:58:32+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "ticket-calendar",
+   "page": "https://climb0516.github.io/ticket-calendar/",
+   "repo_url": "https://github.com/climb0516/ticket-calendar",
+   "description": "",
+   "pushed_at": "2026-12-27T05:49:20Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Ticket Calendar Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/ticket-calendar/blob/main/.github/workflows/scrape.yml",
+     "cron": "20 0 * * *",
+     "interval_h": 24.0,
+     "actual_h": 23.9,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:49:05Z",
+      "url": "https://github.com/climb0516/ticket-calendar/actions/runs/52064931768"
+     },
+     "last_success_at": "2026-12-27T05:49:05Z",
+     "last_scheduled_at": "2026-12-27T05:49:05Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:12306 起售时间": "2026-12-27T13:49:14+08:00",
+     "data.json:拼假攻略 节假日": "2026-12-27T13:49:14+08:00",
+     "data.json:Google News": "2026-12-27T13:49:14+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "hz-weekend",
+   "page": "https://climb0516.github.io/hz-weekend/",
+   "repo_url": "https://github.com/climb0516/hz-weekend",
+   "description": "",
+   "pushed_at": "2026-12-27T05:46:37Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "HZ Weekend Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.8,
+     "limit_h": 23,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:45:05Z",
+      "url": "https://github.com/climb0516/hz-weekend/actions/runs/52064531629"
+     },
+     "last_success_at": "2026-12-27T05:45:05Z",
+     "last_scheduled_at": "2026-12-27T05:45:05Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "places.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:wcn_index": "2026-12-27T13:46:35+08:00",
+     "data.json:wcn_aqi": "2026-12-27T13:46:35+08:00",
+     "data.json:open_meteo": "2026-12-27T13:46:35+08:00",
+     "data.json:open_meteo_aqi": "2026-12-27T13:46:35+08:00",
+     "data.json:zjmuseum": "2026-12-27T13:46:35+08:00",
+     "data.json:zjam": "2026-12-27T13:46:35+08:00",
+     "data.json:caam": "2026-12-27T13:46:35+08:00",
+     "data.json:zmnh": "2026-12-27T13:46:35+08:00",
+     "data.json:douban": "2026-12-27T13:46:35+08:00",
+     "data.json:showstart": "2026-12-27T13:46:35+08:00",
+     "data.json:zjlib": "2026-12-27T13:46:35+08:00",
+     "data.json:hzlib": "2026-12-27T13:46:35+08:00",
+     "places.json:地点推荐（高德）": "2026-12-27T05:52:40+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "short-drama",
+   "page": "https://climb0516.github.io/short-drama/",
+   "repo_url": "https://github.com/climb0516/short-drama",
+   "description": "",
+   "pushed_at": "2026-12-27T05:40:21Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Drama News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.5,
+     "limit_h": 22,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:37:23Z",
+      "url": "https://github.com/climb0516/short-drama/actions/runs/52063776887"
+     },
+     "last_success_at": "2026-12-27T05:37:23Z",
+     "last_scheduled_at": "2026-12-27T05:37:23Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 21,
+    "bad": 0,
+    "last_good": {
+     "data.json:短剧 when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:微短剧 when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:短剧 平台 when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:短剧 出海 when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:红果短剧 when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:microdrama OR micro-drama when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:ReelShort OR DramaBox when:14d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI短剧 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI漫剧 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AIGC 短剧 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-27T13:40:18+08:00",
+     "data.json:ReelShort": "2026-12-27T13:40:18+08:00",
+     "data.json:短剧工程 抖音短剧榜": "2026-12-27T13:40:18+08:00",
+     "data.json:红果短剧官网 热播榜": "2026-12-27T13:40:18+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "game-deals",
+   "page": "https://climb0516.github.io/game-deals/",
+   "repo_url": "https://github.com/climb0516/game-deals",
+   "description": "",
+   "pushed_at": "2026-12-27T05:40:07Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Deals Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
+     "cron": "13 */6 * * *; 20 15 * * 4",
+     "interval_h": 6.0,
+     "actual_h": 7.7,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T05:38:22Z",
+      "url": "https://github.com/climb0516/game-deals/actions/runs/52063871872"
+     },
+     "last_success_at": "2026-12-27T05:38:22Z",
+     "last_scheduled_at": "2026-12-27T05:38:22Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 11,
+    "bad": 0,
+    "last_good": {
+     "data.json:Epic 限免": "2026-12-27T13:38:33+08:00",
+     "data.json:GamerPower 喜加一": "2026-12-27T13:38:33+08:00",
+     "data.json:Steam 国区特惠": "2026-12-27T13:38:33+08:00",
+     "data.json:CheapShark 美区史低": "2026-12-25T20:43:01+08:00",
+     "data.json:Steam 大促日历": "2026-12-27T13:38:33+08:00",
+     "data.json:PS Plus 博客": "2026-12-27T13:38:33+08:00",
+     "data.json:PS 港服商店": "2026-12-27T13:38:33+08:00",
+     "data.json:PS Plus 港服": "2026-12-27T13:38:33+08:00",
+     "data.json:Xbox Game Pass": "2026-12-27T13:38:33+08:00",
+     "data.json:获奖游戏港服价格": "2026-12-27T13:38:33+08:00",
+     "data.json:Metacritic 评分评测": "2026-12-27T13:38:33+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2026-12-27T05:36:47Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.9,
+     "limit_h": 23,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-27T06:07:01Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52066730800"
+     },
+     "last_success_at": "2026-12-27T05:36:27Z",
+     "last_scheduled_at": "2026-12-26T23:59:07Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 23.9,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-26T08:40:08Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51923086055"
+     },
+     "last_success_at": "2026-12-26T08:40:08Z",
+     "last_scheduled_at": "2026-12-26T08:40:08Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-27T05:36:49Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52063722166"
+     },
+     "last_success_at": "2026-12-27T05:36:49Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
   {
    "name": "match-day",
    "page": "https://climb0516.github.io/match-day/",
@@ -71,78 +535,6 @@
      "data.json:电竞 DOTA2": "2026-12-27T13:28:27+08:00"
     }
    },
-   "level": "ok"
-  },
-  {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-27T05:06:15Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 23,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-27T05:36:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52063686623"
-     },
-     "last_success_at": "2026-12-27T05:05:49Z",
-     "last_scheduled_at": "2026-12-26T23:59:07Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T08:40:08Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/51923086055"
-     },
-     "last_success_at": "2026-12-26T08:40:08Z",
-     "last_scheduled_at": "2026-12-26T08:40:08Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-27T05:06:16Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52060600304"
-     },
-     "last_success_at": "2026-12-27T05:06:16Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
    "level": "ok"
   },
   {
@@ -244,8 +636,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-27T02:18:59Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -402,88 +794,6 @@
    "level": "ok"
   },
   {
-   "name": "market-board",
-   "page": "https://climb0516.github.io/market-board/",
-   "repo_url": "https://github.com/climb0516/market-board",
-   "description": "",
-   "pushed_at": "2026-12-26T23:46:15Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "probe",
-     "path": ".github/workflows/probe.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-26T13:37:26Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
-     },
-     "last_success_at": "2026-12-26T13:37:26Z",
-     "last_scheduled_at": null
-    },
-    {
-     "name": "Market Board Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.0,
-     "limit_h": 21,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T23:45:43Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/52026900239"
-     },
-     "last_success_at": "2026-12-26T23:45:43Z",
-     "last_scheduled_at": "2026-12-26T23:45:43Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "fx.json",
-     "market.json",
-     "oilgold.json"
-    ],
-    "sources": 19,
-    "bad": 0,
-    "last_good": {
-     "market.json:行情快照": "2026-12-27T07:45:52+08:00",
-     "market.json:A 股行业板块": "2026-12-27T07:45:52+08:00",
-     "market.json:A 股概念板块": "2026-12-27T07:45:52+08:00",
-     "market.json:股票 logo": "2026-12-27T07:45:52+08:00",
-     "fx.json:Frankfurter 走势": "2026-12-27T07:46:08+08:00",
-     "fx.json:外汇交易中心 中间价": "2026-12-27T07:46:08+08:00",
-     "fx.json:中国银行": "2026-12-27T07:46:08+08:00",
-     "fx.json:招商银行": "2026-12-27T07:46:08+08:00",
-     "fx.json:中银香港": "2026-12-27T07:46:08+08:00",
-     "fx.json:open.er-api 兜底": "2026-12-27T07:46:08+08:00",
-     "oilgold.json:行情（原油 / 金价 / 汇率）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:调价记录（东方财富）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:各省油价（东方财富）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:98# 油价（汽油价格网）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:布伦特日线": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:品牌金价涨跌（金价网）": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:黄金9999 日线": "2026-12-26T21:49:17+08:00",
-     "oilgold.json:伦敦金日线": "2026-12-26T21:49:17+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
@@ -527,271 +837,6 @@
      "data.json:zj_food": "2026-12-27T06:28:27+08:00",
      "data.json:guochou": "2026-12-27T06:28:27+08:00",
      "data.json:cca": "2026-12-27T06:28:27+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "ios-dev-news",
-   "page": "https://climb0516.github.io/ios-dev-news/",
-   "repo_url": "https://github.com/climb0516/ios-dev-news",
-   "description": "",
-   "pushed_at": "2026-12-26T22:02:45Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "iOS Dev News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 */6 * * *",
-     "interval_h": 6.0,
-     "actual_h": 8.9,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T22:02:13Z",
-      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/52015137124"
-     },
-     "last_success_at": "2026-12-26T22:02:13Z",
-     "last_scheduled_at": "2026-12-26T22:02:13Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 5,
-    "bad": 0,
-    "last_good": {
-     "data.json:apple-releases": "2026-12-27T06:02:43+08:00",
-     "data.json:apple-news": "2026-12-27T06:02:43+08:00",
-     "data.json:swift-blog": "2026-12-27T06:02:43+08:00",
-     "data.json:libs": "2026-12-27T06:02:43+08:00",
-     "data.json:swift-evolution": "2026-12-27T06:02:43+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "holiday-planner",
-   "page": "https://climb0516.github.io/holiday-planner/",
-   "repo_url": "https://github.com/climb0516/holiday-planner",
-   "description": "",
-   "pushed_at": "2026-12-26T22:01:21Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Holiday Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/holiday-planner/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */6 * * *",
-     "interval_h": 6.0,
-     "actual_h": 9.0,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T22:01:10Z",
-      "url": "https://github.com/climb0516/holiday-planner/actions/runs/52015013850"
-     },
-     "last_success_at": "2026-12-26T22:01:10Z",
-     "last_scheduled_at": "2026-12-26T22:01:10Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 4,
-    "bad": 0,
-    "last_good": {
-     "data.json:holiday-cn 2025": "2026-12-27T06:01:19+08:00",
-     "data.json:holiday-cn 2026": "2026-12-27T06:01:19+08:00",
-     "data.json:holiday-cn 2027": "2026-12-27T06:01:19+08:00",
-     "data.json:香港 1823 公众假期": "2026-12-27T06:01:19+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "hz-weekend",
-   "page": "https://climb0516.github.io/hz-weekend/",
-   "repo_url": "https://github.com/climb0516/hz-weekend",
-   "description": "",
-   "pushed_at": "2026-12-26T21:52:42Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "HZ Weekend Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.7,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T21:49:52Z",
-      "url": "https://github.com/climb0516/hz-weekend/actions/runs/52013727919"
-     },
-     "last_success_at": "2026-12-26T21:49:52Z",
-     "last_scheduled_at": "2026-12-26T21:49:52Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "places.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:wcn_index": "2026-12-27T05:51:16+08:00",
-     "data.json:wcn_aqi": "2026-12-27T05:51:16+08:00",
-     "data.json:open_meteo": "2026-12-27T05:51:16+08:00",
-     "data.json:open_meteo_aqi": "2026-12-27T05:51:16+08:00",
-     "data.json:zjmuseum": "2026-12-27T05:51:16+08:00",
-     "data.json:zjam": "2026-12-27T05:51:16+08:00",
-     "data.json:caam": "2026-12-27T05:51:16+08:00",
-     "data.json:zmnh": "2026-12-27T05:51:16+08:00",
-     "data.json:douban": "2026-12-27T05:51:16+08:00",
-     "data.json:showstart": "2026-12-27T05:51:16+08:00",
-     "data.json:zjlib": "2026-12-27T05:51:16+08:00",
-     "data.json:hzlib": "2026-12-27T05:51:16+08:00",
-     "places.json:地点推荐（高德）": "2026-12-27T05:52:40+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "game-deals",
-   "page": "https://climb0516.github.io/game-deals/",
-   "repo_url": "https://github.com/climb0516/game-deals",
-   "description": "",
-   "pushed_at": "2026-12-26T21:49:26Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Deals Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
-     "cron": "13 */6 * * *; 20 15 * * 4",
-     "interval_h": 6.0,
-     "actual_h": 7.5,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T21:45:06Z",
-      "url": "https://github.com/climb0516/game-deals/actions/runs/52013185483"
-     },
-     "last_success_at": "2026-12-26T21:45:06Z",
-     "last_scheduled_at": "2026-12-26T21:45:06Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 11,
-    "bad": 0,
-    "last_good": {
-     "data.json:Epic 限免": "2026-12-27T05:45:14+08:00",
-     "data.json:GamerPower 喜加一": "2026-12-27T05:45:14+08:00",
-     "data.json:Steam 国区特惠": "2026-12-27T05:45:14+08:00",
-     "data.json:CheapShark 美区史低": "2026-12-25T20:43:01+08:00",
-     "data.json:Steam 大促日历": "2026-12-27T05:45:14+08:00",
-     "data.json:PS Plus 博客": "2026-12-27T05:45:14+08:00",
-     "data.json:PS 港服商店": "2026-12-27T05:45:14+08:00",
-     "data.json:PS Plus 港服": "2026-12-27T05:45:14+08:00",
-     "data.json:Xbox Game Pass": "2026-12-27T05:45:14+08:00",
-     "data.json:获奖游戏港服价格": "2026-12-27T05:45:14+08:00",
-     "data.json:Metacritic 评分评测": "2026-12-27T05:45:14+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "short-drama",
-   "page": "https://climb0516.github.io/short-drama/",
-   "repo_url": "https://github.com/climb0516/short-drama",
-   "description": "",
-   "pushed_at": "2026-12-26T21:45:42Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Drama News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.5,
-     "limit_h": 23,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T21:44:38Z",
-      "url": "https://github.com/climb0516/short-drama/actions/runs/52013129654"
-     },
-     "last_success_at": "2026-12-26T21:44:38Z",
-     "last_scheduled_at": "2026-12-26T21:44:38Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 21,
-    "bad": 0,
-    "last_good": {
-     "data.json:短剧 when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:微短剧 when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:短剧 平台 when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:短剧 出海 when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:红果短剧 when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:microdrama OR micro-drama when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:ReelShort OR DramaBox when:14d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI短剧 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI漫剧 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AIGC 短剧 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-27T05:45:41+08:00",
-     "data.json:ReelShort": "2026-12-27T05:45:41+08:00",
-     "data.json:短剧工程 抖音短剧榜": "2026-12-27T05:45:41+08:00",
-     "data.json:红果短剧官网 热播榜": "2026-12-27T05:45:41+08:00"
     }
    },
    "level": "ok"
@@ -850,8 +895,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-26T14:12:31Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -894,8 +939,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-26T14:07:22Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -940,8 +985,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-26T14:01:12Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -1089,8 +1134,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-26T07:10:43Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1139,8 +1184,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-26T06:51:38Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1178,8 +1223,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-26T06:51:16Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1219,51 +1264,6 @@
    "level": "ok"
   },
   {
-   "name": "ticket-calendar",
-   "page": "https://climb0516.github.io/ticket-calendar/",
-   "repo_url": "https://github.com/climb0516/ticket-calendar",
-   "description": "",
-   "pushed_at": "2026-12-26T05:57:04Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Ticket Calendar Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/ticket-calendar/blob/main/.github/workflows/scrape.yml",
-     "cron": "20 0 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 50,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T05:56:43Z",
-      "url": "https://github.com/climb0516/ticket-calendar/actions/runs/51905931987"
-     },
-     "last_success_at": "2026-12-26T05:56:43Z",
-     "last_scheduled_at": "2026-12-26T05:56:43Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:12306 起售时间": "2026-12-26T13:56:54+08:00",
-     "data.json:拼假攻略 节假日": "2026-12-26T13:56:54+08:00",
-     "data.json:Google News": "2026-12-26T13:56:54+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "qianli-jiangshan",
    "page": "https://climb0516.github.io/qianli-jiangshan/",
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
@@ -1297,8 +1297,8 @@
    "repo_url": "https://github.com/climb0516/travel-guide-map",
    "description": "",
    "pushed_at": "2026-11-26T07:07:47Z",
-   "idle_days": 30.9,
-   "days_left": 29.1,
+   "idle_days": 31.0,
+   "days_left": 29.0,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1311,8 +1311,8 @@
    "repo_url": "https://github.com/climb0516/site-analytics",
    "description": "",
    "pushed_at": "2026-11-21T14:24:52Z",
-   "idle_days": 35.6,
-   "days_left": 24.4,
+   "idle_days": 35.7,
+   "days_left": 24.3,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1325,8 +1325,8 @@
    "repo_url": "https://github.com/climb0516/Climb0516.github.io",
    "description": "基于Hexo创建的个人blog网站",
    "pushed_at": "2026-11-21T14:15:09Z",
-   "idle_days": 35.6,
-   "days_left": 24.4,
+   "idle_days": 35.7,
+   "days_left": 24.3,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1339,8 +1339,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 35.6,
-   "days_left": 24.4,
+   "idle_days": 35.7,
+   "days_left": 24.3,
    "page_status": 200,
    "workflows": [],
    "issues": [],
