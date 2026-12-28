@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:46:12+08:00",
+ "updated": "2026-12-28T09:16:53+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,199 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 952,
-   "checked_at": "2026-12-28T08:46:12+08:00",
+   "latency_ms": 1425,
+   "checked_at": "2026-12-28T09:16:53+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "hz-weekend",
+   "page": "https://climb0516.github.io/hz-weekend/",
+   "repo_url": "https://github.com/climb0516/hz-weekend",
+   "description": "",
+   "pushed_at": "2026-12-28T01:06:58Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "HZ Weekend Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.5,
+     "limit_h": 19,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T01:05:42Z",
+      "url": "https://github.com/climb0516/hz-weekend/actions/runs/52199658437"
+     },
+     "last_success_at": "2026-12-28T01:05:42Z",
+     "last_scheduled_at": "2026-12-28T01:05:42Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "places.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:wcn_index": "2026-12-28T09:06:57+08:00",
+     "data.json:wcn_aqi": "2026-12-28T09:06:57+08:00",
+     "data.json:open_meteo": "2026-12-28T09:06:57+08:00",
+     "data.json:open_meteo_aqi": "2026-12-28T09:06:57+08:00",
+     "data.json:zjmuseum": "2026-12-28T09:06:57+08:00",
+     "data.json:zjam": "2026-12-28T09:06:57+08:00",
+     "data.json:caam": "2026-12-28T09:06:57+08:00",
+     "data.json:zmnh": "2026-12-28T09:06:57+08:00",
+     "data.json:douban": "2026-12-28T09:06:57+08:00",
+     "data.json:showstart": "2026-12-28T09:06:57+08:00",
+     "data.json:zjlib": "2026-12-28T09:06:57+08:00",
+     "data.json:hzlib": "2026-12-28T09:06:57+08:00",
+     "places.json:地点推荐（高德）": "2026-12-28T03:49:14+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "short-drama",
+   "page": "https://climb0516.github.io/short-drama/",
+   "repo_url": "https://github.com/climb0516/short-drama",
+   "description": "",
+   "pushed_at": "2026-12-28T01:01:35Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Drama News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.4,
+     "limit_h": 20,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T01:00:26Z",
+      "url": "https://github.com/climb0516/short-drama/actions/runs/52199008397"
+     },
+     "last_success_at": "2026-12-28T01:00:26Z",
+     "last_scheduled_at": "2026-12-28T01:00:26Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 21,
+    "bad": 0,
+    "last_good": {
+     "data.json:短剧 when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:微短剧 when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:短剧 平台 when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:短剧 出海 when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:红果短剧 when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:microdrama OR micro-drama when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:ReelShort OR DramaBox when:14d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI短剧 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI漫剧 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AIGC 短剧 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-28T09:01:34+08:00",
+     "data.json:ReelShort": "2026-12-28T09:01:34+08:00",
+     "data.json:短剧工程 抖音短剧榜": "2026-12-28T09:01:34+08:00",
+     "data.json:红果短剧官网 热播榜": "2026-12-28T09:01:34+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "market-why",
+   "page": "https://climb0516.github.io/market-why/",
+   "repo_url": "https://github.com/climb0516/market-why",
+   "description": "",
+   "pushed_at": "2026-12-28T00:52:31Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "MarketWhy Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
+     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
+     "interval_h": 1.0,
+     "actual_h": 5.2,
+     "limit_h": 15,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T00:51:31Z",
+      "url": "https://github.com/climb0516/market-why/actions/runs/52197945404"
+     },
+     "last_success_at": "2026-12-28T00:51:31Z",
+     "last_scheduled_at": "2026-12-28T00:51:31Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "analysis.json",
+     "data.json"
+    ],
+    "sources": 19,
+    "bad": 0,
+    "last_good": {
+     "data.json:sina": "2026-12-28T08:52:29+08:00",
+     "data.json:wscn": "2026-12-28T08:52:29+08:00",
+     "data.json:eastmoney": "2026-12-28T08:52:29+08:00",
+     "data.json:ths": "2026-12-28T08:52:29+08:00",
+     "data.json:gelonghui": "2026-12-28T08:52:29+08:00",
+     "data.json:bloomberg": "2026-12-28T08:52:29+08:00",
+     "data.json:reuters": "2026-12-28T08:52:29+08:00",
+     "data.json:wsj": "2026-12-28T08:52:29+08:00",
+     "data.json:ft": "2026-12-28T08:52:29+08:00",
+     "data.json:cnbc": "2026-12-28T08:52:29+08:00",
+     "data.json:marketwatch": "2026-12-28T08:52:29+08:00",
+     "data.json:investing": "2026-12-28T08:52:29+08:00",
+     "data.json:nikkei": "2026-12-28T08:52:29+08:00",
+     "data.json:scmp": "2026-12-28T08:52:29+08:00",
+     "data.json:bbc": "2026-12-28T08:52:29+08:00",
+     "data.json:fed": "2026-12-28T08:52:29+08:00",
+     "data.json:quotes": "2026-12-28T04:31:14+08:00",
+     "data.json:themes": "2026-12-28T08:52:29+08:00",
+     "data.json:vix": "2026-12-28T08:52:29+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-28T00:15:23Z",
+   "pushed_at": "2026-12-28T00:46:13Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -38,10 +219,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T00:45:52Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52197267630"
+      "created_at": "2026-12-28T01:16:26Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52201007147"
      },
-     "last_success_at": "2026-12-28T00:14:59Z",
+     "last_success_at": "2026-12-28T00:45:52Z",
      "last_scheduled_at": "2026-12-27T23:13:38Z"
     },
     {
@@ -76,10 +257,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T00:15:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52193542611"
+      "created_at": "2026-12-28T00:46:15Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52197315521"
      },
-     "last_success_at": "2026-12-28T00:15:27Z",
+     "last_success_at": "2026-12-28T00:46:15Z",
      "last_scheduled_at": null
     }
    ],
@@ -93,8 +274,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-27T23:40:57Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -151,8 +332,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-27T23:39:47Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -477,187 +658,6 @@
    "level": "ok"
   },
   {
-   "name": "market-why",
-   "page": "https://climb0516.github.io/market-why/",
-   "repo_url": "https://github.com/climb0516/market-why",
-   "description": "",
-   "pushed_at": "2026-12-27T20:31:17Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "MarketWhy Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
-     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
-     "interval_h": 1.0,
-     "actual_h": 5.3,
-     "limit_h": 15,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T20:30:22Z",
-      "url": "https://github.com/climb0516/market-why/actions/runs/52167191316"
-     },
-     "last_success_at": "2026-12-27T20:30:22Z",
-     "last_scheduled_at": "2026-12-27T20:30:22Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "analysis.json",
-     "data.json"
-    ],
-    "sources": 19,
-    "bad": 0,
-    "last_good": {
-     "data.json:sina": "2026-12-28T04:31:14+08:00",
-     "data.json:wscn": "2026-12-28T04:31:14+08:00",
-     "data.json:eastmoney": "2026-12-28T04:31:14+08:00",
-     "data.json:ths": "2026-12-28T04:31:14+08:00",
-     "data.json:gelonghui": "2026-12-28T04:31:14+08:00",
-     "data.json:bloomberg": "2026-12-28T04:31:14+08:00",
-     "data.json:reuters": "2026-12-28T04:31:14+08:00",
-     "data.json:wsj": "2026-12-28T04:31:14+08:00",
-     "data.json:ft": "2026-12-28T04:31:14+08:00",
-     "data.json:cnbc": "2026-12-28T04:31:14+08:00",
-     "data.json:marketwatch": "2026-12-28T04:31:14+08:00",
-     "data.json:investing": "2026-12-28T04:31:14+08:00",
-     "data.json:nikkei": "2026-12-28T04:31:14+08:00",
-     "data.json:scmp": "2026-12-28T04:31:14+08:00",
-     "data.json:bbc": "2026-12-28T04:31:14+08:00",
-     "data.json:fed": "2026-12-28T04:31:14+08:00",
-     "data.json:quotes": "2026-12-28T04:31:14+08:00",
-     "data.json:themes": "2026-12-28T04:31:14+08:00",
-     "data.json:vix": "2026-12-28T04:31:14+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "hz-weekend",
-   "page": "https://climb0516.github.io/hz-weekend/",
-   "repo_url": "https://github.com/climb0516/hz-weekend",
-   "description": "",
-   "pushed_at": "2026-12-27T19:50:37Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "HZ Weekend Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.6,
-     "limit_h": 19,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T19:46:48Z",
-      "url": "https://github.com/climb0516/hz-weekend/actions/runs/52161988528"
-     },
-     "last_success_at": "2026-12-27T19:46:48Z",
-     "last_scheduled_at": "2026-12-27T19:46:48Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "places.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:wcn_index": "2026-12-28T03:48:35+08:00",
-     "data.json:wcn_aqi": "2026-12-28T03:48:35+08:00",
-     "data.json:open_meteo": "2026-12-28T03:48:35+08:00",
-     "data.json:open_meteo_aqi": "2026-12-28T03:48:35+08:00",
-     "data.json:zjmuseum": "2026-12-28T03:48:35+08:00",
-     "data.json:zjam": "2026-12-28T03:48:35+08:00",
-     "data.json:caam": "2026-12-28T03:48:35+08:00",
-     "data.json:zmnh": "2026-12-28T03:48:35+08:00",
-     "data.json:douban": "2026-12-28T03:48:35+08:00",
-     "data.json:showstart": "2026-12-28T03:48:35+08:00",
-     "data.json:zjlib": "2026-12-28T03:48:35+08:00",
-     "data.json:hzlib": "2026-12-28T03:48:35+08:00",
-     "places.json:地点推荐（高德）": "2026-12-28T03:49:14+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "short-drama",
-   "page": "https://climb0516.github.io/short-drama/",
-   "repo_url": "https://github.com/climb0516/short-drama",
-   "description": "",
-   "pushed_at": "2026-12-27T19:42:50Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Drama News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.4,
-     "limit_h": 20,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T19:41:35Z",
-      "url": "https://github.com/climb0516/short-drama/actions/runs/52161369764"
-     },
-     "last_success_at": "2026-12-27T19:41:35Z",
-     "last_scheduled_at": "2026-12-27T19:41:35Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 21,
-    "bad": 0,
-    "last_good": {
-     "data.json:短剧 when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:微短剧 when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:短剧 平台 when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:短剧 出海 when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:红果短剧 when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:microdrama OR micro-drama when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:ReelShort OR DramaBox when:14d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI短剧 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI漫剧 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AIGC 短剧 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-28T03:42:48+08:00",
-     "data.json:ReelShort": "2026-12-28T03:42:48+08:00",
-     "data.json:短剧工程 抖音短剧榜": "2026-12-28T03:42:48+08:00",
-     "data.json:红果短剧官网 热播榜": "2026-12-28T03:42:48+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "savings-rates",
    "page": "https://climb0516.github.io/savings-rates/",
    "repo_url": "https://github.com/climb0516/savings-rates",
@@ -848,8 +848,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-27T06:59:44Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -898,8 +898,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-27T06:57:13Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -1223,8 +1223,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-27T02:18:59Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1297,8 +1297,8 @@
    "repo_url": "https://github.com/climb0516/travel-guide-map",
    "description": "",
    "pushed_at": "2026-11-26T07:07:47Z",
-   "idle_days": 31.7,
-   "days_left": 28.3,
+   "idle_days": 31.8,
+   "days_left": 28.2,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1311,8 +1311,8 @@
    "repo_url": "https://github.com/climb0516/site-analytics",
    "description": "",
    "pushed_at": "2026-11-21T14:24:52Z",
-   "idle_days": 36.4,
-   "days_left": 23.6,
+   "idle_days": 36.5,
+   "days_left": 23.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1325,8 +1325,8 @@
    "repo_url": "https://github.com/climb0516/Climb0516.github.io",
    "description": "基于Hexo创建的个人blog网站",
    "pushed_at": "2026-11-21T14:15:09Z",
-   "idle_days": 36.4,
-   "days_left": 23.6,
+   "idle_days": 36.5,
+   "days_left": 23.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1339,8 +1339,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 36.4,
-   "days_left": 23.6,
+   "idle_days": 36.5,
+   "days_left": 23.5,
    "page_status": 200,
    "workflows": [],
    "issues": [],
