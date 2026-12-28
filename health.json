@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:46:19+08:00",
+ "updated": "2026-12-28T12:16:52+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,62 +9,83 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1383,
-   "checked_at": "2026-12-28T11:46:19+08:00",
+   "latency_ms": 1255,
+   "checked_at": "2026-12-28T12:16:52+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
-   "name": "car-deals",
-   "page": "https://climb0516.github.io/car-deals/",
-   "repo_url": "https://github.com/climb0516/car-deals",
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-27T07:44:00Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
-   "page_status": 503,
+   "pushed_at": "2026-12-28T03:46:20Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
    "workflows": [
     {
-     "name": "Car Deals Scraper",
-     "path": ".github/workflows/scrape.yml",
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
      "state": "active",
-     "url": "https://github.com/climb0516/car-deals/blob/main/.github/workflows/scrape.yml",
-     "cron": "40 1 * * *",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.7,
+     "limit_h": 16,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-28T04:16:32Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52222920788"
+     },
+     "last_success_at": "2026-12-28T03:45:58Z",
+     "last_scheduled_at": "2026-12-28T03:15:05Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
      "interval_h": 24.0,
-     "actual_h": 24.0,
+     "actual_h": 24.1,
      "limit_h": 49,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-27T07:43:14Z",
-      "url": "https://github.com/climb0516/car-deals/actions/runs/52076681373"
+      "created_at": "2026-12-27T08:50:27Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52083886823"
      },
-     "last_success_at": "2026-12-27T07:43:14Z",
-     "last_scheduled_at": "2026-12-27T07:43:14Z"
-    }
-   ],
-   "issues": [
+     "last_success_at": "2026-12-27T08:50:27Z",
+     "last_scheduled_at": "2026-12-27T08:50:27Z"
+    },
     {
-     "level": "error",
-     "text": "页面返回 503"
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-28T03:46:23Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52219299682"
+     },
+     "last_success_at": "2026-12-28T03:46:23Z",
+     "last_scheduled_at": null
     }
    ],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 4,
-    "bad": 0,
-    "last_good": {
-     "data.json:懂车帝 降价榜": "2026-12-27T15:43:30+08:00",
-     "data.json:懂车帝 月销量": "2026-12-27T15:43:30+08:00",
-     "data.json:新车上市新闻": "2026-12-27T15:43:30+08:00",
-     "data.json:新车频道": "2026-12-27T15:43:30+08:00"
-    }
-   },
-   "level": "error"
+   "issues": [],
+   "data": null,
+   "level": "ok"
   },
   {
    "name": "weekly-new",
@@ -115,85 +136,13 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-28T03:15:43Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.7,
-     "limit_h": 16,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-28T03:45:58Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52219250337"
-     },
-     "last_success_at": "2026-12-28T03:15:05Z",
-     "last_scheduled_at": "2026-12-28T03:15:05Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T08:50:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52083886823"
-     },
-     "last_success_at": "2026-12-27T08:50:27Z",
-     "last_scheduled_at": "2026-12-27T08:50:27Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-28T03:15:46Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52215520798"
-     },
-     "last_success_at": "2026-12-28T03:15:46Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "new-rules",
    "page": "https://climb0516.github.io/new-rules/",
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-28T03:00:37Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -237,8 +186,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-28T02:56:54Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -319,8 +268,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-28T02:42:17Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -800,8 +749,8 @@
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
    "pushed_at": "2026-12-27T22:15:46Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -982,6 +931,52 @@
      "data.json:ari": "2026-12-27T16:18:37+08:00",
      "data.json:flu": "2026-12-27T16:18:37+08:00",
      "data.json:month": "2026-12-27T16:18:37+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "car-deals",
+   "page": "https://climb0516.github.io/car-deals/",
+   "repo_url": "https://github.com/climb0516/car-deals",
+   "description": "",
+   "pushed_at": "2026-12-27T07:44:00Z",
+   "idle_days": 0.9,
+   "days_left": 59.1,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Car Deals Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/car-deals/blob/main/.github/workflows/scrape.yml",
+     "cron": "40 1 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-27T07:43:14Z",
+      "url": "https://github.com/climb0516/car-deals/actions/runs/52076681373"
+     },
+     "last_success_at": "2026-12-27T07:43:14Z",
+     "last_scheduled_at": "2026-12-27T07:43:14Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 4,
+    "bad": 0,
+    "last_good": {
+     "data.json:懂车帝 降价榜": "2026-12-27T15:43:30+08:00",
+     "data.json:懂车帝 月销量": "2026-12-27T15:43:30+08:00",
+     "data.json:新车上市新闻": "2026-12-27T15:43:30+08:00",
+     "data.json:新车频道": "2026-12-27T15:43:30+08:00"
     }
    },
    "level": "ok"
@@ -1274,8 +1269,8 @@
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
    "description": "北宋王希孟《千里江山图》真迹扫描长卷，铺满窗口自动展卷（公有领域图像）",
    "pushed_at": "2026-12-24T05:06:15Z",
-   "idle_days": 3.9,
-   "days_left": 56.1,
+   "idle_days": 4.0,
+   "days_left": 56.0,
    "page_status": 200,
    "workflows": [],
    "issues": [],
