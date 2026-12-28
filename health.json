@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:22:12+08:00",
+ "updated": "2026-12-28T20:52:47+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,76 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1320,
-   "checked_at": "2026-12-28T20:22:12+08:00",
+   "latency_ms": 1253,
+   "checked_at": "2026-12-28T20:52:47+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "game-deals",
+   "page": "https://climb0516.github.io/game-deals/",
+   "repo_url": "https://github.com/climb0516/game-deals",
+   "description": "",
+   "pushed_at": "2026-12-28T06:19:33Z",
+   "idle_days": 0.3,
+   "days_left": 59.7,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Deals Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
+     "cron": "13 */6 * * *; 20 15 * * 4",
+     "interval_h": 6.0,
+     "actual_h": 7.6,
+     "limit_h": 20,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T06:17:24Z",
+      "url": "https://github.com/climb0516/game-deals/actions/runs/52238163946"
+     },
+     "last_success_at": "2026-12-28T06:17:24Z",
+     "last_scheduled_at": "2026-12-28T06:17:24Z"
+    }
+   ],
+   "issues": [
+    {
+     "level": "warn",
+     "text": "数据：「CheapShark 美区史低」抓取失败、沿用旧数据已 3 天"
+    }
+   ],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 11,
+    "bad": 1,
+    "last_good": {
+     "data.json:Epic 限免": "2026-12-28T14:17:34+08:00",
+     "data.json:GamerPower 喜加一": "2026-12-28T14:17:34+08:00",
+     "data.json:Steam 国区特惠": "2026-12-28T14:17:34+08:00",
+     "data.json:CheapShark 美区史低": "2026-12-25T20:43:01+08:00",
+     "data.json:Steam 大促日历": "2026-12-28T14:17:34+08:00",
+     "data.json:PS Plus 博客": "2026-12-28T14:17:34+08:00",
+     "data.json:PS 港服商店": "2026-12-28T14:17:34+08:00",
+     "data.json:PS Plus 港服": "2026-12-28T14:17:34+08:00",
+     "data.json:Xbox Game Pass": "2026-12-28T14:17:34+08:00",
+     "data.json:获奖游戏港服价格": "2026-12-28T14:17:34+08:00",
+     "data.json:Metacritic 评分评测": "2026-12-28T14:17:34+08:00"
+    }
+   },
+   "level": "warn"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-28T11:56:49Z",
+   "pushed_at": "2026-12-28T12:22:13Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -37,11 +95,11 @@
      "last_run": {
       "status": "in_progress",
       "conclusion": null,
-      "event": "schedule",
-      "created_at": "2026-12-28T12:21:52Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52293934393"
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-28T12:52:27Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52298909677"
      },
-     "last_success_at": "2026-12-28T11:56:25Z",
+     "last_success_at": "2026-12-28T12:21:52Z",
      "last_scheduled_at": "2026-12-28T12:21:52Z"
     },
     {
@@ -73,13 +131,13 @@
      "actual_h": null,
      "limit_h": null,
      "last_run": {
-      "status": "waiting",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T11:56:51Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52289895470"
+      "created_at": "2026-12-28T12:22:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52294000466"
      },
-     "last_success_at": "2026-12-28T11:26:01Z",
+     "last_success_at": "2026-12-28T12:22:16Z",
      "last_scheduled_at": null
     }
    ],
@@ -175,8 +233,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-28T11:32:15Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -231,8 +289,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-28T11:20:44Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -385,8 +443,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-28T08:47:27Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -857,8 +915,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2026-12-28T06:41:41Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -892,59 +950,6 @@
      "data.json:12306 起售时间": "2026-12-28T14:41:34+08:00",
      "data.json:拼假攻略 节假日": "2026-12-28T14:41:34+08:00",
      "data.json:Google News": "2026-12-28T14:41:34+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "game-deals",
-   "page": "https://climb0516.github.io/game-deals/",
-   "repo_url": "https://github.com/climb0516/game-deals",
-   "description": "",
-   "pushed_at": "2026-12-28T06:19:33Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Deals Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/game-deals/blob/main/.github/workflows/scrape.yml",
-     "cron": "13 */6 * * *; 20 15 * * 4",
-     "interval_h": 6.0,
-     "actual_h": 7.6,
-     "limit_h": 20,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-28T06:17:24Z",
-      "url": "https://github.com/climb0516/game-deals/actions/runs/52238163946"
-     },
-     "last_success_at": "2026-12-28T06:17:24Z",
-     "last_scheduled_at": "2026-12-28T06:17:24Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 11,
-    "bad": 0,
-    "last_good": {
-     "data.json:Epic 限免": "2026-12-28T14:17:34+08:00",
-     "data.json:GamerPower 喜加一": "2026-12-28T14:17:34+08:00",
-     "data.json:Steam 国区特惠": "2026-12-28T14:17:34+08:00",
-     "data.json:CheapShark 美区史低": "2026-12-25T20:43:01+08:00",
-     "data.json:Steam 大促日历": "2026-12-28T14:17:34+08:00",
-     "data.json:PS Plus 博客": "2026-12-28T14:17:34+08:00",
-     "data.json:PS 港服商店": "2026-12-28T14:17:34+08:00",
-     "data.json:PS Plus 港服": "2026-12-28T14:17:34+08:00",
-     "data.json:Xbox Game Pass": "2026-12-28T14:17:34+08:00",
-     "data.json:获奖游戏港服价格": "2026-12-28T14:17:34+08:00",
-     "data.json:Metacritic 评分评测": "2026-12-28T14:17:34+08:00"
     }
    },
    "level": "ok"
