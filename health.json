@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:23:19+08:00",
+ "updated": "2026-12-28T17:53:53+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,18 +9,109 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 997,
-   "checked_at": "2026-12-28T17:23:19+08:00",
+   "latency_ms": 775,
+   "checked_at": "2026-12-28T17:53:53+08:00",
    "issues": []
   }
  ],
  "repos": [
   {
+   "name": "home-prices",
+   "page": "https://climb0516.github.io/home-prices/",
+   "repo_url": "https://github.com/climb0516/home-prices",
+   "description": "",
+   "pushed_at": "2026-12-28T09:52:06Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Home Prices Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/home-prices/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T09:51:25Z",
+      "url": "https://github.com/climb0516/home-prices/actions/runs/52269987887"
+     },
+     "last_success_at": "2026-12-28T09:51:25Z",
+     "last_scheduled_at": "2026-12-28T09:51:25Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "hz_market.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:统计局 发布列表": "2026-12-28T17:51:38+08:00",
+     "data.json:统计局 70 城发布稿": "2026-12-28T17:51:38+08:00",
+     "data.json:杭州网 二手房月报": "2026-12-28T17:51:38+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "health-weekly",
+   "page": "https://climb0516.github.io/health-weekly/",
+   "repo_url": "https://github.com/climb0516/health-weekly",
+   "description": "",
+   "pushed_at": "2026-12-28T09:26:00Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Health Weekly Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/health-weekly/blob/main/.github/workflows/scrape.yml",
+     "cron": "5 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T09:25:23Z",
+      "url": "https://github.com/climb0516/health-weekly/actions/runs/52265753584"
+     },
+     "last_success_at": "2026-12-28T09:25:23Z",
+     "last_scheduled_at": "2026-12-28T09:25:23Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:ari": "2026-12-28T17:25:47+08:00",
+     "data.json:flu": "2026-12-28T17:25:47+08:00",
+     "data.json:month": "2026-12-28T17:25:47+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-28T08:52:47Z",
+   "pushed_at": "2026-12-28T09:23:21Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -38,10 +129,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T09:22:58Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52265352781"
+      "created_at": "2026-12-28T09:53:33Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52270324274"
      },
-     "last_success_at": "2026-12-28T08:52:24Z",
+     "last_success_at": "2026-12-28T09:22:58Z",
      "last_scheduled_at": "2026-12-28T03:15:05Z"
     },
     {
@@ -51,17 +142,17 @@
      "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
      "cron": "13 2 * * *",
      "interval_h": 24.0,
-     "actual_h": 24.1,
+     "actual_h": 24.2,
      "limit_h": 49,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-27T08:50:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52083886823"
+      "created_at": "2026-12-28T09:50:05Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52269769430"
      },
-     "last_success_at": "2026-12-27T08:50:27Z",
-     "last_scheduled_at": "2026-12-27T08:50:27Z"
+     "last_success_at": "2026-12-28T09:50:05Z",
+     "last_scheduled_at": "2026-12-28T09:50:05Z"
     },
     {
      "name": "Schedule Next Check",
@@ -76,10 +167,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T08:52:48Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52260561227"
+      "created_at": "2026-12-28T09:23:22Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52265420587"
      },
-     "last_success_at": "2026-12-28T08:52:48Z",
+     "last_success_at": "2026-12-28T09:23:22Z",
      "last_scheduled_at": null
     }
    ],
@@ -663,8 +754,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-28T06:01:25Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -725,8 +816,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-28T05:58:02Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -783,8 +874,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-28T05:55:29Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -838,8 +929,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2026-12-28T03:33:57Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1059,8 +1150,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-28T01:06:58Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1115,8 +1206,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-28T01:01:35Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1173,97 +1264,6 @@
    "level": "ok"
   },
   {
-   "name": "home-prices",
-   "page": "https://climb0516.github.io/home-prices/",
-   "repo_url": "https://github.com/climb0516/home-prices",
-   "description": "",
-   "pushed_at": "2026-12-27T08:53:10Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Home Prices Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/home-prices/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T08:52:34Z",
-      "url": "https://github.com/climb0516/home-prices/actions/runs/52084120176"
-     },
-     "last_success_at": "2026-12-27T08:52:34Z",
-     "last_scheduled_at": "2026-12-27T08:52:34Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "hz_market.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:统计局 发布列表": "2026-12-27T16:52:44+08:00",
-     "data.json:统计局 70 城发布稿": "2026-12-27T16:52:44+08:00",
-     "data.json:杭州网 二手房月报": "2026-12-27T16:52:44+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "health-weekly",
-   "page": "https://climb0516.github.io/health-weekly/",
-   "repo_url": "https://github.com/climb0516/health-weekly",
-   "description": "",
-   "pushed_at": "2026-12-27T08:18:54Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Health Weekly Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/health-weekly/blob/main/.github/workflows/scrape.yml",
-     "cron": "5 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T08:18:28Z",
-      "url": "https://github.com/climb0516/health-weekly/actions/runs/52080397027"
-     },
-     "last_success_at": "2026-12-27T08:18:28Z",
-     "last_scheduled_at": "2026-12-27T08:18:28Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:ari": "2026-12-27T16:18:37+08:00",
-     "data.json:flu": "2026-12-27T16:18:37+08:00",
-     "data.json:month": "2026-12-27T16:18:37+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "qianli-jiangshan",
    "page": "https://climb0516.github.io/qianli-jiangshan/",
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
@@ -1283,8 +1283,8 @@
    "repo_url": "https://github.com/climb0516/poker-score",
    "description": "",
    "pushed_at": "2026-11-30T10:56:30Z",
-   "idle_days": 27.9,
-   "days_left": 32.1,
+   "idle_days": 28.0,
+   "days_left": 32.0,
    "page_status": 200,
    "workflows": [],
    "issues": [],
