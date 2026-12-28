@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:32:04+08:00",
+ "updated": "2026-12-29T04:02:43+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1320,
-   "checked_at": "2026-12-29T03:32:04+08:00",
+   "latency_ms": 1218,
+   "checked_at": "2026-12-29T04:02:43+08:00",
    "issues": []
   }
  ],
@@ -74,11 +74,59 @@
    "level": "warn"
   },
   {
+   "name": "savings-rates",
+   "page": "https://climb0516.github.io/savings-rates/",
+   "repo_url": "https://github.com/climb0516/savings-rates",
+   "description": "",
+   "pushed_at": "2026-12-28T19:53:30Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Savings Rates Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/savings-rates/blob/main/.github/workflows/scrape.yml",
+     "cron": "5 1,9 * * *",
+     "interval_h": 12.0,
+     "actual_h": 13.5,
+     "limit_h": 33,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-28T19:53:10Z",
+      "url": "https://github.com/climb0516/savings-rates/actions/runs/52373030831"
+     },
+     "last_success_at": "2026-12-28T19:53:10Z",
+     "last_scheduled_at": "2026-12-28T19:53:10Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "others.json"
+    ],
+    "sources": 5,
+    "bad": 0,
+    "last_good": {
+     "data.json:中国银行 利率表": "2026-12-29T03:53:19+08:00",
+     "data.json:农业银行 利率表": "2026-12-29T03:53:19+08:00",
+     "data.json:中国银行 国债/大额存单公告": "2026-12-29T03:53:19+08:00",
+     "data.json:外汇交易中心 LPR": "2026-12-29T03:53:19+08:00",
+     "data.json:Google News": "2026-12-29T03:53:19+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-28T19:01:32Z",
+   "pushed_at": "2026-12-28T19:32:05Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -88,19 +136,19 @@
      "path": ".github/workflows/health.yml",
      "state": "active",
      "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 18,
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
      "last_run": {
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T19:31:44Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52369346912"
+      "created_at": "2026-12-28T20:02:17Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52374607456"
      },
-     "last_success_at": "2026-12-28T19:01:11Z",
-     "last_scheduled_at": "2026-12-28T12:21:52Z"
+     "last_success_at": "2026-12-28T19:31:44Z",
+     "last_scheduled_at": null
     },
     {
      "name": "Supabase Keepalive",
@@ -134,10 +182,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-28T19:01:33Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52364044459"
+      "created_at": "2026-12-28T19:32:07Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52369411521"
      },
-     "last_success_at": "2026-12-28T19:01:33Z",
+     "last_success_at": "2026-12-28T19:32:07Z",
      "last_scheduled_at": null
     }
    ],
@@ -151,8 +199,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-28T16:19:01Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -213,8 +261,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-28T16:16:32Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -271,8 +319,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-28T16:13:46Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -408,8 +456,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-28T11:32:15Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -464,8 +512,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-28T11:20:44Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -473,10 +521,10 @@
      "path": ".github/workflows/scrape.yml",
      "state": "active",
      "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.4,
-     "limit_h": 20,
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
@@ -536,10 +584,10 @@
      "path": ".github/workflows/scrape.yml",
      "state": "active",
      "url": "https://github.com/climb0516/home-prices/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 50,
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
@@ -582,10 +630,10 @@
      "path": ".github/workflows/scrape.yml",
      "state": "active",
      "url": "https://github.com/climb0516/health-weekly/blob/main/.github/workflows/scrape.yml",
-     "cron": "5 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 50,
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
@@ -618,8 +666,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-28T08:47:27Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -709,54 +757,6 @@
    "level": "ok"
   },
   {
-   "name": "savings-rates",
-   "page": "https://climb0516.github.io/savings-rates/",
-   "repo_url": "https://github.com/climb0516/savings-rates",
-   "description": "",
-   "pushed_at": "2026-12-28T07:52:26Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Savings Rates Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/savings-rates/blob/main/.github/workflows/scrape.yml",
-     "cron": "5 1,9 * * *",
-     "interval_h": 12.0,
-     "actual_h": 14.3,
-     "limit_h": 33,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-28T07:51:56Z",
-      "url": "https://github.com/climb0516/savings-rates/actions/runs/52251433810"
-     },
-     "last_success_at": "2026-12-28T07:51:56Z",
-     "last_scheduled_at": "2026-12-28T07:51:56Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "others.json"
-    ],
-    "sources": 5,
-    "bad": 0,
-    "last_good": {
-     "data.json:中国银行 利率表": "2026-12-28T15:52:06+08:00",
-     "data.json:农业银行 利率表": "2026-12-28T15:52:06+08:00",
-     "data.json:中国银行 国债/大额存单公告": "2026-12-28T15:52:06+08:00",
-     "data.json:外汇交易中心 LPR": "2026-12-28T15:52:06+08:00",
-     "data.json:Google News": "2026-12-28T15:52:06+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "nasdaq-dca",
    "page": "https://climb0516.github.io/nasdaq-dca/",
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
@@ -815,10 +815,10 @@
      "path": ".github/workflows/scrape.yml",
      "state": "active",
      "url": "https://github.com/climb0516/food-prices/blob/main/.github/workflows/scrape.yml",
-     "cron": "0 1 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 50,
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
@@ -1090,8 +1090,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2026-12-28T06:41:41Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
+   "idle_days": 0.6,
+   "days_left": 59.4,
    "page_status": 200,
    "workflows": [
     {
