@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:04:40+08:00",
+ "updated": "2026-12-29T20:35:33+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1335,
-   "checked_at": "2026-12-29T20:04:40+08:00",
+   "latency_ms": 1155,
+   "checked_at": "2026-12-29T20:35:33+08:00",
    "issues": []
   }
  ],
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T11:33:55Z",
+   "pushed_at": "2026-12-29T12:04:41Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,11 +96,11 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T12:04:15Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52516609429"
+      "created_at": "2026-12-29T12:35:04Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52521747179"
      },
-     "last_success_at": "2026-12-29T11:33:25Z",
-     "last_scheduled_at": "2026-12-29T04:54:23Z"
+     "last_success_at": "2026-12-29T12:04:15Z",
+     "last_scheduled_at": null
     },
     {
      "name": "Supabase Keepalive",
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T11:33:57Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52511789147"
+      "created_at": "2026-12-29T12:04:43Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52516685751"
      },
-     "last_success_at": "2026-12-29T11:33:57Z",
+     "last_success_at": "2026-12-29T12:04:43Z",
      "last_scheduled_at": null
     }
    ],
@@ -344,8 +344,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-29T08:48:34Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -1288,8 +1288,8 @@
    "repo_url": "https://github.com/climb0516/poker-score",
    "description": "",
    "pushed_at": "2026-11-30T10:56:30Z",
-   "idle_days": 29.0,
-   "days_left": 31.0,
+   "idle_days": 29.1,
+   "days_left": 30.9,
    "page_status": 200,
    "workflows": [],
    "issues": [],
