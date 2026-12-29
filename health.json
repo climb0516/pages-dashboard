@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:35:33+08:00",
+ "updated": "2026-12-29T21:06:15+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1155,
-   "checked_at": "2026-12-29T20:35:33+08:00",
+   "latency_ms": 1100,
+   "checked_at": "2026-12-29T21:06:15+08:00",
    "issues": []
   }
  ],
@@ -21,8 +21,8 @@
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
    "pushed_at": "2026-12-29T07:01:52Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T12:04:41Z",
+   "pushed_at": "2026-12-29T12:35:35Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T12:35:04Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52521747179"
+      "created_at": "2026-12-29T13:05:47Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52526884241"
      },
-     "last_success_at": "2026-12-29T12:04:15Z",
+     "last_success_at": "2026-12-29T12:35:04Z",
      "last_scheduled_at": null
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T12:04:43Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52516685751"
+      "created_at": "2026-12-29T12:35:36Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52521842614"
      },
-     "last_success_at": "2026-12-29T12:04:43Z",
+     "last_success_at": "2026-12-29T12:35:36Z",
      "last_scheduled_at": null
     }
    ],
@@ -241,8 +241,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-29T09:23:40Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -299,8 +299,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2026-12-29T09:10:51Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -990,8 +990,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-29T07:02:20Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1228,8 +1228,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-29T04:34:26Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1330,8 +1330,8 @@
    "repo_url": "https://github.com/climb0516/Climb0516.github.io",
    "description": "基于Hexo创建的个人blog网站",
    "pushed_at": "2026-11-21T14:15:09Z",
-   "idle_days": 37.9,
-   "days_left": 22.1,
+   "idle_days": 38.0,
+   "days_left": 22.0,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1344,8 +1344,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 37.9,
-   "days_left": 22.1,
+   "idle_days": 38.0,
+   "days_left": 22.0,
    "page_status": 200,
    "workflows": [],
    "issues": [],
