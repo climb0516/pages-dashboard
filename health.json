@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:34:01+08:00",
+ "updated": "2026-12-30T04:04:40+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1354,
-   "checked_at": "2026-12-30T03:34:01+08:00",
+   "latency_ms": 1315,
+   "checked_at": "2026-12-30T04:04:40+08:00",
    "issues": []
   }
  ],
@@ -20,9 +20,9 @@
    "page": "https://climb0516.github.io/game-deals/",
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
-   "pushed_at": "2026-12-29T07:01:52Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
+   "pushed_at": "2026-12-29T19:58:51Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
    "page_status": 200,
    "workflows": [
     {
@@ -33,16 +33,16 @@
      "cron": "13 */6 * * *; 20 15 * * 4",
      "interval_h": 6.0,
      "actual_h": 7.7,
-     "limit_h": 19,
+     "limit_h": 24,
      "last_run": {
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "created_at": "2026-12-29T06:59:19Z",
-      "url": "https://github.com/climb0516/game-deals/actions/runs/52468864288"
+      "created_at": "2026-12-29T19:54:31Z",
+      "url": "https://github.com/climb0516/game-deals/actions/runs/52601202643"
      },
-     "last_success_at": "2026-12-29T06:59:19Z",
-     "last_scheduled_at": "2026-12-29T06:59:19Z"
+     "last_success_at": "2026-12-29T19:54:31Z",
+     "last_scheduled_at": "2026-12-29T19:54:31Z"
     }
    ],
    "issues": [
@@ -58,17 +58,17 @@
     "sources": 11,
     "bad": 1,
     "last_good": {
-     "data.json:Epic 限免": "2026-12-29T14:59:30+08:00",
-     "data.json:GamerPower 喜加一": "2026-12-29T14:59:30+08:00",
-     "data.json:Steam 国区特惠": "2026-12-29T14:59:30+08:00",
+     "data.json:Epic 限免": "2026-12-30T03:54:41+08:00",
+     "data.json:GamerPower 喜加一": "2026-12-30T03:54:41+08:00",
+     "data.json:Steam 国区特惠": "2026-12-30T03:54:41+08:00",
      "data.json:CheapShark 美区史低": "2026-12-25T20:43:01+08:00",
-     "data.json:Steam 大促日历": "2026-12-29T14:59:30+08:00",
-     "data.json:PS Plus 博客": "2026-12-29T14:59:30+08:00",
-     "data.json:PS 港服商店": "2026-12-29T14:59:30+08:00",
-     "data.json:PS Plus 港服": "2026-12-29T14:59:30+08:00",
-     "data.json:Xbox Game Pass": "2026-12-29T14:59:30+08:00",
-     "data.json:获奖游戏港服价格": "2026-12-29T14:59:30+08:00",
-     "data.json:Metacritic 评分评测": "2026-12-29T14:59:30+08:00"
+     "data.json:Steam 大促日历": "2026-12-30T03:54:41+08:00",
+     "data.json:PS Plus 博客": "2026-12-30T03:54:41+08:00",
+     "data.json:PS 港服商店": "2026-12-30T03:54:41+08:00",
+     "data.json:PS Plus 港服": "2026-12-30T03:54:41+08:00",
+     "data.json:Xbox Game Pass": "2026-12-30T03:54:41+08:00",
+     "data.json:获奖游戏港服价格": "2026-12-30T03:54:41+08:00",
+     "data.json:Metacritic 评分评测": "2026-12-30T03:54:41+08:00"
     }
    },
    "level": "warn"
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T19:02:52Z",
+   "pushed_at": "2026-12-29T19:34:03Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T19:33:04Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52597457266"
+      "created_at": "2026-12-29T20:04:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52602899088"
      },
-     "last_success_at": "2026-12-29T19:02:31Z",
+     "last_success_at": "2026-12-29T19:33:04Z",
      "last_scheduled_at": "2026-12-29T13:55:12Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T19:02:54Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52592072091"
+      "created_at": "2026-12-29T19:34:05Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52597638038"
      },
-     "last_success_at": "2026-12-29T19:02:54Z",
+     "last_success_at": "2026-12-29T19:34:05Z",
      "last_scheduled_at": null
     }
    ],
@@ -376,8 +376,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-29T16:24:03Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -431,8 +431,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-29T16:01:18Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -493,8 +493,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-29T13:42:35Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -665,8 +665,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2026-12-29T09:10:51Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -710,8 +710,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-29T08:48:34Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
