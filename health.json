@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:32:18+08:00",
+ "updated": "2026-12-30T03:02:51+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1231,
-   "checked_at": "2026-12-30T02:32:18+08:00",
+   "latency_ms": 1584,
+   "checked_at": "2026-12-30T03:02:51+08:00",
    "issues": []
   }
  ],
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T18:01:27Z",
+   "pushed_at": "2026-12-29T18:32:20Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T18:31:55Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52586542636"
+      "created_at": "2026-12-29T19:02:31Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52592002248"
      },
-     "last_success_at": "2026-12-29T18:01:02Z",
+     "last_success_at": "2026-12-29T18:31:55Z",
      "last_scheduled_at": "2026-12-29T13:55:12Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T18:01:28Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52580996701"
+      "created_at": "2026-12-29T18:32:21Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52586624906"
      },
-     "last_success_at": "2026-12-29T18:01:28Z",
+     "last_success_at": "2026-12-29T18:32:21Z",
      "last_scheduled_at": null
     }
    ],
@@ -756,8 +756,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-29T08:04:26Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -806,8 +806,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-29T07:47:49Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -845,8 +845,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-29T07:47:43Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -891,8 +891,8 @@
    "repo_url": "https://github.com/climb0516/recall-watch",
    "description": "",
    "pushed_at": "2026-12-29T07:44:19Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
