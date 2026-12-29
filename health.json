@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:56:28+08:00",
+ "updated": "2026-12-29T14:27:11+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1184,
-   "checked_at": "2026-12-29T13:56:28+08:00",
+   "latency_ms": 1177,
+   "checked_at": "2026-12-29T14:27:11+08:00",
    "issues": []
   }
  ],
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T05:25:48Z",
+   "pushed_at": "2026-12-29T05:56:30Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T05:56:03Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52460258843"
+      "created_at": "2026-12-29T06:26:46Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52464394863"
      },
-     "last_success_at": "2026-12-29T05:25:20Z",
+     "last_success_at": "2026-12-29T05:56:03Z",
      "last_scheduled_at": "2026-12-29T04:54:23Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T05:25:51Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52456348319"
+      "created_at": "2026-12-29T05:56:33Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52460325389"
      },
-     "last_success_at": "2026-12-29T05:25:51Z",
+     "last_success_at": "2026-12-29T05:56:33Z",
      "last_scheduled_at": null
     }
    ],
@@ -151,8 +151,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2026-12-29T05:03:31Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -199,8 +199,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-29T04:46:40Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -855,8 +855,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-28T09:52:06Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -1086,8 +1086,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-28T07:34:19Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1132,8 +1132,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-28T07:33:47Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1171,8 +1171,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-28T07:14:57Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1274,8 +1274,8 @@
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
    "description": "北宋王希孟《千里江山图》真迹扫描长卷，铺满窗口自动展卷（公有领域图像）",
    "pushed_at": "2026-12-24T05:06:15Z",
-   "idle_days": 5.0,
-   "days_left": 55.0,
+   "idle_days": 5.1,
+   "days_left": 54.9,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1316,8 +1316,8 @@
    "repo_url": "https://github.com/climb0516/site-analytics",
    "description": "",
    "pushed_at": "2026-11-21T14:24:52Z",
-   "idle_days": 37.6,
-   "days_left": 22.4,
+   "idle_days": 37.7,
+   "days_left": 22.3,
    "page_status": 200,
    "workflows": [],
    "issues": [],
