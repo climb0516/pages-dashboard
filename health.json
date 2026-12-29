@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:32:34+08:00",
+ "updated": "2026-12-29T19:03:09+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1172,
-   "checked_at": "2026-12-29T18:32:34+08:00",
+   "latency_ms": 1322,
+   "checked_at": "2026-12-29T19:03:09+08:00",
    "issues": []
   }
  ],
@@ -21,8 +21,8 @@
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
    "pushed_at": "2026-12-29T07:01:52Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T10:01:56Z",
+   "pushed_at": "2026-12-29T10:32:35Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T10:32:12Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52501728162"
+      "created_at": "2026-12-29T11:02:47Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52506660218"
      },
-     "last_success_at": "2026-12-29T10:01:31Z",
+     "last_success_at": "2026-12-29T10:32:12Z",
      "last_scheduled_at": "2026-12-29T04:54:23Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T10:01:58Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52496740203"
+      "created_at": "2026-12-29T10:32:36Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52501795398"
      },
-     "last_success_at": "2026-12-29T10:01:58Z",
+     "last_success_at": "2026-12-29T10:32:36Z",
      "last_scheduled_at": null
     }
    ],
@@ -195,8 +195,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-29T09:40:31Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -241,8 +241,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-29T09:23:40Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -796,8 +796,8 @@
    "repo_url": "https://github.com/climb0516/ios-dev-news",
    "description": "",
    "pushed_at": "2026-12-29T07:23:31Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -843,8 +843,8 @@
    "repo_url": "https://github.com/climb0516/holiday-planner",
    "description": "",
    "pushed_at": "2026-12-29T07:22:45Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -889,8 +889,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2026-12-29T07:12:16Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -934,8 +934,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-29T07:08:41Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -990,8 +990,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-29T07:02:20Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -1101,8 +1101,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-29T04:46:40Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1146,8 +1146,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-29T04:43:36Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1228,8 +1228,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-29T04:34:26Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1302,8 +1302,8 @@
    "repo_url": "https://github.com/climb0516/travel-guide-map",
    "description": "",
    "pushed_at": "2026-11-26T07:07:47Z",
-   "idle_days": 33.1,
-   "days_left": 26.9,
+   "idle_days": 33.2,
+   "days_left": 26.8,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1316,8 +1316,8 @@
    "repo_url": "https://github.com/climb0516/site-analytics",
    "description": "",
    "pushed_at": "2026-11-21T14:24:52Z",
-   "idle_days": 37.8,
-   "days_left": 22.2,
+   "idle_days": 37.9,
+   "days_left": 22.1,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1330,8 +1330,8 @@
    "repo_url": "https://github.com/climb0516/Climb0516.github.io",
    "description": "基于Hexo创建的个人blog网站",
    "pushed_at": "2026-11-21T14:15:09Z",
-   "idle_days": 37.8,
-   "days_left": 22.2,
+   "idle_days": 37.9,
+   "days_left": 22.1,
    "page_status": 200,
    "workflows": [],
    "issues": [],
@@ -1344,8 +1344,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 37.8,
-   "days_left": 22.2,
+   "idle_days": 37.9,
+   "days_left": 22.1,
    "page_status": 200,
    "workflows": [],
    "issues": [],
