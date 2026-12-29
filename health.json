@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:05:46+08:00",
+ "updated": "2026-12-29T12:36:19+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1236,
-   "checked_at": "2026-12-29T12:05:46+08:00",
+   "latency_ms": 1428,
+   "checked_at": "2026-12-29T12:36:19+08:00",
    "issues": []
   }
  ],
@@ -21,8 +21,8 @@
    "repo_url": "https://github.com/climb0516/game-deals",
    "description": "",
    "pushed_at": "2026-12-28T22:28:29Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -74,11 +74,57 @@
    "level": "warn"
   },
   {
+   "name": "earnings-calendar",
+   "page": "https://climb0516.github.io/earnings-calendar/",
+   "repo_url": "https://github.com/climb0516/earnings-calendar",
+   "description": "",
+   "pushed_at": "2026-12-29T04:34:26Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Market Calendar Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/earnings-calendar/blob/main/.github/workflows/scrape.yml",
+     "cron": "0 23 * * *",
+     "interval_h": 24.0,
+     "actual_h": 23.9,
+     "limit_h": 51,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-29T04:34:16Z",
+      "url": "https://github.com/climb0516/earnings-calendar/actions/runs/52449703815"
+     },
+     "last_success_at": "2026-12-29T04:34:16Z",
+     "last_scheduled_at": "2026-12-29T04:34:16Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 4,
+    "bad": 0,
+    "last_good": {
+     "data.json:earnings": "2026-12-29T12:34:24+08:00",
+     "data.json:fomc": "2026-12-29T12:34:24+08:00",
+     "data.json:bea": "2026-12-29T12:34:24+08:00",
+     "data.json:week": "2026-12-29T12:34:24+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-29T03:35:14Z",
+   "pushed_at": "2026-12-29T04:05:47Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +142,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T04:05:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52445995192"
+      "created_at": "2026-12-29T04:35:59Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52449921429"
      },
-     "last_success_at": "2026-12-29T03:34:53Z",
+     "last_success_at": "2026-12-29T04:05:27Z",
      "last_scheduled_at": "2026-12-28T22:56:31Z"
     },
     {
@@ -134,10 +180,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-29T03:35:15Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52442115850"
+      "created_at": "2026-12-29T04:05:49Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52446043551"
      },
-     "last_success_at": "2026-12-29T03:35:15Z",
+     "last_success_at": "2026-12-29T04:05:49Z",
      "last_scheduled_at": null
     }
    ],
@@ -209,8 +255,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-29T00:55:48Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -264,8 +310,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-29T00:40:20Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -549,8 +595,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-28T22:32:36Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -605,8 +651,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-28T22:23:26Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -668,8 +714,8 @@
    "repo_url": "https://github.com/climb0516/savings-rates",
    "description": "",
    "pushed_at": "2026-12-28T19:53:30Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -853,8 +899,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-28T07:59:01Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -903,8 +949,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-28T07:49:31Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -1183,8 +1229,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-28T03:00:37Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
+   "idle_days": 1.1,
+   "days_left": 58.9,
    "page_status": 200,
    "workflows": [
     {
@@ -1218,52 +1264,6 @@
      "data.json:law": "2026-12-28T11:00:35+08:00",
      "data.json:std": "2026-12-28T11:00:35+08:00",
      "data.json:news": "2026-12-28T11:00:35+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "earnings-calendar",
-   "page": "https://climb0516.github.io/earnings-calendar/",
-   "repo_url": "https://github.com/climb0516/earnings-calendar",
-   "description": "",
-   "pushed_at": "2026-12-28T02:42:17Z",
-   "idle_days": 1.1,
-   "days_left": 58.9,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Market Calendar Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/earnings-calendar/blob/main/.github/workflows/scrape.yml",
-     "cron": "0 23 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-28T02:42:04Z",
-      "url": "https://github.com/climb0516/earnings-calendar/actions/runs/52211404130"
-     },
-     "last_success_at": "2026-12-28T02:42:04Z",
-     "last_scheduled_at": "2026-12-28T02:42:04Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 4,
-    "bad": 0,
-    "last_good": {
-     "data.json:earnings": "2026-12-28T10:42:15+08:00",
-     "data.json:fomc": "2026-12-28T10:42:15+08:00",
-     "data.json:bea": "2026-12-28T10:42:15+08:00",
-     "data.json:week": "2026-12-28T10:42:15+08:00"
     }
    },
    "level": "ok"
