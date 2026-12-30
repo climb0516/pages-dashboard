@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:55:30+08:00",
+ "updated": "2026-12-30T22:26:04+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1370,
-   "checked_at": "2026-12-30T21:55:30+08:00",
+   "latency_ms": 1343,
+   "checked_at": "2026-12-30T22:26:04+08:00",
    "issues": []
   }
  ],
@@ -74,11 +74,132 @@
    "level": "warn"
   },
   {
+   "name": "short-drama",
+   "page": "https://climb0516.github.io/short-drama/",
+   "repo_url": "https://github.com/climb0516/short-drama",
+   "description": "",
+   "pushed_at": "2026-12-30T14:16:13Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Drama News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.4,
+     "limit_h": 20,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T14:13:02Z",
+      "url": "https://github.com/climb0516/short-drama/actions/runs/52767400998"
+     },
+     "last_success_at": "2026-12-30T14:13:02Z",
+     "last_scheduled_at": "2026-12-30T14:13:02Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 21,
+    "bad": 0,
+    "last_good": {
+     "data.json:短剧 when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:微短剧 when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:短剧 平台 when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:短剧 出海 when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:红果短剧 when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:microdrama OR micro-drama when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:ReelShort OR DramaBox when:14d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI短剧 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI漫剧 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AIGC 短剧 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-30T22:16:11+08:00",
+     "data.json:ReelShort": "2026-12-30T22:16:11+08:00",
+     "data.json:短剧工程 抖音短剧榜": "2026-12-30T22:16:11+08:00",
+     "data.json:红果短剧官网 热播榜": "2026-12-30T22:16:11+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "match-day",
+   "page": "https://climb0516.github.io/match-day/",
+   "repo_url": "https://github.com/climb0516/match-day",
+   "description": "",
+   "pushed_at": "2026-12-30T14:01:02Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Match Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 */2 * * *",
+     "interval_h": 2.0,
+     "actual_h": 6.3,
+     "limit_h": 17,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T14:00:24Z",
+      "url": "https://github.com/climb0516/match-day/actions/runs/52765209501"
+     },
+     "last_success_at": "2026-12-30T14:00:24Z",
+     "last_scheduled_at": "2026-12-30T14:00:24Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 16,
+    "bad": 0,
+    "last_good": {
+     "data.json:直播吧 中超": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 英超": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 西甲": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 意甲": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 德甲": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 法甲": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 欧冠": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 亚洲杯": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 NBA": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 CBA": "2026-12-30T22:00:33+08:00",
+     "data.json:直播吧 首页": "2026-12-30T22:00:33+08:00",
+     "data.json:电竞 英雄联盟": "2026-12-30T22:00:33+08:00",
+     "data.json:电竞 王者荣耀": "2026-12-30T22:00:33+08:00",
+     "data.json:电竞 无畏契约": "2026-12-30T22:00:33+08:00",
+     "data.json:电竞 CS2": "2026-12-30T22:00:33+08:00",
+     "data.json:电竞 DOTA2": "2026-12-30T22:00:33+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-30T13:24:48Z",
+   "pushed_at": "2026-12-30T13:55:31Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +217,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T13:55:10Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52764345975"
+      "created_at": "2026-12-30T14:25:44Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52769645555"
      },
-     "last_success_at": "2026-12-30T13:24:24Z",
+     "last_success_at": "2026-12-30T13:55:10Z",
      "last_scheduled_at": "2026-12-30T09:50:07Z"
     },
     {
@@ -134,10 +255,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T13:24:50Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52759269199"
+      "created_at": "2026-12-30T13:55:33Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52764409463"
      },
-     "last_success_at": "2026-12-30T13:24:50Z",
+     "last_success_at": "2026-12-30T13:55:33Z",
      "last_scheduled_at": null
     }
    ],
@@ -1009,127 +1130,6 @@
    "level": "ok"
   },
   {
-   "name": "short-drama",
-   "page": "https://climb0516.github.io/short-drama/",
-   "repo_url": "https://github.com/climb0516/short-drama",
-   "description": "",
-   "pushed_at": "2026-12-30T06:13:02Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Drama News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.3,
-     "limit_h": 20,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T06:11:35Z",
-      "url": "https://github.com/climb0516/short-drama/actions/runs/52692613077"
-     },
-     "last_success_at": "2026-12-30T06:11:35Z",
-     "last_scheduled_at": "2026-12-30T06:11:35Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 21,
-    "bad": 0,
-    "last_good": {
-     "data.json:短剧 when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:微短剧 when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:短剧 平台 when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:短剧 出海 when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:红果短剧 when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:microdrama OR micro-drama when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:ReelShort OR DramaBox when:14d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI短剧 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI漫剧 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AIGC 短剧 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-30T14:12:59+08:00",
-     "data.json:ReelShort": "2026-12-30T14:12:59+08:00",
-     "data.json:短剧工程 抖音短剧榜": "2026-12-30T14:12:59+08:00",
-     "data.json:红果短剧官网 热播榜": "2026-12-30T14:12:59+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "match-day",
-   "page": "https://climb0516.github.io/match-day/",
-   "repo_url": "https://github.com/climb0516/match-day",
-   "description": "",
-   "pushed_at": "2026-12-30T05:59:19Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Match Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/match-day/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 */2 * * *",
-     "interval_h": 2.0,
-     "actual_h": 6.3,
-     "limit_h": 17,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T05:58:15Z",
-      "url": "https://github.com/climb0516/match-day/actions/runs/52690811235"
-     },
-     "last_success_at": "2026-12-30T05:58:15Z",
-     "last_scheduled_at": "2026-12-30T05:58:15Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 16,
-    "bad": 0,
-    "last_good": {
-     "data.json:直播吧 中超": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 英超": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 西甲": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 意甲": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 德甲": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 法甲": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 欧冠": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 亚洲杯": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 NBA": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 CBA": "2026-12-30T13:58:42+08:00",
-     "data.json:直播吧 首页": "2026-12-30T13:58:42+08:00",
-     "data.json:电竞 英雄联盟": "2026-12-30T13:58:42+08:00",
-     "data.json:电竞 王者荣耀": "2026-12-30T13:58:42+08:00",
-     "data.json:电竞 无畏契约": "2026-12-30T13:58:42+08:00",
-     "data.json:电竞 CS2": "2026-12-30T13:58:42+08:00",
-     "data.json:电竞 DOTA2": "2026-12-30T13:58:42+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "weekly-new",
    "page": "https://climb0516.github.io/weekly-new/",
    "repo_url": "https://github.com/climb0516/weekly-new",
@@ -1183,8 +1183,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-30T03:37:25Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -1228,8 +1228,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-30T03:17:00Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
