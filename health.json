@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:51:46+08:00",
+ "updated": "2026-12-30T19:22:23+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1395,
-   "checked_at": "2026-12-30T18:51:46+08:00",
+   "latency_ms": 1135,
+   "checked_at": "2026-12-30T19:22:23+08:00",
    "issues": []
   }
  ],
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-30T10:21:14Z",
+   "pushed_at": "2026-12-30T10:51:47Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T10:51:25Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52734611621"
+      "created_at": "2026-12-30T11:22:00Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52739518936"
      },
-     "last_success_at": "2026-12-30T10:20:49Z",
+     "last_success_at": "2026-12-30T10:51:25Z",
      "last_scheduled_at": "2026-12-30T09:50:07Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T10:21:15Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52729807181"
+      "created_at": "2026-12-30T10:51:48Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52734671765"
      },
-     "last_success_at": "2026-12-30T10:21:15Z",
+     "last_success_at": "2026-12-30T10:51:48Z",
      "last_scheduled_at": null
     }
    ],
@@ -151,8 +151,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-30T09:58:03Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -482,8 +482,8 @@
    "repo_url": "https://github.com/climb0516/nasdaq-dca",
    "description": "",
    "pushed_at": "2026-12-30T07:44:47Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -526,8 +526,8 @@
    "repo_url": "https://github.com/climb0516/savings-rates",
    "description": "",
    "pushed_at": "2026-12-30T07:44:08Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -574,8 +574,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2026-12-30T07:28:24Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -613,8 +613,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2026-12-30T07:28:16Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -659,8 +659,8 @@
    "repo_url": "https://github.com/climb0516/recall-watch",
    "description": "",
    "pushed_at": "2026-12-30T07:19:04Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -1274,8 +1274,8 @@
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
    "description": "北宋王希孟《千里江山图》真迹扫描长卷，铺满窗口自动展卷（公有领域图像）",
    "pushed_at": "2026-12-24T05:06:15Z",
-   "idle_days": 6.2,
-   "days_left": 53.8,
+   "idle_days": 6.3,
+   "days_left": 53.7,
    "page_status": 200,
    "workflows": [],
    "issues": [],
