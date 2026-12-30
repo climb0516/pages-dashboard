@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:56:40+08:00",
+ "updated": "2026-12-30T23:27:20+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1268,
-   "checked_at": "2026-12-30T22:56:40+08:00",
+   "latency_ms": 1300,
+   "checked_at": "2026-12-30T23:27:20+08:00",
    "issues": []
   }
  ],
@@ -78,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-30T14:26:05Z",
+   "pushed_at": "2026-12-30T14:56:41Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T14:56:18Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52775053647"
+      "created_at": "2026-12-30T15:26:54Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52780640904"
      },
-     "last_success_at": "2026-12-30T14:25:44Z",
+     "last_success_at": "2026-12-30T14:56:18Z",
      "last_scheduled_at": "2026-12-30T09:50:07Z"
     },
     {
@@ -134,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T14:26:06Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52769712361"
+      "created_at": "2026-12-30T14:56:43Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52775127307"
      },
-     "last_success_at": "2026-12-30T14:26:06Z",
+     "last_success_at": "2026-12-30T14:56:43Z",
      "last_scheduled_at": null
     }
    ],
@@ -214,8 +214,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-30T14:01:02Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -272,8 +272,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-30T11:43:32Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -471,8 +471,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2026-12-30T09:23:24Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -517,8 +517,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2026-12-30T09:01:39Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -883,8 +883,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2026-12-30T07:01:59Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -941,8 +941,8 @@
    "repo_url": "https://github.com/climb0516/ios-dev-news",
    "description": "",
    "pushed_at": "2026-12-30T06:48:55Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -988,8 +988,8 @@
    "repo_url": "https://github.com/climb0516/holiday-planner",
    "description": "",
    "pushed_at": "2026-12-30T06:47:45Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1034,8 +1034,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2026-12-30T06:34:32Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1344,8 +1344,8 @@
    "repo_url": "https://github.com/climb0516/img2doc",
    "description": "",
    "pushed_at": "2026-11-21T14:14:24Z",
-   "idle_days": 39.0,
-   "days_left": 21.0,
+   "idle_days": 39.1,
+   "days_left": 20.9,
    "page_status": 200,
    "workflows": [],
    "issues": [],
