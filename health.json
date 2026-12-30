@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:03:21+08:00",
+ "updated": "2026-12-31T05:34:18+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1400,
-   "checked_at": "2026-12-31T05:03:21+08:00",
+   "latency_ms": 1210,
+   "checked_at": "2026-12-31T05:34:18+08:00",
    "issues": []
   }
  ],
@@ -74,6 +74,141 @@
    "level": "warn"
   },
   {
+   "name": "short-drama",
+   "page": "https://climb0516.github.io/short-drama/",
+   "repo_url": "https://github.com/climb0516/short-drama",
+   "description": "",
+   "pushed_at": "2026-12-30T21:19:10Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Drama News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.3,
+     "limit_h": 19,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T21:17:59Z",
+      "url": "https://github.com/climb0516/short-drama/actions/runs/52841897985"
+     },
+     "last_success_at": "2026-12-30T21:17:59Z",
+     "last_scheduled_at": "2026-12-30T21:17:59Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 21,
+    "bad": 0,
+    "last_good": {
+     "data.json:短剧 when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:微短剧 when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:短剧 平台 when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:短剧 出海 when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:红果短剧 when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:microdrama OR micro-drama when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:ReelShort OR DramaBox when:14d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI短剧 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI漫剧 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AIGC 短剧 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-31T05:19:08+08:00",
+     "data.json:ReelShort": "2026-12-31T05:19:08+08:00",
+     "data.json:短剧工程 抖音短剧榜": "2026-12-31T05:19:08+08:00",
+     "data.json:红果短剧官网 热播榜": "2026-12-31T05:19:08+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2026-12-30T21:03:22Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.9,
+     "limit_h": 16,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-30T21:33:54Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52844501667"
+     },
+     "last_success_at": "2026-12-30T21:03:00Z",
+     "last_scheduled_at": "2026-12-30T17:58:36Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T09:21:36Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52720220124"
+     },
+     "last_success_at": "2026-12-30T09:21:36Z",
+     "last_scheduled_at": "2026-12-30T09:21:36Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-30T21:03:26Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52839459064"
+     },
+     "last_success_at": "2026-12-30T21:03:26Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
+  {
    "name": "match-day",
    "page": "https://climb0516.github.io/match-day/",
    "repo_url": "https://github.com/climb0516/match-day",
@@ -132,85 +267,13 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-30T20:32:47Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 16,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-30T21:03:00Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52839390078"
-     },
-     "last_success_at": "2026-12-30T20:32:18Z",
-     "last_scheduled_at": "2026-12-30T17:58:36Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T09:21:36Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52720220124"
-     },
-     "last_success_at": "2026-12-30T09:21:36Z",
-     "last_scheduled_at": "2026-12-30T09:21:36Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-30T20:32:48Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52834481815"
-     },
-     "last_success_at": "2026-12-30T20:32:48Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
    "description": "",
    "pushed_at": "2026-12-30T19:57:29Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -405,8 +468,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-30T17:47:17Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -487,8 +550,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2026-12-30T17:36:44Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -643,69 +706,6 @@
      "data.json:中国银行 国债/大额存单公告": "2026-12-31T00:52:46+08:00",
      "data.json:外汇交易中心 LPR": "2026-12-31T00:52:46+08:00",
      "data.json:Google News": "2026-12-31T00:52:46+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "short-drama",
-   "page": "https://climb0516.github.io/short-drama/",
-   "repo_url": "https://github.com/climb0516/short-drama",
-   "description": "",
-   "pushed_at": "2026-12-30T14:16:13Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Drama News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/short-drama/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.4,
-     "limit_h": 20,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T14:13:02Z",
-      "url": "https://github.com/climb0516/short-drama/actions/runs/52767400998"
-     },
-     "last_success_at": "2026-12-30T14:13:02Z",
-     "last_scheduled_at": "2026-12-30T14:13:02Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 21,
-    "bad": 0,
-    "last_good": {
-     "data.json:短剧 when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:微短剧 when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:短剧 平台 when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:短剧 出海 when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:红果短剧 when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:短剧 监管 OR 广电总局 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:microdrama OR micro-drama when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:\"vertical drama\" OR \"short drama\" app when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:ReelShort OR DramaBox when:14d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI短剧 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI漫剧 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AIGC 短剧 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI 短剧 演员 OR 编剧 OR 从业者 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI 短剧 成本 OR 降本 OR 效率 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI 短剧 版权 OR 侵权 OR 换脸 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI 短剧 冲击 OR 取代 OR 失业 when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:AI microdrama OR \"AI-generated\" vertical drama when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:generative AI microdrama actors OR jobs OR cost when:30d": "2026-12-30T22:16:11+08:00",
-     "data.json:ReelShort": "2026-12-30T22:16:11+08:00",
-     "data.json:短剧工程 抖音短剧榜": "2026-12-30T22:16:11+08:00",
-     "data.json:红果短剧官网 热播榜": "2026-12-30T22:16:11+08:00"
     }
    },
    "level": "ok"
@@ -1228,8 +1228,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-30T03:17:00Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
