@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:00:28+08:00",
+ "updated": "2026-12-31T03:31:11+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1212,
-   "checked_at": "2026-12-31T03:00:28+08:00",
+   "latency_ms": 1388,
+   "checked_at": "2026-12-31T03:31:11+08:00",
    "issues": []
   }
  ],
@@ -74,11 +74,66 @@
    "level": "warn"
   },
   {
+   "name": "hot-news",
+   "page": "https://climb0516.github.io/hot-news/",
+   "repo_url": "https://github.com/climb0516/hot-news",
+   "description": "",
+   "pushed_at": "2026-12-30T19:21:35Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Hot List Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "7 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.0,
+     "limit_h": 17,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T19:21:21Z",
+      "url": "https://github.com/climb0516/hot-news/actions/runs/52822375485"
+     },
+     "last_success_at": "2026-12-30T19:21:21Z",
+     "last_scheduled_at": "2026-12-30T19:21:21Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:weibo": "2026-12-31T03:21:34+08:00",
+     "data.json:douyin": "2026-12-31T03:21:34+08:00",
+     "data.json:toutiao": "2026-12-31T03:21:34+08:00",
+     "data.json:baidu": "2026-12-31T03:21:34+08:00",
+     "data.json:zhihu": "2026-12-31T03:21:34+08:00",
+     "data.json:bilibili": "2026-12-31T03:21:34+08:00",
+     "data.json:thepaper": "2026-12-31T03:21:34+08:00",
+     "data.json:cctv": "2026-12-31T03:21:34+08:00",
+     "data.json:bbc": "2026-12-31T03:21:34+08:00",
+     "data.json:nyt": "2026-12-31T03:21:34+08:00",
+     "data.json:guardian": "2026-12-31T03:21:34+08:00",
+     "data.json:aljazeera": "2026-12-31T03:21:34+08:00",
+     "data.json:gnews": "2026-12-31T03:21:34+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
    "name": "pages-dashboard",
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-30T18:29:47Z",
+   "pushed_at": "2026-12-30T19:00:29Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -96,10 +151,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T19:00:01Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52818642870"
+      "created_at": "2026-12-30T19:30:45Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52823988619"
      },
-     "last_success_at": "2026-12-30T18:29:13Z",
+     "last_success_at": "2026-12-30T19:00:01Z",
      "last_scheduled_at": "2026-12-30T17:58:36Z"
     },
     {
@@ -134,10 +189,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T18:29:51Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52813411344"
+      "created_at": "2026-12-30T19:00:31Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52818739067"
      },
-     "last_success_at": "2026-12-30T18:29:51Z",
+     "last_success_at": "2026-12-30T19:00:31Z",
      "last_scheduled_at": null
     }
    ],
@@ -515,61 +570,6 @@
    "level": "ok"
   },
   {
-   "name": "hot-news",
-   "page": "https://climb0516.github.io/hot-news/",
-   "repo_url": "https://github.com/climb0516/hot-news",
-   "description": "",
-   "pushed_at": "2026-12-30T11:43:32Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Hot List Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hot-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "7 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 17,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T11:43:04Z",
-      "url": "https://github.com/climb0516/hot-news/actions/runs/52742812137"
-     },
-     "last_success_at": "2026-12-30T11:43:04Z",
-     "last_scheduled_at": "2026-12-30T11:43:04Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:weibo": "2026-12-30T19:43:30+08:00",
-     "data.json:douyin": "2026-12-30T19:43:30+08:00",
-     "data.json:toutiao": "2026-12-30T19:43:30+08:00",
-     "data.json:baidu": "2026-12-30T19:43:30+08:00",
-     "data.json:zhihu": "2026-12-30T19:43:30+08:00",
-     "data.json:bilibili": "2026-12-30T19:43:30+08:00",
-     "data.json:thepaper": "2026-12-30T19:43:30+08:00",
-     "data.json:cctv": "2026-12-30T19:43:30+08:00",
-     "data.json:bbc": "2026-12-30T19:43:30+08:00",
-     "data.json:nyt": "2026-12-30T19:43:30+08:00",
-     "data.json:guardian": "2026-12-30T19:43:30+08:00",
-     "data.json:aljazeera": "2026-12-30T19:43:30+08:00",
-     "data.json:gnews": "2026-12-30T19:43:30+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "home-prices",
    "page": "https://climb0516.github.io/home-prices/",
    "repo_url": "https://github.com/climb0516/home-prices",
@@ -666,8 +666,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2026-12-30T08:31:02Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -1135,8 +1135,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2026-12-30T03:52:44Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -1183,8 +1183,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2026-12-30T03:37:25Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -1288,8 +1288,8 @@
    "repo_url": "https://github.com/climb0516/poker-score",
    "description": "",
    "pushed_at": "2026-11-30T10:56:30Z",
-   "idle_days": 30.3,
-   "days_left": 29.7,
+   "idle_days": 30.4,
+   "days_left": 29.6,
    "page_status": 200,
    "workflows": [],
    "issues": [],
