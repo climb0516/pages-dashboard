@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:16:00+08:00",
+ "updated": "2026-12-30T13:46:35+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,62 +9,12 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1149,
-   "checked_at": "2026-12-30T13:16:00+08:00",
+   "latency_ms": 1379,
+   "checked_at": "2026-12-30T13:46:35+08:00",
    "issues": []
   }
  ],
  "repos": [
-  {
-   "name": "health-weekly",
-   "page": "https://climb0516.github.io/health-weekly/",
-   "repo_url": "https://github.com/climb0516/health-weekly",
-   "description": "",
-   "pushed_at": "2026-12-29T09:10:51Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
-   "page_status": 503,
-   "workflows": [
-    {
-     "name": "Health Weekly Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/health-weekly/blob/main/.github/workflows/scrape.yml",
-     "cron": "5 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-29T09:10:27Z",
-      "url": "https://github.com/climb0516/health-weekly/actions/runs/52488357403"
-     },
-     "last_success_at": "2026-12-29T09:10:27Z",
-     "last_scheduled_at": "2026-12-29T09:10:27Z"
-    }
-   ],
-   "issues": [
-    {
-     "level": "error",
-     "text": "页面返回 503"
-    }
-   ],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:ari": "2026-12-29T17:10:38+08:00",
-     "data.json:flu": "2026-12-29T17:10:38+08:00",
-     "data.json:month": "2026-12-29T17:10:38+08:00"
-    }
-   },
-   "level": "error"
-  },
   {
    "name": "game-deals",
    "page": "https://climb0516.github.io/game-deals/",
@@ -128,7 +78,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2026-12-30T04:45:09Z",
+   "pushed_at": "2026-12-30T05:16:01Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -146,10 +96,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T05:15:22Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52685250264"
+      "created_at": "2026-12-30T05:46:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52689289940"
      },
-     "last_success_at": "2026-12-30T04:44:48Z",
+     "last_success_at": "2026-12-30T05:15:22Z",
      "last_scheduled_at": "2026-12-30T02:10:57Z"
     },
     {
@@ -184,10 +134,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2026-12-30T04:45:10Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52681343177"
+      "created_at": "2026-12-30T05:16:04Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52685345767"
      },
-     "last_success_at": "2026-12-30T04:45:10Z",
+     "last_success_at": "2026-12-30T05:16:04Z",
      "last_scheduled_at": null
     }
    ],
@@ -457,8 +407,8 @@
    "repo_url": "https://github.com/climb0516/market-board",
    "description": "",
    "pushed_at": "2026-12-30T01:57:52Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -539,8 +489,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2026-12-29T23:40:23Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -595,8 +545,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2026-12-29T23:32:11Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -658,8 +608,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2026-12-29T23:25:21Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -985,6 +935,51 @@
      "data.json:统计局 发布列表": "2026-12-29T17:39:49+08:00",
      "data.json:统计局 70 城发布稿": "2026-12-29T17:39:49+08:00",
      "data.json:杭州网 二手房月报": "2026-12-29T17:39:49+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "health-weekly",
+   "page": "https://climb0516.github.io/health-weekly/",
+   "repo_url": "https://github.com/climb0516/health-weekly",
+   "description": "",
+   "pushed_at": "2026-12-29T09:10:51Z",
+   "idle_days": 0.9,
+   "days_left": 59.1,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Health Weekly Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/health-weekly/blob/main/.github/workflows/scrape.yml",
+     "cron": "5 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-29T09:10:27Z",
+      "url": "https://github.com/climb0516/health-weekly/actions/runs/52488357403"
+     },
+     "last_success_at": "2026-12-29T09:10:27Z",
+     "last_scheduled_at": "2026-12-29T09:10:27Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:ari": "2026-12-29T17:10:38+08:00",
+     "data.json:flu": "2026-12-29T17:10:38+08:00",
+     "data.json:month": "2026-12-29T17:10:38+08:00"
     }
    },
    "level": "ok"
