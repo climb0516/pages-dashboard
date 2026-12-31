@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:37:42+08:00",
+ "updated": "2026-12-31T15:08:34+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1275,
-   "checked_at": "2026-12-31T14:37:42+08:00",
+   "latency_ms": 812,
+   "checked_at": "2026-12-31T15:08:34+08:00",
    "issues": []
   }
  ],
@@ -72,6 +72,311 @@
     }
    },
    "level": "warn"
+  },
+  {
+   "name": "exam-calendar",
+   "page": "https://climb0516.github.io/exam-calendar/",
+   "repo_url": "https://github.com/climb0516/exam-calendar",
+   "description": "",
+   "pushed_at": "2026-12-31T07:05:56Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Exam Calendar Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/exam-calendar/blob/main/.github/workflows/scrape.yml",
+     "cron": "30 0 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-31T07:05:36Z",
+      "url": "https://github.com/climb0516/exam-calendar/actions/runs/52920695465"
+     },
+     "last_success_at": "2026-12-31T07:05:36Z",
+     "last_scheduled_at": "2026-12-31T07:05:36Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "exams.json"
+    ],
+    "sources": 15,
+    "bad": 0,
+    "last_good": {
+     "data.json:yz": "2026-12-31T15:05:45+08:00",
+     "data.json:cet": "2026-12-31T15:05:45+08:00",
+     "data.json:ntce": "2026-12-31T15:05:45+08:00",
+     "data.json:ncre": "2026-12-31T15:05:45+08:00",
+     "data.json:cpta": "2026-12-31T15:05:45+08:00",
+     "data.json:kzp": "2026-12-31T15:05:45+08:00",
+     "data.json:rk": "2026-12-31T15:05:45+08:00",
+     "data.json:sac": "2026-12-31T15:05:45+08:00",
+     "data.json:amac": "2026-12-31T15:05:45+08:00",
+     "data.json:guokao": "2026-12-31T15:05:45+08:00",
+     "data.json:cpa": "2026-12-31T15:05:45+08:00",
+     "data.json:fakao": "2026-12-31T15:05:45+08:00",
+     "data.json:kuaiji": "2026-12-31T15:05:45+08:00",
+     "data.json:zhiye": "2026-12-31T15:05:45+08:00",
+     "data.json:ruankao": "2026-12-31T15:05:45+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "market-board",
+   "page": "https://climb0516.github.io/market-board/",
+   "repo_url": "https://github.com/climb0516/market-board",
+   "description": "",
+   "pushed_at": "2026-12-31T06:50:29Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "probe",
+     "path": ".github/workflows/probe.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-26T13:37:26Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
+     },
+     "last_success_at": "2026-12-26T13:37:26Z",
+     "last_scheduled_at": null
+    },
+    {
+     "name": "Market Board Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.0,
+     "limit_h": 16,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-31T06:49:25Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/52918643464"
+     },
+     "last_success_at": "2026-12-31T06:49:25Z",
+     "last_scheduled_at": "2026-12-31T06:49:25Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "fx.json",
+     "market.json",
+     "oilgold.json"
+    ],
+    "sources": 19,
+    "bad": 0,
+    "last_good": {
+     "market.json:行情快照": "2026-12-31T14:49:34+08:00",
+     "market.json:A 股行业板块": "2026-12-31T14:49:34+08:00",
+     "market.json:A 股概念板块": "2026-12-31T14:49:34+08:00",
+     "market.json:股票 logo": "2026-12-31T14:49:34+08:00",
+     "fx.json:Frankfurter 走势": "2026-12-31T14:49:59+08:00",
+     "fx.json:外汇交易中心 中间价": "2026-12-31T14:49:59+08:00",
+     "fx.json:中国银行": "2026-12-31T14:49:59+08:00",
+     "fx.json:招商银行": "2026-12-31T14:49:59+08:00",
+     "fx.json:中银香港": "2026-12-31T14:49:59+08:00",
+     "fx.json:open.er-api 兜底": "2026-12-31T14:49:59+08:00",
+     "oilgold.json:行情（原油 / 金价 / 汇率）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:调价记录（东方财富）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:各省油价（东方财富）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:98# 油价（汽油价格网）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:布伦特日线": "2026-12-30T17:33:14+08:00",
+     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:品牌金价涨跌（金价网）": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:黄金9999 日线": "2026-12-31T14:50:05+08:00",
+     "oilgold.json:伦敦金日线": "2026-12-31T14:50:05+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "ios-dev-news",
+   "page": "https://climb0516.github.io/ios-dev-news/",
+   "repo_url": "https://github.com/climb0516/ios-dev-news",
+   "description": "",
+   "pushed_at": "2026-12-31T06:49:01Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "iOS Dev News Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 */6 * * *",
+     "interval_h": 6.0,
+     "actual_h": 8.7,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-31T06:48:50Z",
+      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/52918571796"
+     },
+     "last_success_at": "2026-12-31T06:48:50Z",
+     "last_scheduled_at": "2026-12-31T06:48:50Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 5,
+    "bad": 0,
+    "last_good": {
+     "data.json:apple-releases": "2026-12-31T14:48:59+08:00",
+     "data.json:apple-news": "2026-12-31T14:48:59+08:00",
+     "data.json:swift-blog": "2026-12-31T14:48:59+08:00",
+     "data.json:libs": "2026-12-31T14:48:59+08:00",
+     "data.json:swift-evolution": "2026-12-31T14:48:59+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "holiday-planner",
+   "page": "https://climb0516.github.io/holiday-planner/",
+   "repo_url": "https://github.com/climb0516/holiday-planner",
+   "description": "",
+   "pushed_at": "2026-12-31T06:47:48Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Holiday Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/holiday-planner/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */6 * * *",
+     "interval_h": 6.0,
+     "actual_h": 8.8,
+     "limit_h": 24,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-31T06:47:37Z",
+      "url": "https://github.com/climb0516/holiday-planner/actions/runs/52918424612"
+     },
+     "last_success_at": "2026-12-31T06:47:37Z",
+     "last_scheduled_at": "2026-12-31T06:47:37Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 4,
+    "bad": 0,
+    "last_good": {
+     "data.json:holiday-cn 2025": "2026-12-31T14:47:46+08:00",
+     "data.json:holiday-cn 2026": "2026-12-31T14:47:46+08:00",
+     "data.json:holiday-cn 2027": "2026-12-31T14:47:46+08:00",
+     "data.json:香港 1823 公众假期": "2026-12-31T14:47:46+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2026-12-31T06:37:43Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 5.9,
+     "limit_h": 16,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-31T07:07:56Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52920997538"
+     },
+     "last_success_at": "2026-12-31T06:37:17Z",
+     "last_scheduled_at": "2026-12-30T23:58:39Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.0,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-30T09:21:36Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52720220124"
+     },
+     "last_success_at": "2026-12-30T09:21:36Z",
+     "last_scheduled_at": "2026-12-30T09:21:36Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-31T06:37:46Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52917185792"
+     },
+     "last_success_at": "2026-12-31T06:37:46Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
   },
   {
    "name": "ticket-calendar",
@@ -238,78 +543,6 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2026-12-31T06:06:54Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 5.9,
-     "limit_h": 16,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-31T06:37:17Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52917128341"
-     },
-     "last_success_at": "2026-12-31T06:06:33Z",
-     "last_scheduled_at": "2026-12-30T23:58:39Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.0,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T09:21:36Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52720220124"
-     },
-     "last_success_at": "2026-12-30T09:21:36Z",
-     "last_scheduled_at": "2026-12-30T09:21:36Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2026-12-31T06:06:56Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/52913330320"
-     },
-     "last_success_at": "2026-12-31T06:06:56Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "weekly-new",
    "page": "https://climb0516.github.io/weekly-new/",
    "repo_url": "https://github.com/climb0516/weekly-new",
@@ -470,8 +703,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2026-12-31T03:28:39Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -574,8 +807,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2026-12-31T00:58:15Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -624,95 +857,13 @@
    "level": "ok"
   },
   {
-   "name": "market-board",
-   "page": "https://climb0516.github.io/market-board/",
-   "repo_url": "https://github.com/climb0516/market-board",
-   "description": "",
-   "pushed_at": "2026-12-30T23:46:28Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "probe",
-     "path": ".github/workflows/probe.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-26T13:37:26Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
-     },
-     "last_success_at": "2026-12-26T13:37:26Z",
-     "last_scheduled_at": null
-    },
-    {
-     "name": "Market Board Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.0,
-     "limit_h": 16,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T23:45:44Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/52864642878"
-     },
-     "last_success_at": "2026-12-30T23:45:44Z",
-     "last_scheduled_at": "2026-12-30T23:45:44Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "fx.json",
-     "market.json",
-     "oilgold.json"
-    ],
-    "sources": 19,
-    "bad": 0,
-    "last_good": {
-     "market.json:行情快照": "2026-12-31T07:45:53+08:00",
-     "market.json:A 股行业板块": "2026-12-31T07:45:53+08:00",
-     "market.json:A 股概念板块": "2026-12-31T07:45:53+08:00",
-     "market.json:股票 logo": "2026-12-31T07:45:53+08:00",
-     "fx.json:Frankfurter 走势": "2026-12-31T07:46:19+08:00",
-     "fx.json:外汇交易中心 中间价": "2026-12-31T07:46:19+08:00",
-     "fx.json:中国银行": "2026-12-31T07:46:19+08:00",
-     "fx.json:招商银行": "2026-12-31T07:46:19+08:00",
-     "fx.json:中银香港": "2026-12-31T07:46:19+08:00",
-     "fx.json:open.er-api 兜底": "2026-12-31T07:46:19+08:00",
-     "oilgold.json:行情（原油 / 金价 / 汇率）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:调价记录（东方财富）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:各省油价（东方财富）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:98# 油价（汽油价格网）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:布伦特日线": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:品牌金价涨跌（金价网）": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:黄金9999 日线": "2026-12-30T17:33:14+08:00",
-     "oilgold.json:伦敦金日线": "2026-12-30T17:33:14+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
    "description": "",
    "pushed_at": "2026-12-30T19:57:29Z",
-   "idle_days": 0.4,
-   "days_left": 59.6,
+   "idle_days": 0.5,
+   "days_left": 59.5,
    "page_status": 200,
    "workflows": [
     {
@@ -749,99 +900,6 @@
      "data.json:zj_food": "2026-12-31T03:57:27+08:00",
      "data.json:guochou": "2026-12-31T03:57:27+08:00",
      "data.json:cca": "2026-12-31T03:57:27+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "ios-dev-news",
-   "page": "https://climb0516.github.io/ios-dev-news/",
-   "repo_url": "https://github.com/climb0516/ios-dev-news",
-   "description": "",
-   "pushed_at": "2026-12-30T19:42:56Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "iOS Dev News Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/ios-dev-news/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 */6 * * *",
-     "interval_h": 6.0,
-     "actual_h": 8.6,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T19:42:45Z",
-      "url": "https://github.com/climb0516/ios-dev-news/actions/runs/52826032617"
-     },
-     "last_success_at": "2026-12-30T19:42:45Z",
-     "last_scheduled_at": "2026-12-30T19:42:45Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 5,
-    "bad": 0,
-    "last_good": {
-     "data.json:apple-releases": "2026-12-31T03:42:53+08:00",
-     "data.json:apple-news": "2026-12-31T03:42:53+08:00",
-     "data.json:swift-blog": "2026-12-31T03:42:53+08:00",
-     "data.json:libs": "2026-12-31T03:42:53+08:00",
-     "data.json:swift-evolution": "2026-12-31T03:42:53+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "holiday-planner",
-   "page": "https://climb0516.github.io/holiday-planner/",
-   "repo_url": "https://github.com/climb0516/holiday-planner",
-   "description": "",
-   "pushed_at": "2026-12-30T19:42:50Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Holiday Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/holiday-planner/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */6 * * *",
-     "interval_h": 6.0,
-     "actual_h": 8.8,
-     "limit_h": 24,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T19:42:36Z",
-      "url": "https://github.com/climb0516/holiday-planner/actions/runs/52826005377"
-     },
-     "last_success_at": "2026-12-30T19:42:36Z",
-     "last_scheduled_at": "2026-12-30T19:42:36Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 4,
-    "bad": 0,
-    "last_good": {
-     "data.json:holiday-cn 2025": "2026-12-31T03:42:47+08:00",
-     "data.json:holiday-cn 2026": "2026-12-31T03:42:47+08:00",
-     "data.json:holiday-cn 2027": "2026-12-31T03:42:47+08:00",
-     "data.json:香港 1823 公众假期": "2026-12-31T03:42:47+08:00"
     }
    },
    "level": "ok"
@@ -1037,8 +1095,8 @@
    "repo_url": "https://github.com/climb0516/appstore-tracker",
    "description": "",
    "pushed_at": "2026-12-30T07:50:42Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1206,64 +1264,6 @@
      "data.json:index": "2026-12-30T15:27:56+08:00",
      "data.json:rank": "2026-12-30T15:27:56+08:00",
      "data.json:cpi": "2026-12-30T15:27:56+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "exam-calendar",
-   "page": "https://climb0516.github.io/exam-calendar/",
-   "repo_url": "https://github.com/climb0516/exam-calendar",
-   "description": "",
-   "pushed_at": "2026-12-30T07:01:59Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Exam Calendar Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/exam-calendar/blob/main/.github/workflows/scrape.yml",
-     "cron": "30 0 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 50,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-30T07:01:40Z",
-      "url": "https://github.com/climb0516/exam-calendar/actions/runs/52699431138"
-     },
-     "last_success_at": "2026-12-30T07:01:40Z",
-     "last_scheduled_at": "2026-12-30T07:01:40Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "exams.json"
-    ],
-    "sources": 15,
-    "bad": 0,
-    "last_good": {
-     "data.json:yz": "2026-12-30T15:01:50+08:00",
-     "data.json:cet": "2026-12-30T15:01:50+08:00",
-     "data.json:ntce": "2026-12-30T15:01:50+08:00",
-     "data.json:ncre": "2026-12-30T15:01:50+08:00",
-     "data.json:cpta": "2026-12-30T15:01:50+08:00",
-     "data.json:kzp": "2026-12-30T15:01:50+08:00",
-     "data.json:rk": "2026-12-30T15:01:50+08:00",
-     "data.json:sac": "2026-12-30T15:01:50+08:00",
-     "data.json:amac": "2026-12-30T15:01:50+08:00",
-     "data.json:guokao": "2026-12-30T15:01:50+08:00",
-     "data.json:cpa": "2026-12-30T15:01:50+08:00",
-     "data.json:fakao": "2026-12-30T15:01:50+08:00",
-     "data.json:kuaiji": "2026-12-30T15:01:50+08:00",
-     "data.json:zhiye": "2026-12-30T15:01:50+08:00",
-     "data.json:ruankao": "2026-12-30T15:01:50+08:00"
     }
    },
    "level": "ok"
