@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:49:51+08:00",
+ "updated": "2027-01-01T18:20:18+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 508,
-   "checked_at": "2027-01-01T17:49:51+08:00",
+   "latency_ms": 1384,
+   "checked_at": "2027-01-01T18:20:18+08:00",
    "issues": []
   }
  ],
@@ -125,6 +125,124 @@
    "level": "warn"
   },
   {
+   "name": "home-prices",
+   "page": "https://climb0516.github.io/home-prices/",
+   "repo_url": "https://github.com/climb0516/home-prices",
+   "description": "",
+   "pushed_at": "2027-01-01T09:50:05Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Home Prices Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/home-prices/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-01T09:49:35Z",
+      "url": "https://github.com/climb0516/home-prices/actions/runs/53121598752"
+     },
+     "last_success_at": "2027-01-01T09:49:35Z",
+     "last_scheduled_at": "2027-01-01T09:49:35Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "hz_market.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:统计局 发布列表": "2027-01-01T17:49:41+08:00",
+     "data.json:统计局 70 城发布稿": "2027-01-01T17:49:41+08:00",
+     "data.json:杭州网 二手房月报": "2027-01-01T17:49:41+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2027-01-01T09:49:52Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.0,
+     "limit_h": 16,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-01T10:20:02Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53124793973"
+     },
+     "last_success_at": "2027-01-01T09:49:25Z",
+     "last_scheduled_at": "2027-01-01T03:11:04Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-01T09:47:40Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
+     },
+     "last_success_at": "2027-01-01T09:47:40Z",
+     "last_scheduled_at": "2027-01-01T09:47:40Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-01T09:49:56Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121631342"
+     },
+     "last_success_at": "2027-01-01T09:49:56Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
+  {
    "name": "health-weekly",
    "page": "https://climb0516.github.io/health-weekly/",
    "repo_url": "https://github.com/climb0516/health-weekly",
@@ -170,85 +288,13 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2027-01-01T09:19:15Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.0,
-     "limit_h": 16,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-01T09:49:25Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121581983"
-     },
-     "last_success_at": "2027-01-01T09:18:37Z",
-     "last_scheduled_at": "2027-01-01T03:11:04Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T09:47:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
-     },
-     "last_success_at": "2027-01-01T09:47:40Z",
-     "last_scheduled_at": "2027-01-01T09:47:40Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-01T09:19:19Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53118421048"
-     },
-     "last_success_at": "2027-01-01T09:19:19Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "car-deals",
    "page": "https://climb0516.github.io/car-deals/",
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2027-01-01T08:52:58Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -899,8 +945,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2027-01-01T04:14:42Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -947,8 +993,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2027-01-01T03:53:36Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1223,52 +1269,6 @@
      "data.json:电竞 无畏契约": "2027-01-01T10:36:45+08:00",
      "data.json:电竞 CS2": "2027-01-01T10:36:45+08:00",
      "data.json:电竞 DOTA2": "2027-01-01T10:36:45+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "home-prices",
-   "page": "https://climb0516.github.io/home-prices/",
-   "repo_url": "https://github.com/climb0516/home-prices",
-   "description": "",
-   "pushed_at": "2026-12-31T09:29:37Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Home Prices Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/home-prices/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "schedule",
-      "created_at": "2027-01-01T09:49:35Z",
-      "url": "https://github.com/climb0516/home-prices/actions/runs/53121598752"
-     },
-     "last_success_at": "2026-12-31T09:28:50Z",
-     "last_scheduled_at": "2027-01-01T09:49:35Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "hz_market.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:统计局 发布列表": "2026-12-31T17:29:12+08:00",
-     "data.json:统计局 70 城发布稿": "2026-12-31T17:29:12+08:00",
-     "data.json:杭州网 二手房月报": "2026-12-31T17:29:12+08:00"
     }
    },
    "level": "ok"
