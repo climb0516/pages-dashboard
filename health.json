@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:30:13+08:00",
+ "updated": "2027-01-02T20:00:38+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 829,
-   "checked_at": "2027-01-02T19:30:13+08:00",
+   "latency_ms": 921,
+   "checked_at": "2027-01-02T20:00:38+08:00",
    "issues": []
   }
  ],
@@ -125,6 +125,78 @@
    "level": "warn"
   },
   {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2027-01-02T11:30:14Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.4,
+     "limit_h": 17,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T12:00:23Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53294316757"
+     },
+     "last_success_at": "2027-01-02T11:29:52Z",
+     "last_scheduled_at": "2027-01-02T08:26:50Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T09:10:40Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53276606901"
+     },
+     "last_success_at": "2027-01-02T09:10:40Z",
+     "last_scheduled_at": "2027-01-02T09:10:40Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T11:30:16Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53291159630"
+     },
+     "last_success_at": "2027-01-02T11:30:16Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
+  {
    "name": "match-day",
    "page": "https://climb0516.github.io/match-day/",
    "repo_url": "https://github.com/climb0516/match-day",
@@ -180,78 +252,6 @@
      "data.json:电竞 DOTA2": "2027-01-02T19:16:22+08:00"
     }
    },
-   "level": "ok"
-  },
-  {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2027-01-02T10:59:44Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.4,
-     "limit_h": 17,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T11:29:52Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53291112402"
-     },
-     "last_success_at": "2027-01-02T10:59:22Z",
-     "last_scheduled_at": "2027-01-02T08:26:50Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-02T09:10:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53276606901"
-     },
-     "last_success_at": "2027-01-02T09:10:40Z",
-     "last_scheduled_at": "2027-01-02T09:10:40Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T10:59:46Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53287902942"
-     },
-     "last_success_at": "2027-01-02T10:59:46Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
    "level": "ok"
   },
   {
@@ -1078,8 +1078,8 @@
    "repo_url": "https://github.com/climb0516/market-why",
    "description": "",
    "pushed_at": "2027-01-02T05:47:46Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1188,8 +1188,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2027-01-02T03:35:48Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
@@ -1233,8 +1233,8 @@
    "repo_url": "https://github.com/climb0516/earnings-calendar",
    "description": "",
    "pushed_at": "2027-01-02T03:09:15Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
+   "idle_days": 0.4,
+   "days_left": 59.6,
    "page_status": 200,
    "workflows": [
     {
