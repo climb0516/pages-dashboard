@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:10:14+08:00",
+ "updated": "2027-01-02T14:40:43+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1235,
-   "checked_at": "2027-01-02T14:10:14+08:00",
+   "latency_ms": 1211,
+   "checked_at": "2027-01-02T14:40:43+08:00",
    "issues": []
   }
  ],
@@ -123,6 +123,179 @@
     }
    },
    "level": "warn"
+  },
+  {
+   "name": "ticket-calendar",
+   "page": "https://climb0516.github.io/ticket-calendar/",
+   "repo_url": "https://github.com/climb0516/ticket-calendar",
+   "description": "",
+   "pushed_at": "2027-01-02T06:24:55Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Ticket Calendar Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/ticket-calendar/blob/main/.github/workflows/scrape.yml",
+     "cron": "20 0 * * *",
+     "interval_h": 24.0,
+     "actual_h": 23.9,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T06:24:43Z",
+      "url": "https://github.com/climb0516/ticket-calendar/actions/runs/53259853631"
+     },
+     "last_success_at": "2027-01-02T06:24:43Z",
+     "last_scheduled_at": "2027-01-02T06:24:43Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 3,
+    "bad": 0,
+    "last_good": {
+     "data.json:12306 起售时间": "2027-01-02T14:24:48+08:00",
+     "data.json:拼假攻略 节假日": "2027-01-02T14:24:48+08:00",
+     "data.json:Google News": "2027-01-02T14:24:48+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "hz-weekend",
+   "page": "https://climb0516.github.io/hz-weekend/",
+   "repo_url": "https://github.com/climb0516/hz-weekend",
+   "description": "",
+   "pushed_at": "2027-01-02T06:17:01Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "HZ Weekend Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
+     "cron": "17 */3 * * *",
+     "interval_h": 3.0,
+     "actual_h": 7.6,
+     "limit_h": 21,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T06:15:28Z",
+      "url": "https://github.com/climb0516/hz-weekend/actions/runs/53258898023"
+     },
+     "last_success_at": "2027-01-02T06:15:28Z",
+     "last_scheduled_at": "2027-01-02T06:15:28Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json",
+     "places.json"
+    ],
+    "sources": 13,
+    "bad": 0,
+    "last_good": {
+     "data.json:wcn_index": "2027-01-02T14:17:00+08:00",
+     "data.json:wcn_aqi": "2027-01-02T14:17:00+08:00",
+     "data.json:open_meteo": "2027-01-02T14:17:00+08:00",
+     "data.json:open_meteo_aqi": "2027-01-02T14:17:00+08:00",
+     "data.json:zjmuseum": "2027-01-02T14:17:00+08:00",
+     "data.json:zjam": "2027-01-02T14:17:00+08:00",
+     "data.json:caam": "2027-01-02T14:17:00+08:00",
+     "data.json:zmnh": "2026-12-31T07:38:24+08:00",
+     "data.json:douban": "2027-01-02T14:17:00+08:00",
+     "data.json:showstart": "2027-01-02T14:17:00+08:00",
+     "data.json:zjlib": "2027-01-02T14:17:00+08:00",
+     "data.json:hzlib": "2027-01-02T14:17:00+08:00",
+     "places.json:地点推荐（高德）": "2027-01-02T01:26:51+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2027-01-02T06:10:16Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.2,
+     "limit_h": 17,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T06:40:25Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53261443973"
+     },
+     "last_success_at": "2027-01-02T06:09:57Z",
+     "last_scheduled_at": "2027-01-02T01:35:50Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-01T09:47:40Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
+     },
+     "last_success_at": "2027-01-01T09:47:40Z",
+     "last_scheduled_at": "2027-01-01T09:47:40Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T06:10:17Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53258368108"
+     },
+     "last_success_at": "2027-01-02T06:10:17Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
   },
   {
    "name": "short-drama",
@@ -247,78 +420,6 @@
      "data.json:vix": "2027-01-02T13:47:44+08:00"
     }
    },
-   "level": "ok"
-  },
-  {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2027-01-02T05:39:47Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.2,
-     "limit_h": 17,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T06:09:57Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53258330502"
-     },
-     "last_success_at": "2027-01-02T05:39:28Z",
-     "last_scheduled_at": "2027-01-02T01:35:50Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T09:47:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
-     },
-     "last_success_at": "2027-01-01T09:47:40Z",
-     "last_scheduled_at": "2027-01-01T09:47:40Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T05:39:50Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53255366065"
-     },
-     "last_success_at": "2027-01-02T05:39:50Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
    "level": "ok"
   },
   {
@@ -466,8 +567,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2027-01-02T02:35:59Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -656,62 +757,6 @@
    "level": "ok"
   },
   {
-   "name": "hz-weekend",
-   "page": "https://climb0516.github.io/hz-weekend/",
-   "repo_url": "https://github.com/climb0516/hz-weekend",
-   "description": "",
-   "pushed_at": "2027-01-01T23:38:49Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "HZ Weekend Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/hz-weekend/blob/main/.github/workflows/scrape.yml",
-     "cron": "17 */3 * * *",
-     "interval_h": 3.0,
-     "actual_h": 7.7,
-     "limit_h": 21,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T23:37:33Z",
-      "url": "https://github.com/climb0516/hz-weekend/actions/runs/53217381764"
-     },
-     "last_success_at": "2027-01-01T23:37:33Z",
-     "last_scheduled_at": "2027-01-01T23:37:33Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json",
-     "places.json"
-    ],
-    "sources": 13,
-    "bad": 0,
-    "last_good": {
-     "data.json:wcn_index": "2027-01-02T07:38:48+08:00",
-     "data.json:wcn_aqi": "2027-01-02T07:38:48+08:00",
-     "data.json:open_meteo": "2027-01-02T07:38:48+08:00",
-     "data.json:open_meteo_aqi": "2027-01-02T07:38:48+08:00",
-     "data.json:zjmuseum": "2027-01-02T07:38:48+08:00",
-     "data.json:zjam": "2027-01-02T07:38:48+08:00",
-     "data.json:caam": "2027-01-02T07:38:48+08:00",
-     "data.json:zmnh": "2026-12-31T07:38:24+08:00",
-     "data.json:douban": "2027-01-02T07:38:48+08:00",
-     "data.json:showstart": "2027-01-02T07:38:48+08:00",
-     "data.json:zjlib": "2027-01-02T07:38:48+08:00",
-     "data.json:hzlib": "2027-01-02T07:38:48+08:00",
-     "places.json:地点推荐（高德）": "2027-01-02T01:26:51+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
@@ -812,8 +857,8 @@
    "repo_url": "https://github.com/climb0516/savings-rates",
    "description": "",
    "pushed_at": "2027-01-01T17:12:29Z",
-   "idle_days": 0.5,
-   "days_left": 59.5,
+   "idle_days": 0.6,
+   "days_left": 59.4,
    "page_status": 200,
    "workflows": [
     {
@@ -860,8 +905,8 @@
    "repo_url": "https://github.com/climb0516/home-prices",
    "description": "",
    "pushed_at": "2027-01-01T09:50:05Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
@@ -1091,8 +1136,8 @@
    "repo_url": "https://github.com/climb0516/tech-news",
    "description": "AI-SKILL-tech-news",
    "pushed_at": "2027-01-01T07:45:36Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1130,8 +1175,8 @@
    "repo_url": "https://github.com/climb0516/food-prices",
    "description": "",
    "pushed_at": "2027-01-01T07:45:10Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1176,8 +1221,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2027-01-01T07:29:04Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1229,58 +1274,13 @@
    "level": "ok"
   },
   {
-   "name": "ticket-calendar",
-   "page": "https://climb0516.github.io/ticket-calendar/",
-   "repo_url": "https://github.com/climb0516/ticket-calendar",
-   "description": "",
-   "pushed_at": "2027-01-01T06:58:38Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Ticket Calendar Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/ticket-calendar/blob/main/.github/workflows/scrape.yml",
-     "cron": "20 0 * * *",
-     "interval_h": 24.0,
-     "actual_h": 23.9,
-     "limit_h": 50,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T06:58:25Z",
-      "url": "https://github.com/climb0516/ticket-calendar/actions/runs/53103802040"
-     },
-     "last_success_at": "2027-01-01T06:58:25Z",
-     "last_scheduled_at": "2027-01-01T06:58:25Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 3,
-    "bad": 0,
-    "last_good": {
-     "data.json:12306 起售时间": "2027-01-01T14:58:31+08:00",
-     "data.json:拼假攻略 节假日": "2027-01-01T14:58:31+08:00",
-     "data.json:Google News": "2027-01-01T14:58:31+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "qianli-jiangshan",
    "page": "https://climb0516.github.io/qianli-jiangshan/",
    "repo_url": "https://github.com/climb0516/qianli-jiangshan",
    "description": "北宋王希孟《千里江山图》真迹扫描长卷，铺满窗口自动展卷（公有领域图像）",
    "pushed_at": "2026-12-24T05:06:15Z",
-   "idle_days": 9.0,
-   "days_left": 51.0,
+   "idle_days": 9.1,
+   "days_left": 50.9,
    "page_status": 200,
    "workflows": [],
    "issues": [],
