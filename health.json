@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:36:57+08:00",
+ "updated": "2027-01-02T11:07:24+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1224,
-   "checked_at": "2027-01-02T10:36:57+08:00",
+   "latency_ms": 1406,
+   "checked_at": "2027-01-02T11:07:24+08:00",
    "issues": []
   }
  ],
@@ -125,6 +125,140 @@
    "level": "warn"
   },
   {
+   "name": "market-why",
+   "page": "https://climb0516.github.io/market-why/",
+   "repo_url": "https://github.com/climb0516/market-why",
+   "description": "",
+   "pushed_at": "2027-01-02T02:41:13Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "MarketWhy Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
+     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
+     "interval_h": 1.0,
+     "actual_h": 5.9,
+     "limit_h": 16,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T02:39:39Z",
+      "url": "https://github.com/climb0516/market-why/actions/runs/53237065444"
+     },
+     "last_success_at": "2027-01-02T02:39:39Z",
+     "last_scheduled_at": "2027-01-02T02:39:39Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "analysis.json",
+     "data.json"
+    ],
+    "sources": 19,
+    "bad": 0,
+    "last_good": {
+     "data.json:sina": "2027-01-02T10:41:11+08:00",
+     "data.json:wscn": "2027-01-02T10:41:11+08:00",
+     "data.json:eastmoney": "2027-01-02T10:41:11+08:00",
+     "data.json:ths": "2027-01-02T10:41:11+08:00",
+     "data.json:gelonghui": "2027-01-02T10:41:11+08:00",
+     "data.json:bloomberg": "2027-01-02T10:41:11+08:00",
+     "data.json:reuters": "2027-01-02T10:41:11+08:00",
+     "data.json:wsj": "2027-01-02T10:41:11+08:00",
+     "data.json:ft": "2027-01-02T10:41:11+08:00",
+     "data.json:cnbc": "2027-01-02T10:41:11+08:00",
+     "data.json:marketwatch": "2027-01-02T10:41:11+08:00",
+     "data.json:investing": "2027-01-02T10:41:11+08:00",
+     "data.json:nikkei": "2027-01-02T10:41:11+08:00",
+     "data.json:scmp": "2027-01-02T10:41:11+08:00",
+     "data.json:bbc": "2027-01-02T10:41:11+08:00",
+     "data.json:fed": "2027-01-02T10:41:11+08:00",
+     "data.json:quotes": "2027-01-02T10:41:11+08:00",
+     "data.json:themes": "2027-01-02T10:41:11+08:00",
+     "data.json:vix": "2027-01-02T10:41:11+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2027-01-02T02:36:58Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.2,
+     "limit_h": 17,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T03:07:08Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53239879771"
+     },
+     "last_success_at": "2027-01-02T02:36:40Z",
+     "last_scheduled_at": "2027-01-02T01:35:50Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-01T09:47:40Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
+     },
+     "last_success_at": "2027-01-01T09:47:40Z",
+     "last_scheduled_at": "2027-01-01T09:47:40Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T02:37:00Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53236802438"
+     },
+     "last_success_at": "2027-01-02T02:37:00Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
+  },
+  {
    "name": "match-day",
    "page": "https://climb0516.github.io/match-day/",
    "repo_url": "https://github.com/climb0516/match-day",
@@ -183,85 +317,13 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2027-01-02T02:06:32Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.2,
-     "limit_h": 17,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T02:36:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53236769138"
-     },
-     "last_success_at": "2027-01-02T02:06:13Z",
-     "last_scheduled_at": "2027-01-02T01:35:50Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T09:47:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
-     },
-     "last_success_at": "2027-01-01T09:47:40Z",
-     "last_scheduled_at": "2027-01-01T09:47:40Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T02:06:34Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53233590474"
-     },
-     "last_success_at": "2027-01-02T02:06:34Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "hot-news",
    "page": "https://climb0516.github.io/hot-news/",
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2027-01-02T01:53:56Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -511,68 +573,6 @@
    "level": "ok"
   },
   {
-   "name": "market-why",
-   "page": "https://climb0516.github.io/market-why/",
-   "repo_url": "https://github.com/climb0516/market-why",
-   "description": "",
-   "pushed_at": "2027-01-01T22:07:25Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "MarketWhy Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-why/blob/main/.github/workflows/scrape.yml",
-     "cron": "7,22,37,52 * * * 1-5; 7 * * * 0,6",
-     "interval_h": 1.0,
-     "actual_h": 6.0,
-     "limit_h": 16,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T22:06:34Z",
-      "url": "https://github.com/climb0516/market-why/actions/runs/53206813144"
-     },
-     "last_success_at": "2027-01-01T22:06:34Z",
-     "last_scheduled_at": "2027-01-01T22:06:34Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "analysis.json",
-     "data.json"
-    ],
-    "sources": 19,
-    "bad": 0,
-    "last_good": {
-     "data.json:sina": "2027-01-02T06:07:23+08:00",
-     "data.json:wscn": "2027-01-02T06:07:23+08:00",
-     "data.json:eastmoney": "2027-01-02T06:07:23+08:00",
-     "data.json:ths": "2027-01-02T06:07:23+08:00",
-     "data.json:gelonghui": "2027-01-02T06:07:23+08:00",
-     "data.json:bloomberg": "2027-01-02T06:07:23+08:00",
-     "data.json:reuters": "2027-01-02T06:07:23+08:00",
-     "data.json:wsj": "2027-01-02T06:07:23+08:00",
-     "data.json:ft": "2027-01-02T06:07:23+08:00",
-     "data.json:cnbc": "2027-01-02T06:07:23+08:00",
-     "data.json:marketwatch": "2027-01-02T06:07:23+08:00",
-     "data.json:investing": "2027-01-02T06:07:23+08:00",
-     "data.json:nikkei": "2027-01-02T06:07:23+08:00",
-     "data.json:scmp": "2027-01-02T06:07:23+08:00",
-     "data.json:bbc": "2027-01-02T06:07:23+08:00",
-     "data.json:fed": "2027-01-02T06:07:23+08:00",
-     "data.json:quotes": "2027-01-02T06:07:23+08:00",
-     "data.json:themes": "2027-01-02T06:07:23+08:00",
-     "data.json:vix": "2027-01-02T06:07:23+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
@@ -812,8 +812,8 @@
    "repo_url": "https://github.com/climb0516/car-deals",
    "description": "",
    "pushed_at": "2027-01-01T08:52:58Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -1140,8 +1140,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2027-01-01T04:14:42Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1188,8 +1188,8 @@
    "repo_url": "https://github.com/climb0516/new-rules",
    "description": "",
    "pushed_at": "2027-01-01T03:53:36Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
