@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:31:47+08:00",
+ "updated": "2027-01-02T09:02:18+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1160,
-   "checked_at": "2027-01-02T08:31:47+08:00",
+   "latency_ms": 1130,
+   "checked_at": "2027-01-02T09:02:18+08:00",
    "issues": []
   }
  ],
@@ -99,7 +99,7 @@
    "issues": [
     {
      "level": "warn",
-     "text": "数据：「CheapShark 美区史低」抓取失败、沿用旧数据已 7 天"
+     "text": "数据：「CheapShark 美区史低」抓取失败、沿用旧数据已 8 天"
     }
    ],
    "data": {
@@ -129,7 +129,7 @@
    "page": "https://climb0516.github.io/pages-dashboard/",
    "repo_url": "https://github.com/climb0516/pages-dashboard",
    "description": "",
-   "pushed_at": "2027-01-02T00:01:18Z",
+   "pushed_at": "2027-01-02T00:31:48Z",
    "idle_days": 0.0,
    "days_left": 60.0,
    "page_status": 200,
@@ -147,10 +147,10 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "workflow_dispatch",
-      "created_at": "2027-01-02T00:31:27Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53223337702"
+      "created_at": "2027-01-02T01:01:57Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53226680665"
      },
-     "last_success_at": "2027-01-02T00:01:00Z",
+     "last_success_at": "2027-01-02T00:31:27Z",
      "last_scheduled_at": "2027-01-01T20:26:26Z"
     },
     {
@@ -185,10 +185,10 @@
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_dispatch",
-      "created_at": "2027-01-02T00:01:19Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53220007836"
+      "created_at": "2027-01-02T00:31:49Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53223378180"
      },
-     "last_success_at": "2027-01-02T00:01:19Z",
+     "last_success_at": "2027-01-02T00:31:49Z",
      "last_scheduled_at": null
     }
    ],
@@ -202,8 +202,8 @@
    "repo_url": "https://github.com/climb0516/hz-weekend",
    "description": "",
    "pushed_at": "2027-01-01T23:38:49Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -258,8 +258,8 @@
    "repo_url": "https://github.com/climb0516/short-drama",
    "description": "",
    "pushed_at": "2027-01-01T23:33:31Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -383,8 +383,8 @@
    "repo_url": "https://github.com/climb0516/match-day",
    "description": "",
    "pushed_at": "2027-01-01T21:15:25Z",
-   "idle_days": 0.1,
-   "days_left": 59.9,
+   "idle_days": 0.2,
+   "days_left": 59.8,
    "page_status": 200,
    "workflows": [
     {
@@ -767,8 +767,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2027-01-01T09:23:04Z",
-   "idle_days": 0.6,
-   "days_left": 59.4,
+   "idle_days": 0.7,
+   "days_left": 59.3,
    "page_status": 200,
    "workflows": [
     {
@@ -1095,8 +1095,8 @@
    "repo_url": "https://github.com/climb0516/ticket-calendar",
    "description": "",
    "pushed_at": "2027-01-01T06:58:38Z",
-   "idle_days": 0.7,
-   "days_left": 59.3,
+   "idle_days": 0.8,
+   "days_left": 59.2,
    "page_status": 200,
    "workflows": [
     {
@@ -1140,8 +1140,8 @@
    "repo_url": "https://github.com/climb0516/weekly-new",
    "description": "",
    "pushed_at": "2027-01-01T04:14:42Z",
-   "idle_days": 0.8,
-   "days_left": 59.2,
+   "idle_days": 0.9,
+   "days_left": 59.1,
    "page_status": 200,
    "workflows": [
     {
