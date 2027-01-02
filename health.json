@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:41:41+08:00",
+ "updated": "2027-01-02T16:12:29+08:00",
  "owner": "climb0516",
  "authenticated": true,
  "services": [
@@ -9,8 +9,8 @@
    "url": "https://climb0516.github.io/site-analytics/",
    "level": "ok",
    "status": 200,
-   "latency_ms": 1373,
-   "checked_at": "2027-01-02T15:41:41+08:00",
+   "latency_ms": 1106,
+   "checked_at": "2027-01-02T16:12:29+08:00",
    "issues": []
   }
  ],
@@ -21,8 +21,8 @@
    "repo_url": "https://github.com/climb0516/holiday-planner",
    "description": "",
    "pushed_at": "2027-01-02T06:44:16Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -123,6 +123,210 @@
     }
    },
    "level": "warn"
+  },
+  {
+   "name": "market-board",
+   "page": "https://climb0516.github.io/market-board/",
+   "repo_url": "https://github.com/climb0516/market-board",
+   "description": "",
+   "pushed_at": "2027-01-02T07:51:50Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "probe",
+     "path": ".github/workflows/probe.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-26T13:37:26Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
+     },
+     "last_success_at": "2026-12-26T13:37:26Z",
+     "last_scheduled_at": null
+    },
+    {
+     "name": "Market Board Scraper",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
+     "cron": "23 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.2,
+     "limit_h": 17,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T07:51:05Z",
+      "url": "https://github.com/climb0516/market-board/actions/runs/53268516566"
+     },
+     "last_success_at": "2027-01-02T07:51:05Z",
+     "last_scheduled_at": "2027-01-02T07:51:05Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "fx.json",
+     "market.json",
+     "oilgold.json"
+    ],
+    "sources": 19,
+    "bad": 0,
+    "last_good": {
+     "market.json:行情快照": "2027-01-02T15:51:10+08:00",
+     "market.json:A 股行业板块": "2027-01-02T15:51:10+08:00",
+     "market.json:A 股概念板块": "2027-01-02T15:51:10+08:00",
+     "market.json:股票 logo": "2027-01-02T15:51:10+08:00",
+     "fx.json:Frankfurter 走势": "2027-01-02T15:51:41+08:00",
+     "fx.json:外汇交易中心 中间价": "2027-01-02T15:51:41+08:00",
+     "fx.json:中国银行": "2027-01-02T15:51:41+08:00",
+     "fx.json:招商银行": "2027-01-02T15:51:41+08:00",
+     "fx.json:中银香港": "2027-01-02T15:51:41+08:00",
+     "fx.json:open.er-api 兜底": "2027-01-02T15:51:41+08:00",
+     "oilgold.json:行情（原油 / 金价 / 汇率）": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:调价记录（东方财富）": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:各省油价（东方财富）": "2027-01-01T10:52:43+08:00",
+     "oilgold.json:98# 油价（汽油价格网）": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:布伦特日线": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:品牌金价涨跌（金价网）": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:黄金9999 日线": "2027-01-02T09:18:07+08:00",
+     "oilgold.json:伦敦金日线": "2027-01-02T09:18:07+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "appstore-tracker",
+   "page": "https://climb0516.github.io/appstore-tracker/",
+   "repo_url": "https://github.com/climb0516/appstore-tracker",
+   "description": "",
+   "pushed_at": "2027-01-02T07:43:48Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "App Store Tracker",
+     "path": ".github/workflows/scrape.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/appstore-tracker/blob/main/.github/workflows/scrape.yml",
+     "cron": "0 1 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 50,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-02T07:36:27Z",
+      "url": "https://github.com/climb0516/appstore-tracker/actions/runs/53267076035"
+     },
+     "last_success_at": "2027-01-02T07:36:27Z",
+     "last_scheduled_at": "2027-01-02T07:36:27Z"
+    }
+   ],
+   "issues": [],
+   "data": {
+    "files": [
+     "data.json"
+    ],
+    "sources": 8,
+    "bad": 0,
+    "last_good": {
+     "data.json:chart-hk": "2027-01-02T15:36:32+08:00",
+     "data.json:search-hk": "2027-01-02T15:36:32+08:00",
+     "data.json:lookup-hk": "2027-01-02T15:36:32+08:00",
+     "data.json:chart-us": "2027-01-02T15:36:32+08:00",
+     "data.json:search-us": "2027-01-02T15:36:32+08:00",
+     "data.json:lookup-us": "2027-01-02T15:36:32+08:00",
+     "data.json:reviews": "2027-01-02T15:36:32+08:00",
+     "data.json:news": "2027-01-02T15:36:32+08:00"
+    }
+   },
+   "level": "ok"
+  },
+  {
+   "name": "pages-dashboard",
+   "page": "https://climb0516.github.io/pages-dashboard/",
+   "repo_url": "https://github.com/climb0516/pages-dashboard",
+   "description": "",
+   "pushed_at": "2027-01-02T07:41:42Z",
+   "idle_days": 0.0,
+   "days_left": 60.0,
+   "page_status": 200,
+   "workflows": [
+    {
+     "name": "Pages Health Check",
+     "path": ".github/workflows/health.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
+     "cron": "41 * * * *",
+     "interval_h": 1.0,
+     "actual_h": 6.2,
+     "limit_h": 17,
+     "last_run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T08:11:49Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53270592166"
+     },
+     "last_success_at": "2027-01-02T07:41:26Z",
+     "last_scheduled_at": "2027-01-02T01:35:50Z"
+    },
+    {
+     "name": "Supabase Keepalive",
+     "path": ".github/workflows/keepalive.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
+     "cron": "13 2 * * *",
+     "interval_h": 24.0,
+     "actual_h": 24.1,
+     "limit_h": 49,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2027-01-01T09:47:40Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
+     },
+     "last_success_at": "2027-01-01T09:47:40Z",
+     "last_scheduled_at": "2027-01-01T09:47:40Z"
+    },
+    {
+     "name": "Schedule Next Check",
+     "path": ".github/workflows/refresh.yml",
+     "state": "active",
+     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
+     "cron": null,
+     "interval_h": null,
+     "actual_h": null,
+     "limit_h": null,
+     "last_run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2027-01-02T07:41:43Z",
+      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53267589176"
+     },
+     "last_success_at": "2027-01-02T07:41:43Z",
+     "last_scheduled_at": null
+    }
+   ],
+   "issues": [],
+   "data": null,
+   "level": "ok"
   },
   {
    "name": "nasdaq-dca",
@@ -302,78 +506,6 @@
    "level": "ok"
   },
   {
-   "name": "pages-dashboard",
-   "page": "https://climb0516.github.io/pages-dashboard/",
-   "repo_url": "https://github.com/climb0516/pages-dashboard",
-   "description": "",
-   "pushed_at": "2027-01-02T07:11:16Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "Pages Health Check",
-     "path": ".github/workflows/health.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/health.yml",
-     "cron": "41 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.2,
-     "limit_h": 17,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T07:41:26Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53267559592"
-     },
-     "last_success_at": "2027-01-02T07:10:55Z",
-     "last_scheduled_at": "2027-01-02T01:35:50Z"
-    },
-    {
-     "name": "Supabase Keepalive",
-     "path": ".github/workflows/keepalive.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/keepalive.yml",
-     "cron": "13 2 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 49,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-01T09:47:40Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53121404208"
-     },
-     "last_success_at": "2027-01-01T09:47:40Z",
-     "last_scheduled_at": "2027-01-01T09:47:40Z"
-    },
-    {
-     "name": "Schedule Next Check",
-     "path": ".github/workflows/refresh.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/pages-dashboard/blob/main/.github/workflows/refresh.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "created_at": "2027-01-02T07:11:19Z",
-      "url": "https://github.com/climb0516/pages-dashboard/actions/runs/53264547535"
-     },
-     "last_success_at": "2027-01-02T07:11:19Z",
-     "last_scheduled_at": null
-    }
-   ],
-   "issues": [],
-   "data": null,
-   "level": "ok"
-  },
-  {
    "name": "recall-watch",
    "page": "https://climb0516.github.io/recall-watch/",
    "repo_url": "https://github.com/climb0516/recall-watch",
@@ -427,8 +559,8 @@
    "repo_url": "https://github.com/climb0516/exam-calendar",
    "description": "",
    "pushed_at": "2027-01-02T06:57:18Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -485,8 +617,8 @@
    "repo_url": "https://github.com/climb0516/ios-dev-news",
    "description": "",
    "pushed_at": "2027-01-02T06:45:17Z",
-   "idle_days": 0.0,
-   "days_left": 60.0,
+   "idle_days": 0.1,
+   "days_left": 59.9,
    "page_status": 200,
    "workflows": [
     {
@@ -955,8 +1087,8 @@
    "repo_url": "https://github.com/climb0516/hot-news",
    "description": "",
    "pushed_at": "2027-01-02T01:53:56Z",
-   "idle_days": 0.2,
-   "days_left": 59.8,
+   "idle_days": 0.3,
+   "days_left": 59.7,
    "page_status": 200,
    "workflows": [
     {
@@ -1000,88 +1132,6 @@
      "data.json:guardian": "2027-01-02T09:53:55+08:00",
      "data.json:aljazeera": "2027-01-02T09:53:55+08:00",
      "data.json:gnews": "2027-01-02T09:53:55+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "market-board",
-   "page": "https://climb0516.github.io/market-board/",
-   "repo_url": "https://github.com/climb0516/market-board",
-   "description": "",
-   "pushed_at": "2027-01-02T01:18:29Z",
-   "idle_days": 0.3,
-   "days_left": 59.7,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "probe",
-     "path": ".github/workflows/probe.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/probe.yml",
-     "cron": null,
-     "interval_h": null,
-     "actual_h": null,
-     "limit_h": null,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-26T13:37:26Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/51955450652"
-     },
-     "last_success_at": "2026-12-26T13:37:26Z",
-     "last_scheduled_at": null
-    },
-    {
-     "name": "Market Board Scraper",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/market-board/blob/main/.github/workflows/scrape.yml",
-     "cron": "23 * * * *",
-     "interval_h": 1.0,
-     "actual_h": 6.2,
-     "limit_h": 17,
-     "last_run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2027-01-02T01:17:35Z",
-      "url": "https://github.com/climb0516/market-board/actions/runs/53228395974"
-     },
-     "last_success_at": "2027-01-02T01:17:35Z",
-     "last_scheduled_at": "2027-01-02T01:17:35Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "fx.json",
-     "market.json",
-     "oilgold.json"
-    ],
-    "sources": 19,
-    "bad": 0,
-    "last_good": {
-     "market.json:行情快照": "2027-01-02T09:17:40+08:00",
-     "market.json:A 股行业板块": "2027-01-02T09:17:40+08:00",
-     "market.json:A 股概念板块": "2027-01-02T09:17:40+08:00",
-     "market.json:股票 logo": "2027-01-02T09:17:40+08:00",
-     "fx.json:Frankfurter 走势": "2027-01-02T09:18:02+08:00",
-     "fx.json:外汇交易中心 中间价": "2027-01-02T09:18:02+08:00",
-     "fx.json:中国银行": "2027-01-02T09:18:02+08:00",
-     "fx.json:招商银行": "2027-01-02T09:18:02+08:00",
-     "fx.json:中银香港": "2027-01-02T09:18:02+08:00",
-     "fx.json:open.er-api 兜底": "2027-01-02T09:18:02+08:00",
-     "oilgold.json:行情（原油 / 金价 / 汇率）": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:调价记录（东方财富）": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:各省油价（东方财富）": "2027-01-01T10:52:43+08:00",
-     "oilgold.json:98# 油价（汽油价格网）": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:布伦特日线": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:品牌 / 银行金条 / 回收价（汇率表）": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:品牌金价涨跌（金价网）": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:黄金9999 日线": "2027-01-02T09:18:07+08:00",
-     "oilgold.json:伦敦金日线": "2027-01-02T09:18:07+08:00"
     }
    },
    "level": "ok"
@@ -1138,8 +1188,8 @@
    "repo_url": "https://github.com/climb0516/health-weekly",
    "description": "",
    "pushed_at": "2027-01-01T09:23:04Z",
-   "idle_days": 0.9,
-   "days_left": 59.1,
+   "idle_days": 1.0,
+   "days_left": 59.0,
    "page_status": 200,
    "workflows": [
     {
@@ -1219,56 +1269,6 @@
      "data.json:懂车帝 月销量": "2027-01-01T16:52:27+08:00",
      "data.json:新车上市新闻": "2027-01-01T16:52:27+08:00",
      "data.json:新车频道": "2027-01-01T16:52:27+08:00"
-    }
-   },
-   "level": "ok"
-  },
-  {
-   "name": "appstore-tracker",
-   "page": "https://climb0516.github.io/appstore-tracker/",
-   "repo_url": "https://github.com/climb0516/appstore-tracker",
-   "description": "",
-   "pushed_at": "2027-01-01T08:04:32Z",
-   "idle_days": 1.0,
-   "days_left": 59.0,
-   "page_status": 200,
-   "workflows": [
-    {
-     "name": "App Store Tracker",
-     "path": ".github/workflows/scrape.yml",
-     "state": "active",
-     "url": "https://github.com/climb0516/appstore-tracker/blob/main/.github/workflows/scrape.yml",
-     "cron": "0 1 * * *",
-     "interval_h": 24.0,
-     "actual_h": 24.1,
-     "limit_h": 50,
-     "last_run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "schedule",
-      "created_at": "2027-01-02T07:36:27Z",
-      "url": "https://github.com/climb0516/appstore-tracker/actions/runs/53267076035"
-     },
-     "last_success_at": "2027-01-01T07:57:10Z",
-     "last_scheduled_at": "2027-01-02T07:36:27Z"
-    }
-   ],
-   "issues": [],
-   "data": {
-    "files": [
-     "data.json"
-    ],
-    "sources": 8,
-    "bad": 0,
-    "last_good": {
-     "data.json:chart-hk": "2027-01-01T15:57:16+08:00",
-     "data.json:search-hk": "2027-01-01T15:57:16+08:00",
-     "data.json:lookup-hk": "2027-01-01T15:57:16+08:00",
-     "data.json:chart-us": "2027-01-01T15:57:16+08:00",
-     "data.json:search-us": "2027-01-01T15:57:16+08:00",
-     "data.json:lookup-us": "2027-01-01T15:57:16+08:00",
-     "data.json:reviews": "2027-01-01T15:57:16+08:00",
-     "data.json:news": "2027-01-01T15:57:16+08:00"
     }
    },
    "level": "ok"
